@@ -7,12 +7,17 @@ load_dotenv()
 # API Keys
 NEWSAPI_KEY = os.getenv('WORLD_NEWS_API')
 MEDIASTACK_KEY = os.getenv('MEDIASTACK')
+GUARDIAN_KEY = os.getenv('GUARDIAN_APIKEY')
 HF_TOKEN = os.getenv('HF_TOKEN')
+REDDIT_ID = os.getenv('REDDIT_CLIENT_ID')
+REDDIT_SCT = os.getenv('REDDIT_CLIENT_SECRET')
+REDDIT_AGENT =os.getenv('REDDIT_USER_AGENT')
 
 # API Endpoints
 NEWSAPI_BASE_URL = "https://newsapi.org/v2/top-headlines"
 MEDIASTACK_BASE_URL = "http://api.mediastack.com/v1/news"
 HF_API_URL = "https://router.huggingface.co/hf-inference/models/facebook/bart-large-cnn"
+GUARDIAN_BASE_URL = "https://content.guardianapis.com/search"
 
 # Categories mapping
 CATEGORIES: Dict[str, Dict[str, str]] = {

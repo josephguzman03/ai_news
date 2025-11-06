@@ -1,42 +1,34 @@
+'''
+This calls the API sequentially 
+'''
+
 import json
 import os
-from models.article import fetch_top_headlines
-from summarizer import summarize
+from collector_srcs import news, media, guardian, reddit
+from config import settings
 
-CACHE_FILE = "data/read_articles.json"
 
-def load_read_articles():
-    if os.path.exists(CACHE_FILE):
-        with open(CACHE_FILE, "r") as f:
-            return set(json.load(f))
-    return set()
+def main(): 
+    #newsAPI
+    print("Fetching latest news articles from NewsAPI...")
+    articles = news.fetch_all_articles("", pages=5)
+    news.display_articles(articles)
 
-def save_read_articles(read_urls):
-    os.makedirs(os.path.dirname(CACHE_FILE), exist_ok=True)
-    with open(CACHE_FILE, "w") as f:
-        json.dump(list(read_urls), f, indent=2)
 
-def main():
-    all_articles = fetch_top_headlines()
-    read_articles = load_read_articles()
+    #Mediastack
+    articles = media.fetch_articles(limit=5, countries="us", keywords="technology")
+    media.display_articles(articles)
 
-    # Example: summarize one unread business article
-    if "business" in all_articles:
-        for article in all_articles["business"]:
-            if article["url"] not in read_articles and article["content"]:
-                print(f"\n📰 {article['title']}")
-                print(f"Source: {article['source']}\n")
-                summary = summarize(article["content"])
-                print("Summary:\n", summary)
-                
-                # Mark as read
-                read_articles.add(article["url"])
-                save_read_articles(read_articles)
-                break
-        else:
-            print("No new unread business articles.")
-    else:
-        print("No business articles found.")
+    #Guardian
+    articles = guardian.fetch_guardian_articles(query="world", page_size=5)
+    guardian.display_articles(articles)
 
+    #reddit
+    articles = reddit.fetch_reddit_news(subreddit="worldnews", limit=5)
+    for i, a in enumerate(articles, start=1):
+        print(f"{i}. {a['title']}\n   {a['url']}\n   ⬆️ {a['score']} upvotes, 💬 {a['comments']} comments\n")
+
+    posts = reddit.fetch_reddit_news(subreddit="worldnews", limit=5, sort="top")
+    reddit.display_articles(posts)
 if __name__ == "__main__":
     main()
