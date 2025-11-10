@@ -1,0 +1,44 @@
+{
+  "metadata": {
+    "source": "Reddit_Top",
+    "fetch_timestamp": "2025-11-09T18:08:50.571340",
+    "article_count": 5
+  },
+  "articles": [
+    {
+      "title": "An anti-gay Hungarian politician has resigned after being caught by police fleeing a 25-man orgy through a window",
+      "url": "https://www.businessinsider.com/hungarian-mep-resigns-breaking-covid-rules-gay-orgy-brussels-2020-12",
+      "score": 204544,
+      "comments": 8366,
+      "subreddit": "worldnews"
+    },
+    {
+      "title": "Trump Impeached for Abuse of Power",
+      "url": "https://www.nytimes.com/interactive/2019/12/18/us/politics/trump-impeachment-vote.html",
+      "score": 202908,
+      "comments": 19947,
+      "subreddit": "worldnews"
+    },
+    {
+      "title": "Vladimir Putin's black belt revoked by international taekwondo organization",
+      "url": "https://www.newsweek.com/vladimir-putins-black-belt-revoked-international-taekwondo-organization-1683304",
+      "score": 200158,
+      "comments": 6861,
+      "subreddit": "worldnews"
+    },
+    {
+      "title": "Two weeks before his inauguration, Donald J. Trump was shown highly classified intelligence indicating that President Vladimir V. Putin of Russia had personally ordered complex cyberattacks to sway the 2016 American election",
+      "url": "https://www.nytimes.com/2018/07/18/world/europe/trump-intelligence-russian-election-meddling-.html?hp&action=click&pgtype=Homepage&clickSource=story-heading&module=a-lede-package-region&region=top-news&WT.nav=top-news",
+      "score": 189354,
+      "comments": 17964,
+      "subreddit": "worldnews"
+    },
+    {
+      "title": "Queen Elizabeth II has died, Buckingham Palace announces",
+      "url": "https://www.bbc.co.uk/news/uk-61585886",
+      "score": 189024,
+      "comments": 16345,
+      "subreddit": "worldnews"
+    }
+  ]
+}
