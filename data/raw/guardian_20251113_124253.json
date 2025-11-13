@@ -1,0 +1,105 @@
+{
+  "metadata": {
+    "source": "Guardian",
+    "fetch_timestamp": "2025-11-13T12:42:53.123989",
+    "article_count": 5,
+    "normalized": false
+  },
+  "articles": [
+    {
+      "id": "football/live/2025/nov/13/england-v-serbia-world-cup-2026-qualifying-live",
+      "type": "liveblog",
+      "sectionId": "football",
+      "sectionName": "Football",
+      "webPublicationDate": "2025-11-13T20:42:44Z",
+      "webTitle": "England v Serbia: World Cup 2026 qualifying – live",
+      "webUrl": "https://www.theguardian.com/football/live/2025/nov/13/england-v-serbia-world-cup-2026-qualifying-live",
+      "apiUrl": "https://content.guardianapis.com/football/live/2025/nov/13/england-v-serbia-world-cup-2026-qualifying-live",
+      "fields": {
+        "headline": "England v Serbia: World Cup 2026 qualifying – live",
+        "trailText": "<strong>Minute-by-minute report:</strong> Join Scott Murray for updates as Thomas Tuchel’s already-qualified side play their final home match of this campaign",
+        "byline": "Scott Murray",
+        "shortUrl": "https://www.theguardian.com/p/x3k742"
+      },
+      "isHosted": false,
+      "pillarId": "pillar/sport",
+      "pillarName": "Sport"
+    },
+    {
+      "id": "sport/live/2025/nov/13/carlos-alcaraz-v-lorenzo-musetti-atp-finals-tennis-live",
+      "type": "liveblog",
+      "sectionId": "sport",
+      "sectionName": "Sport",
+      "webPublicationDate": "2025-11-13T20:40:59Z",
+      "webTitle": "Carlos Alcaraz v Lorenzo Musetti: ATP Finals tennis – live",
+      "webUrl": "https://www.theguardian.com/sport/live/2025/nov/13/carlos-alcaraz-v-lorenzo-musetti-atp-finals-tennis-live",
+      "apiUrl": "https://content.guardianapis.com/sport/live/2025/nov/13/carlos-alcaraz-v-lorenzo-musetti-atp-finals-tennis-live",
+      "fields": {
+        "headline": "Carlos Alcaraz v Lorenzo Musetti: ATP Finals tennis – live",
+        "trailText": "Join Daniel Harris for updates from Thursday’s tennis action in Turin",
+        "byline": "Daniel Harris",
+        "shortUrl": "https://www.theguardian.com/p/x3k79x"
+      },
+      "isHosted": false,
+      "pillarId": "pillar/sport",
+      "pillarName": "Sport"
+    },
+    {
+      "id": "football/live/2025/nov/13/republic-of-ireland-v-portugal-france-v-ukraine-world-cup-2026-qualifying-live",
+      "type": "liveblog",
+      "sectionId": "football",
+      "sectionName": "Football",
+      "webPublicationDate": "2025-11-13T20:40:28Z",
+      "webTitle": "Republic of Ireland v Portugal, France v Ukraine, and more: World Cup 2026 qualifying – live",
+      "webUrl": "https://www.theguardian.com/football/live/2025/nov/13/republic-of-ireland-v-portugal-france-v-ukraine-world-cup-2026-qualifying-live",
+      "apiUrl": "https://content.guardianapis.com/football/live/2025/nov/13/republic-of-ireland-v-portugal-france-v-ukraine-world-cup-2026-qualifying-live",
+      "fields": {
+        "headline": "Republic of Ireland v Portugal, France v Ukraine, and more: World Cup 2026 qualifying – live",
+        "trailText": "Join Luke McLaughlin for the latest on a pivotal night of qualifying action",
+        "byline": "Luke McLaughlin",
+        "shortUrl": "https://www.theguardian.com/p/x3k6mv"
+      },
+      "isHosted": false,
+      "pillarId": "pillar/sport",
+      "pillarName": "Sport"
+    },
+    {
+      "id": "environment/live/2025/nov/13/cop30-live-calls-for-just-transition-plan-grow-as-report-warns-world-on-track-for-26c-of-heating",
+      "type": "liveblog",
+      "sectionId": "environment",
+      "sectionName": "Environment",
+      "webPublicationDate": "2025-11-13T20:39:43Z",
+      "webTitle": "Cop30 live: ‘We will exterminate ourselves’ if we keep extracting fossil fuels, activists say",
+      "webUrl": "https://www.theguardian.com/environment/live/2025/nov/13/cop30-live-calls-for-just-transition-plan-grow-as-report-warns-world-on-track-for-26c-of-heating",
+      "apiUrl": "https://content.guardianapis.com/environment/live/2025/nov/13/cop30-live-calls-for-just-transition-plan-grow-as-report-warns-world-on-track-for-26c-of-heating",
+      "fields": {
+        "headline": "Cop30 live: ‘We will exterminate ourselves’ if we keep extracting fossil fuels, activists say",
+        "trailText": "Climate Action Tracker report finds pledges made in past year have not cut the forecast for global heating",
+        "byline": " Ajit Niranjan (now) and Damien Gayle (earlier)",
+        "shortUrl": "https://www.theguardian.com/p/x3j7x5"
+      },
+      "isHosted": false,
+      "pillarId": "pillar/news",
+      "pillarName": "News"
+    },
+    {
+      "id": "australia-news/2025/nov/14/morning-mail-friday-ntwnfb",
+      "type": "article",
+      "sectionId": "australia-news",
+      "sectionName": "Australia news",
+      "webPublicationDate": "2025-11-13T19:55:22Z",
+      "webTitle": "Morning Mail: the 48 hours that killed a Liberal climate policy, thousands of diplomas dumped, pressure mounts on Trump",
+      "webUrl": "https://www.theguardian.com/australia-news/2025/nov/14/morning-mail-friday-ntwnfb",
+      "apiUrl": "https://content.guardianapis.com/australia-news/2025/nov/14/morning-mail-friday-ntwnfb",
+      "fields": {
+        "headline": "Morning Mail: the 48 hours that killed a Liberal climate policy, thousands of diplomas dumped, pressure mounts on Trump",
+        "trailText": "Inside the politics of Liberal leader’s rejection of net zero commitment",
+        "byline": "Martin Farrer",
+        "shortUrl": "https://www.theguardian.com/p/x3kh4p"
+      },
+      "isHosted": false,
+      "pillarId": "pillar/news",
+      "pillarName": "News"
+    }
+  ]
+}

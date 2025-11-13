@@ -1,0 +1,45 @@
+{
+  "metadata": {
+    "source": "Reddit_Hot",
+    "fetch_timestamp": "2025-11-13T12:42:53.073461",
+    "article_count": 5,
+    "normalized": false
+  },
+  "articles": [
+    {
+      "title": "/r/WorldNews Live Thread: Russian Invasion of Ukraine Day 1358, Part 1 (Thread #1505)",
+      "url": "https://www.reddit.com/live/18hnzysb1elcs",
+      "score": 515,
+      "comments": 66,
+      "subreddit": "worldnews"
+    },
+    {
+      "title": "Iceland deems possible Atlantic current collapse a security risk",
+      "url": "https://www.reuters.com/sustainability/cop/iceland-sees-security-risk-existential-threat-atlantic-ocean-currents-possible-2025-11-12/",
+      "score": 4197,
+      "comments": 204,
+      "subreddit": "worldnews"
+    },
+    {
+      "title": "Putin's Russia preparing for \"big war\" soon, Ukraine warns",
+      "url": "https://www.newsweek.com/russia-ukraine-war-putin-nato-europe-zelensky-11038606",
+      "score": 18279,
+      "comments": 1811,
+      "subreddit": "worldnews"
+    },
+    {
+      "title": "Tehran taps run dry as water crisis deepens across Iran",
+      "url": "https://www.reuters.com/sustainability/land-use-biodiversity/tehran-taps-run-dry-water-crisis-deepens-across-iran-2025-11-12/",
+      "score": 1072,
+      "comments": 126,
+      "subreddit": "worldnews"
+    },
+    {
+      "title": "Japan eyes tripling departure tax to grapple with overtourism",
+      "url": "https://asia.nikkei.com/business/travel-leisure/japan-eyes-tripling-departure-tax-to-grapple-with-overtourism",
+      "score": 11595,
+      "comments": 858,
+      "subreddit": "worldnews"
+    }
+  ]
+}

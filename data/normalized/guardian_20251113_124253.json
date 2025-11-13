@@ -1,0 +1,90 @@
+{
+  "metadata": {
+    "source": "Guardian",
+    "fetch_timestamp": "2025-11-13T12:42:53.124832",
+    "article_count": 5,
+    "normalized": true
+  },
+  "articles": [
+    {
+      "id": "3146f34939cd2758ac9ac2fb74ba21c0",
+      "source_api": "Guardian",
+      "title": "England v Serbia: World Cup 2026 qualifying – live",
+      "url": "https://www.theguardian.com/football/live/2025/nov/13/england-v-serbia-world-cup-2026-qualifying-live",
+      "published_at": "2025-11-13T20:42:44Z",
+      "author": "Scott Murray",
+      "description": "<strong>Minute-by-minute report:</strong> Join Scott Murray for updates as Thomas Tuchel’s already-qualified side play their final home match of this campaign",
+      "source_name": "The Guardian",
+      "category": "Football",
+      "metadata": {
+        "section_id": "football",
+        "type": "liveblog",
+        "api_url": "https://content.guardianapis.com/football/live/2025/nov/13/england-v-serbia-world-cup-2026-qualifying-live"
+      }
+    },
+    {
+      "id": "7e777c22ae38cafd83391705272f4868",
+      "source_api": "Guardian",
+      "title": "Carlos Alcaraz v Lorenzo Musetti: ATP Finals tennis – live",
+      "url": "https://www.theguardian.com/sport/live/2025/nov/13/carlos-alcaraz-v-lorenzo-musetti-atp-finals-tennis-live",
+      "published_at": "2025-11-13T20:40:59Z",
+      "author": "Daniel Harris",
+      "description": "Join Daniel Harris for updates from Thursday’s tennis action in Turin",
+      "source_name": "The Guardian",
+      "category": "Sport",
+      "metadata": {
+        "section_id": "sport",
+        "type": "liveblog",
+        "api_url": "https://content.guardianapis.com/sport/live/2025/nov/13/carlos-alcaraz-v-lorenzo-musetti-atp-finals-tennis-live"
+      }
+    },
+    {
+      "id": "23e3d362b1a782c77b0a75eddaf68186",
+      "source_api": "Guardian",
+      "title": "Republic of Ireland v Portugal, France v Ukraine, and more: World Cup 2026 qualifying – live",
+      "url": "https://www.theguardian.com/football/live/2025/nov/13/republic-of-ireland-v-portugal-france-v-ukraine-world-cup-2026-qualifying-live",
+      "published_at": "2025-11-13T20:40:28Z",
+      "author": "Luke McLaughlin",
+      "description": "Join Luke McLaughlin for the latest on a pivotal night of qualifying action",
+      "source_name": "The Guardian",
+      "category": "Football",
+      "metadata": {
+        "section_id": "football",
+        "type": "liveblog",
+        "api_url": "https://content.guardianapis.com/football/live/2025/nov/13/republic-of-ireland-v-portugal-france-v-ukraine-world-cup-2026-qualifying-live"
+      }
+    },
+    {
+      "id": "9123f76830eb822caed8df35f78e2727",
+      "source_api": "Guardian",
+      "title": "Cop30 live: ‘We will exterminate ourselves’ if we keep extracting fossil fuels, activists say",
+      "url": "https://www.theguardian.com/environment/live/2025/nov/13/cop30-live-calls-for-just-transition-plan-grow-as-report-warns-world-on-track-for-26c-of-heating",
+      "published_at": "2025-11-13T20:39:43Z",
+      "author": " Ajit Niranjan (now) and Damien Gayle (earlier)",
+      "description": "Climate Action Tracker report finds pledges made in past year have not cut the forecast for global heating",
+      "source_name": "The Guardian",
+      "category": "Environment",
+      "metadata": {
+        "section_id": "environment",
+        "type": "liveblog",
+        "api_url": "https://content.guardianapis.com/environment/live/2025/nov/13/cop30-live-calls-for-just-transition-plan-grow-as-report-warns-world-on-track-for-26c-of-heating"
+      }
+    },
+    {
+      "id": "7d471924141a07ca5a8a92cd44836ee9",
+      "source_api": "Guardian",
+      "title": "Morning Mail: the 48 hours that killed a Liberal climate policy, thousands of diplomas dumped, pressure mounts on Trump",
+      "url": "https://www.theguardian.com/australia-news/2025/nov/14/morning-mail-friday-ntwnfb",
+      "published_at": "2025-11-13T19:55:22Z",
+      "author": "Martin Farrer",
+      "description": "Inside the politics of Liberal leader’s rejection of net zero commitment",
+      "source_name": "The Guardian",
+      "category": "Australia news",
+      "metadata": {
+        "section_id": "australia-news",
+        "type": "article",
+        "api_url": "https://content.guardianapis.com/australia-news/2025/nov/14/morning-mail-friday-ntwnfb"
+      }
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "metadata": {
+    "source": "Reddit_Hot",
+    "fetch_timestamp": "2025-11-13T12:42:53.074631",
+    "article_count": 5,
+    "normalized": true
+  },
+  "articles": [
+    {
+      "id": "a3e02c354c4d3e34ccf3c84c6f672a5a",
+      "source_api": "Reddit",
+      "title": "/r/WorldNews Live Thread: Russian Invasion of Ukraine Day 1358, Part 1 (Thread #1505)",
+      "url": "https://www.reddit.com/live/18hnzysb1elcs",
+      "published_at": "2025-11-13T12:42:53.074568",
+      "author": "Reddit User",
+      "description": "Reddit post with 515 upvotes and 66 comments",
+      "source_name": "r/worldnews",
+      "category": "worldnews",
+      "metadata": {
+        "score": 515,
+        "num_comments": 66,
+        "subreddit": "worldnews"
+      }
+    },
+    {
+      "id": "a14e2361c6ccb184a423c097fef4bdf1",
+      "source_api": "Reddit",
+      "title": "Iceland deems possible Atlantic current collapse a security risk",
+      "url": "https://www.reuters.com/sustainability/cop/iceland-sees-security-risk-existential-threat-atlantic-ocean-currents-possible-2025-11-12/",
+      "published_at": "2025-11-13T12:42:53.074590",
+      "author": "Reddit User",
+      "description": "Reddit post with 4197 upvotes and 204 comments",
+      "source_name": "r/worldnews",
+      "category": "worldnews",
+      "metadata": {
+        "score": 4197,
+        "num_comments": 204,
+        "subreddit": "worldnews"
+      }
+    },
+    {
+      "id": "976a6e051ba0880b490bb96f3d5b3d8e",
+      "source_api": "Reddit",
+      "title": "Putin's Russia preparing for \"big war\" soon, Ukraine warns",
+      "url": "https://www.newsweek.com/russia-ukraine-war-putin-nato-europe-zelensky-11038606",
+      "published_at": "2025-11-13T12:42:53.074600",
+      "author": "Reddit User",
+      "description": "Reddit post with 18279 upvotes and 1811 comments",
+      "source_name": "r/worldnews",
+      "category": "worldnews",
+      "metadata": {
+        "score": 18279,
+        "num_comments": 1811,
+        "subreddit": "worldnews"
+      }
+    },
+    {
+      "id": "f745ea7f9fca9fe2b8e3fc1c47083ad3",
+      "source_api": "Reddit",
+      "title": "Tehran taps run dry as water crisis deepens across Iran",
+      "url": "https://www.reuters.com/sustainability/land-use-biodiversity/tehran-taps-run-dry-water-crisis-deepens-across-iran-2025-11-12/",
+      "published_at": "2025-11-13T12:42:53.074610",
+      "author": "Reddit User",
+      "description": "Reddit post with 1072 upvotes and 126 comments",
+      "source_name": "r/worldnews",
+      "category": "worldnews",
+      "metadata": {
+        "score": 1072,
+        "num_comments": 126,
+        "subreddit": "worldnews"
+      }
+    },
+    {
+      "id": "c649f803fc1479249038eecc252163fb",
+      "source_api": "Reddit",
+      "title": "Japan eyes tripling departure tax to grapple with overtourism",
+      "url": "https://asia.nikkei.com/business/travel-leisure/japan-eyes-tripling-departure-tax-to-grapple-with-overtourism",
+      "published_at": "2025-11-13T12:42:53.074619",
+      "author": "Reddit User",
+      "description": "Reddit post with 11595 upvotes and 858 comments",
+      "source_name": "r/worldnews",
+      "category": "worldnews",
+      "metadata": {
+        "score": 11595,
+        "num_comments": 858,
+        "subreddit": "worldnews"
+      }
+    }
+  ]
+}

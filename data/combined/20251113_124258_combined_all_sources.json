@@ -1,0 +1,683 @@
+{
+  "metadata": {
+    "fetch_timestamp": "2025-11-13T12:42:58.399334",
+    "sources_count": 5,
+    "total_articles": 43,
+    "normalized": true,
+    "schema_version": "1.0"
+  },
+  "articles": [
+    {
+      "id": "c86b62fc1cd03773dd2e8ef18e9890d1",
+      "source_api": "Reddit",
+      "title": "/r/WorldNews Live Thread: Russian Invasion of Ukraine Day 1358, Part 1 (Thread #1505)",
+      "url": "https://www.reddit.com/live/18hnzysb1elcs",
+      "published_at": "2025-11-13T12:42:58.398990",
+      "author": "Reddit User",
+      "description": "Reddit post with 515 upvotes and 66 comments",
+      "source_name": "r/worldnews",
+      "category": "worldnews",
+      "metadata": {
+        "score": 515,
+        "num_comments": 66,
+        "subreddit": "worldnews"
+      }
+    },
+    {
+      "id": "495175b60a6479eaaf54dc710ddd5923",
+      "source_api": "Reddit",
+      "title": "Iceland deems possible Atlantic current collapse a security risk",
+      "url": "https://www.reuters.com/sustainability/cop/iceland-sees-security-risk-existential-threat-atlantic-ocean-currents-possible-2025-11-12/",
+      "published_at": "2025-11-13T12:42:58.399004",
+      "author": "Reddit User",
+      "description": "Reddit post with 4197 upvotes and 204 comments",
+      "source_name": "r/worldnews",
+      "category": "worldnews",
+      "metadata": {
+        "score": 4197,
+        "num_comments": 204,
+        "subreddit": "worldnews"
+      }
+    },
+    {
+      "id": "9d5ca437f4bcee7db6a5ff227483d583",
+      "source_api": "Reddit",
+      "title": "Putin's Russia preparing for \"big war\" soon, Ukraine warns",
+      "url": "https://www.newsweek.com/russia-ukraine-war-putin-nato-europe-zelensky-11038606",
+      "published_at": "2025-11-13T12:42:58.399013",
+      "author": "Reddit User",
+      "description": "Reddit post with 18279 upvotes and 1811 comments",
+      "source_name": "r/worldnews",
+      "category": "worldnews",
+      "metadata": {
+        "score": 18279,
+        "num_comments": 1811,
+        "subreddit": "worldnews"
+      }
+    },
+    {
+      "id": "5ee3d40bb1fc1de39511ca834d9c2fc5",
+      "source_api": "Reddit",
+      "title": "Tehran taps run dry as water crisis deepens across Iran",
+      "url": "https://www.reuters.com/sustainability/land-use-biodiversity/tehran-taps-run-dry-water-crisis-deepens-across-iran-2025-11-12/",
+      "published_at": "2025-11-13T12:42:58.399022",
+      "author": "Reddit User",
+      "description": "Reddit post with 1072 upvotes and 126 comments",
+      "source_name": "r/worldnews",
+      "category": "worldnews",
+      "metadata": {
+        "score": 1072,
+        "num_comments": 126,
+        "subreddit": "worldnews"
+      }
+    },
+    {
+      "id": "06574b9c375204b7e72328d7040dbe9c",
+      "source_api": "Reddit",
+      "title": "Japan eyes tripling departure tax to grapple with overtourism",
+      "url": "https://asia.nikkei.com/business/travel-leisure/japan-eyes-tripling-departure-tax-to-grapple-with-overtourism",
+      "published_at": "2025-11-13T12:42:58.399031",
+      "author": "Reddit User",
+      "description": "Reddit post with 11595 upvotes and 858 comments",
+      "source_name": "r/worldnews",
+      "category": "worldnews",
+      "metadata": {
+        "score": 11595,
+        "num_comments": 858,
+        "subreddit": "worldnews"
+      }
+    },
+    {
+      "id": "8eac6693a71e3d1cfd9f8c044583f053",
+      "source_api": "Guardian",
+      "title": "England v Serbia: World Cup 2026 qualifying – live",
+      "url": "https://www.theguardian.com/football/live/2025/nov/13/england-v-serbia-world-cup-2026-qualifying-live",
+      "published_at": "2025-11-13T20:42:44Z",
+      "author": "Scott Murray",
+      "description": "<strong>Minute-by-minute report:</strong> Join Scott Murray for updates as Thomas Tuchel’s already-qualified side play their final home match of this campaign",
+      "source_name": "The Guardian",
+      "category": "Football",
+      "metadata": {
+        "section_id": "football",
+        "type": "liveblog",
+        "api_url": "https://content.guardianapis.com/football/live/2025/nov/13/england-v-serbia-world-cup-2026-qualifying-live"
+      }
+    },
+    {
+      "id": "d9c90e7df09ad11b8f563ba0b6523c88",
+      "source_api": "Guardian",
+      "title": "Carlos Alcaraz v Lorenzo Musetti: ATP Finals tennis – live",
+      "url": "https://www.theguardian.com/sport/live/2025/nov/13/carlos-alcaraz-v-lorenzo-musetti-atp-finals-tennis-live",
+      "published_at": "2025-11-13T20:40:59Z",
+      "author": "Daniel Harris",
+      "description": "Join Daniel Harris for updates from Thursday’s tennis action in Turin",
+      "source_name": "The Guardian",
+      "category": "Sport",
+      "metadata": {
+        "section_id": "sport",
+        "type": "liveblog",
+        "api_url": "https://content.guardianapis.com/sport/live/2025/nov/13/carlos-alcaraz-v-lorenzo-musetti-atp-finals-tennis-live"
+      }
+    },
+    {
+      "id": "d64575ab365a7441ad57f5df328a2298",
+      "source_api": "Guardian",
+      "title": "Republic of Ireland v Portugal, France v Ukraine, and more: World Cup 2026 qualifying – live",
+      "url": "https://www.theguardian.com/football/live/2025/nov/13/republic-of-ireland-v-portugal-france-v-ukraine-world-cup-2026-qualifying-live",
+      "published_at": "2025-11-13T20:40:28Z",
+      "author": "Luke McLaughlin",
+      "description": "Join Luke McLaughlin for the latest on a pivotal night of qualifying action",
+      "source_name": "The Guardian",
+      "category": "Football",
+      "metadata": {
+        "section_id": "football",
+        "type": "liveblog",
+        "api_url": "https://content.guardianapis.com/football/live/2025/nov/13/republic-of-ireland-v-portugal-france-v-ukraine-world-cup-2026-qualifying-live"
+      }
+    },
+    {
+      "id": "47c9f6b9747eb6ec02e0f373a9384161",
+      "source_api": "Guardian",
+      "title": "Cop30 live: ‘We will exterminate ourselves’ if we keep extracting fossil fuels, activists say",
+      "url": "https://www.theguardian.com/environment/live/2025/nov/13/cop30-live-calls-for-just-transition-plan-grow-as-report-warns-world-on-track-for-26c-of-heating",
+      "published_at": "2025-11-13T20:39:43Z",
+      "author": " Ajit Niranjan (now) and Damien Gayle (earlier)",
+      "description": "Climate Action Tracker report finds pledges made in past year have not cut the forecast for global heating",
+      "source_name": "The Guardian",
+      "category": "Environment",
+      "metadata": {
+        "section_id": "environment",
+        "type": "liveblog",
+        "api_url": "https://content.guardianapis.com/environment/live/2025/nov/13/cop30-live-calls-for-just-transition-plan-grow-as-report-warns-world-on-track-for-26c-of-heating"
+      }
+    },
+    {
+      "id": "3969efa0f99a42c2f32ee62f6534518c",
+      "source_api": "Guardian",
+      "title": "Morning Mail: the 48 hours that killed a Liberal climate policy, thousands of diplomas dumped, pressure mounts on Trump",
+      "url": "https://www.theguardian.com/australia-news/2025/nov/14/morning-mail-friday-ntwnfb",
+      "published_at": "2025-11-13T19:55:22Z",
+      "author": "Martin Farrer",
+      "description": "Inside the politics of Liberal leader’s rejection of net zero commitment",
+      "source_name": "The Guardian",
+      "category": "Australia news",
+      "metadata": {
+        "section_id": "australia-news",
+        "type": "article",
+        "api_url": "https://content.guardianapis.com/australia-news/2025/nov/14/morning-mail-friday-ntwnfb"
+      }
+    },
+    {
+      "id": "42f2833eb464ae0133163a85e46938c8",
+      "source_api": "Mediastack",
+      "title": "LightPath Technologies (NASDAQ:LPTH) Price Target Raised to $11.00 at LADENBURG THALM/SH SH",
+      "url": "https://www.marketbeat.com/instant-alerts/lightpath-technologies-nasdaqlpth-price-target-raised-to-1100-at-ladenburg-thalmsh-sh-2025-11-12/",
+      "published_at": "2025-11-13T20:01:29+00:00",
+      "author": null,
+      "description": "LADENBURG THALM/SH SH upped their price objective on shares of LightPath Technologies from $9.00 to $11.00 and gave the company a \"buy\" rating in a research note on Wednesday.",
+      "source_name": "lulegacy",
+      "category": "general",
+      "metadata": {
+        "country": "us",
+        "language": "en",
+        "image": null
+      }
+    },
+    {
+      "id": "9bfb9e6f9caf6a8d43f3fa36c55a74ff",
+      "source_api": "Mediastack",
+      "title": "10x Genomics on the “last mile” problem in single-cell analysis",
+      "url": "https://www.rdworldonline.com/10x-genomics-on-the-last-mile-problem-in-single-cell-analysis/",
+      "published_at": "2025-11-13T19:59:59+00:00",
+      "author": "Brian Buntz",
+      "description": "As 10x Genomics plugs Anthropic&#8217;s Claude into its cloud analysis stack, Michael Schnall-Levin, the company&#8217;s chief technology officer, is less interested in the novelty of &#8220;natural-language pipelines&#8221; than in solving a stubborn problem he calls the last mile of single-cell analysis. For years, 10x has invested heavily in software and visualization tools to automate early-stage&#8230;The post 10x Genomics on the “last mile” problem in single-cell analysis appeared first on Research & Development World.",
+      "source_name": "rdmag",
+      "category": "general",
+      "metadata": {
+        "country": "us",
+        "language": "en",
+        "image": null
+      }
+    },
+    {
+      "id": "08a5a74b08a9bcabdc96596c2d09fc4f",
+      "source_api": "Mediastack",
+      "title": "Jumia Technologies (NYSE:JMIA) Releases Earnings Results",
+      "url": "https://www.marketbeat.com/instant-alerts/jumia-technologies-nysejmia-releases-earnings-results-2025-11-12/",
+      "published_at": "2025-11-13T19:59:06+00:00",
+      "author": null,
+      "description": "Jumia Technologies (NYSE:JMIA - Get Free Report) issued its earnings results on Wednesday. The company reported ($999.00) EPS for the quarter. Jumia Technologies had a negative net margin of 42.52% and a negative return on equity of 89.98%.",
+      "source_name": "lulegacy",
+      "category": "general",
+      "metadata": {
+        "country": "us",
+        "language": "en",
+        "image": null
+      }
+    },
+    {
+      "id": "a30abca6a818e7c7d6e4fb44d1c6a30c",
+      "source_api": "Mediastack",
+      "title": "New biosensor technology maps enzyme mystery inside cells",
+      "url": "https://phys.org/news/2025-11-biosensor-technology-enzyme-mystery-cells.html",
+      "published_at": "2025-11-13T19:47:55+00:00",
+      "author": null,
+      "description": "Cornell researchers have developed a powerful new biosensor that reveals, in unprecedented detail, how and where kinases—enzymes that control nearly all cellular processes—turn on and off inside living cells.",
+      "source_name": "Phys.org - News And Articles On Science And Technology",
+      "category": "science",
+      "metadata": {
+        "country": "us",
+        "language": "en",
+        "image": "https://scx1.b-cdn.net/csz/news/tmb/2025/new-biosensor-technolo.jpg"
+      }
+    },
+    {
+      "id": "27338f5356306824a26bbb20526d450d",
+      "source_api": "Mediastack",
+      "title": "Who is buying VR and XR headsets anyway?",
+      "url": "https://www.theverge.com/tech/820416/vr-xr-headsets-vision-pro-galaxy-xr-steam-frame-enterprise",
+      "published_at": "2025-11-13T19:45:48+00:00",
+      "author": "Victoria Song",
+      "description": "From the outside, it looks like virtual and mixed reality is having a moment. Three new headsets have launched or been announced in the last month: Apple's M5 Vision Pro, the Samsung Galaxy XR, and, just this week, Valve announced the Steam Frame. Given the marketing, you might assume that means Big Tech thinks this tech finally has some mass-market appeal. But, in the nearly 60 years since the first-ever VR headset, one thing remains true: this isn't the next iPhone. \"Let's put it this way,\" says Gartner's Tuong Huy Nguyen, a director analyst on Gartner's emerging technologies and trends team...",
+      "source_name": "The Verge",
+      "category": "technology",
+      "metadata": {
+        "country": "us",
+        "language": "en",
+        "image": null
+      }
+    },
+    {
+      "id": "a13ea8ec269c54646b33f0d429e1c0d5",
+      "source_api": "Reddit",
+      "title": "An anti-gay Hungarian politician has resigned after being caught by police fleeing a 25-man orgy through a window",
+      "url": "https://www.businessinsider.com/hungarian-mep-resigns-breaking-covid-rules-gay-orgy-brussels-2020-12",
+      "published_at": "2025-11-13T12:42:58.399147",
+      "author": "Reddit User",
+      "description": "Reddit post with 204547 upvotes and 8363 comments",
+      "source_name": "r/worldnews",
+      "category": "worldnews",
+      "metadata": {
+        "score": 204547,
+        "num_comments": 8363,
+        "subreddit": "worldnews"
+      }
+    },
+    {
+      "id": "ceb58ef40abe822fd7134619070fbd00",
+      "source_api": "Reddit",
+      "title": "Trump Impeached for Abuse of Power",
+      "url": "https://www.nytimes.com/interactive/2019/12/18/us/politics/trump-impeachment-vote.html",
+      "published_at": "2025-11-13T12:42:58.399156",
+      "author": "Reddit User",
+      "description": "Reddit post with 202897 upvotes and 19947 comments",
+      "source_name": "r/worldnews",
+      "category": "worldnews",
+      "metadata": {
+        "score": 202897,
+        "num_comments": 19947,
+        "subreddit": "worldnews"
+      }
+    },
+    {
+      "id": "4aecc61542ae03e7ee7816b321e8fbb0",
+      "source_api": "Reddit",
+      "title": "Vladimir Putin's black belt revoked by international taekwondo organization",
+      "url": "https://www.newsweek.com/vladimir-putins-black-belt-revoked-international-taekwondo-organization-1683304",
+      "published_at": "2025-11-13T12:42:58.399164",
+      "author": "Reddit User",
+      "description": "Reddit post with 200153 upvotes and 6861 comments",
+      "source_name": "r/worldnews",
+      "category": "worldnews",
+      "metadata": {
+        "score": 200153,
+        "num_comments": 6861,
+        "subreddit": "worldnews"
+      }
+    },
+    {
+      "id": "96e053075e9dccc667e182668337da14",
+      "source_api": "Reddit",
+      "title": "Two weeks before his inauguration, Donald J. Trump was shown highly classified intelligence indicating that President Vladimir V. Putin of Russia had personally ordered complex cyberattacks to sway the 2016 American election",
+      "url": "https://www.nytimes.com/2018/07/18/world/europe/trump-intelligence-russian-election-meddling-.html?hp&action=click&pgtype=Homepage&clickSource=story-heading&module=a-lede-package-region&region=top-news&WT.nav=top-news",
+      "published_at": "2025-11-13T12:42:58.399173",
+      "author": "Reddit User",
+      "description": "Reddit post with 189355 upvotes and 17964 comments",
+      "source_name": "r/worldnews",
+      "category": "worldnews",
+      "metadata": {
+        "score": 189355,
+        "num_comments": 17964,
+        "subreddit": "worldnews"
+      }
+    },
+    {
+      "id": "04f80ea2aa7728a3e43ed6002d8ec007",
+      "source_api": "Reddit",
+      "title": "Queen Elizabeth II has died, Buckingham Palace announces",
+      "url": "https://www.bbc.co.uk/news/uk-61585886",
+      "published_at": "2025-11-13T12:42:58.399181",
+      "author": "Reddit User",
+      "description": "Reddit post with 189026 upvotes and 16345 comments",
+      "source_name": "r/worldnews",
+      "category": "worldnews",
+      "metadata": {
+        "score": 189026,
+        "num_comments": 16345,
+        "subreddit": "worldnews"
+      }
+    },
+    {
+      "id": "a51a736c56221233400b85993a437c5a",
+      "source_api": "NewsAPI",
+      "title": "JFK’s grandson Jack Schlossberg is running for a US House seat in New York - AP News",
+      "url": "https://apnews.com/article/jack-schlossberg-house-new-york-jerry-nadler-6c924e46e00fa2ba7df903921f92091b",
+      "published_at": "2025-11-12T18:03:00Z",
+      "author": null,
+      "description": "John F. Kennedy’s grandson Jack Schlossberg is making a run for the U.S. House next year. He said Tuesday that he is aiming to win a seat in New York City that'll be vacated by longtime Democratic Rep. Jerry Nadler. Schlossberg has drummed up a large followin…",
+      "source_name": "Associated Press",
+      "category": "associated-press",
+      "metadata": {
+        "content": "NEW YORK (AP) John F. Kennedys grandson Jack Schlossberg is running for the U.S. House next year, announcing Tuesday that hes seeking a congressional seat in New York City that will be vacated by lon… [+1737 chars]",
+        "url_to_image": "https://dims.apnews.com/dims4/default/5bfcb19/2147483647/strip/true/crop/5066x2850+0+264/resize/1440x810!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2F1b%2F86%2F282e0a424c711d1bfaac7fef6f4d%2Fb80a7696dd0746279cc2a876cef47789"
+      }
+    },
+    {
+      "id": "8d9ed05f5536858c6752fc30aa114ef7",
+      "source_api": "NewsAPI",
+      "title": "Our first look at the Steam Machine, Valve’s ambitious new game console - The Verge",
+      "url": "https://www.theverge.com/tech/818111/valve-steam-machine-hands-on-preview-specs-announcement",
+      "published_at": "2025-11-12T18:00:00Z",
+      "author": "Sean Hollister",
+      "description": "Valve has announced the Steam Machine, a tiny living room gaming PC, and here’s The Verge’s hands-on.",
+      "source_name": "The Verge",
+      "category": "the-verge",
+      "metadata": {
+        "content": "<ul><li></li><li></li><li></li></ul>\r\nOur first look at the Steam Machine, Valves ambitious new game console\r\nCan Valves tiny box take on Microsoft and Sony?\r\nby\r\nSean HollisterClose\r\nSean Hollister\r… [+11747 chars]",
+        "url_to_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/11/258049_Valve_2025_EverythingTimeStudio_0061.jpg?quality=90&strip=all&crop=0%2C10.820244328098%2C100%2C78.359511343805&w=1200"
+      }
+    },
+    {
+      "id": "0b433d0d1b773c363305cf99c9fe0215",
+      "source_api": "NewsAPI",
+      "title": "What a monster explosion detected on a star could mean for life beyond Earth - The Washington Post",
+      "url": "https://www.washingtonpost.com/science/2025/11/12/coronal-mass-ejections-red-dwarf-star-life/",
+      "published_at": "2025-11-12T17:31:31Z",
+      "author": "Kasha Patel",
+      "description": "For the first time, astronomers have detected a coronal mass ejection from another star besides our sun.",
+      "source_name": "The Washington Post",
+      "category": "the-washington-post",
+      "metadata": {
+        "content": "For the first time, astronomers have detected a massive eruption severe enough to devastate the atmosphere of a nearby planet from another star besides our sun.\r\nScientists have been on the hunt for … [+145 chars]",
+        "url_to_image": "https://www.washingtonpost.com/wp-apps/imrs.php?src=https://arc-anglerfish-washpost-prod-washpost.s3.amazonaws.com/public/2XP4OOOVQ5ES5M2K3WYVBEI6SU.jpg&w=1440"
+      }
+    },
+    {
+      "id": "46719c22f9d91add329c6c24e9fbc3f8",
+      "source_api": "NewsAPI",
+      "title": "‘Devil Wears Prada 2’ Teaser Trailer: Meryl Streep, Anne Hathaway Return to Beloved Roles - The Hollywood Reporter",
+      "url": "http://www.hollywoodreporter.com/movies/movie-news/devil-wears-prada-2-trailer-meryl-streep-anne-hathaway-1236425047/",
+      "published_at": "2025-11-12T17:13:46Z",
+      "author": "James Hibberd",
+      "description": "First footage from the long-awaited sequel released by 20th Century Studios.",
+      "source_name": "Hollywood Reporter",
+      "category": null,
+      "metadata": {
+        "content": "A short-but-sweet teaser trailer for The Devil Wears Prada 2 shows the return of Meryl Streep and Anne Hathaway to their iconic roles. \r\nThe first footage (below) shows Streep’s Miranda and Hathaway’… [+1706 chars]",
+        "url_to_image": "https://www.hollywoodreporter.com/wp-content/uploads/2025/11/The-Devil-Wears-Prada.png?crop=191px%2C0px%2C2188px%2C1226px&resize=1440%2C810"
+      }
+    },
+    {
+      "id": "3c5addfbe270225b3cd188b26b07703f",
+      "source_api": "NewsAPI",
+      "title": "Small grocers and convenience stores feel an impact as customers go without SNAP benefits - AP News",
+      "url": "https://apnews.com/article/snap-food-benefits-groceries-stores-shutdown-e52af573b4b29beae9cb193892998b0c",
+      "published_at": "2025-11-12T16:53:00Z",
+      "author": "Dee-Ann Durbin",
+      "description": "Some small grocery stores and neighborhood convenience stores are eager for the U.S. government shutdown to end and for their customers to start receiving federal food aid again. Late last month, the Trump administration froze funding for the SNAP benefits th…",
+      "source_name": "Associated Press",
+      "category": "associated-press",
+      "metadata": {
+        "content": "A little more than a year ago, Ryan Sprankle welcomed President Donald Trump to one of the three grocery stores his family owns near Pittsburgh. Trump was on the campaign trail; they talked about hig… [+5288 chars]",
+        "url_to_image": "https://dims.apnews.com/dims4/default/06a14a1/2147483647/strip/true/crop/5905x3322+0+308/resize/1440x810!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Ff2%2F56%2Ff423160a2fb9c47c9cba8150c4c5%2Fcf7612c0908b40cc9b4f49862e1de030"
+      }
+    },
+    {
+      "id": "dbb76379bb445a8a7fc15e99c3681f00",
+      "source_api": "NewsAPI",
+      "title": "TV reporter criticized over 'tasteless' response to death of food influencer with same name - Yahoo",
+      "url": "https://ew.com/michael-duarte-dead-tv-reporter-criticized-response-11847774",
+      "published_at": "2025-11-12T16:37:39Z",
+      "author": "https://www.facebook.com/entertainmentweekly",
+      "description": "TV reporter Michael J. Duarte was criticized for what users called a 'tasteless' response to the death of a food influencer who shared his name.",
+      "source_name": "Entertainment Weekly",
+      "category": "entertainment-weekly",
+      "metadata": {
+        "content": "An NBC television reporter in Los Angeles has drawn criticism over his viral reaction to the death of a food influencer who shared his first and last name.\r\nAfter courting Monday more than 153,000 li… [+2227 chars]",
+        "url_to_image": "https://ew.com/thmb/A2MsSXUd0sJeJDGP5yxHl2DGHKc=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/Michael-J-Duarte-Michael-Duarte-111225-e2f53ea0d85a477c81882b099f2e4d59.jpg"
+      }
+    },
+    {
+      "id": "6c0e04960cd4995e88d7fef7584810ab",
+      "source_api": "NewsAPI",
+      "title": "Greetings from the Arctic Circle, where an icebreaker ship drew polar bears' attention - NPR",
+      "url": "https://www.npr.org/2025/11/12/g-s1-95878/polar-bear-arctic-circle-northwest-passage-canada",
+      "published_at": "2025-11-12T16:35:07Z",
+      "author": "",
+      "description": "Far-Flung Postcards is a weekly series in which NPR's international team shares moments from their lives and work around the world.",
+      "source_name": "NPR",
+      "category": null,
+      "metadata": {
+        "content": "Far-Flung Postcards is a weekly series in which NPR's international team shares moments from their lives and work around the world.\r\nGrowing up in Canada, I always considered the Arctic part of my ba… [+1675 chars]",
+        "url_to_image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2600x1463+0+0/resize/1400/quality/100/format/jpeg/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fc8%2F89%2Fb78ced1e4ec3af50efe26217cb7d%2Ffarflungpostcard-polar-bear.jpg"
+      }
+    },
+    {
+      "id": "725cba1108f0ef9438d34b4863f48e8c",
+      "source_api": "NewsAPI",
+      "title": "Air travel chaos will linger long after the government reopens - The Verge",
+      "url": "https://www.theverge.com/transportation/818878/air-travel-delay-cancel-government-shutdown-faa",
+      "published_at": "2025-11-12T16:30:54Z",
+      "author": "Darryl Campbell",
+      "description": "The government is preparing to reopen, but air travel is unlikely to go back to normal. Every delay and cancellation cascades through the system. When disruptions occur, recovery can be complex.",
+      "source_name": "The Verge",
+      "category": "the-verge",
+      "metadata": {
+        "content": "<ul><li></li><li></li><li></li></ul>\r\nWhen disruptions occur, recovery can be complex.\r\nWhen disruptions occur, recovery can be complex.\r\nby\r\nDarryl CampbellClose\r\nDarryl Campbell\r\nPosts from this au… [+5999 chars]",
+        "url_to_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/11/gettyimages-2245549106.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200"
+      }
+    },
+    {
+      "id": "ed1c96795f5773286f80c9fb92e140eb",
+      "source_api": "NewsAPI",
+      "title": "New Epstein emails that mention Trump released by House Democrats - live updates - BBC",
+      "url": "https://www.bbc.com/news/live/c2dr3z9egljt",
+      "published_at": "2025-11-12T16:11:56Z",
+      "author": "https://www.facebook.com/bbcnews",
+      "description": "The White House says the victim - whose name is redacted in the emails - is the late Virginia Giuffre.",
+      "source_name": "BBC News",
+      "category": null,
+      "metadata": {
+        "content": "Two of the alleged exchanges in the emails released today by House Democrats are between Epstein and the author Michael Wolff, who has written four books on Donald Trump and interviewed Epstein.\r\nDec… [+1776 chars]",
+        "url_to_image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3590/live/d11d4120-bfd5-11f0-8456-eff94716b162.jpg"
+      }
+    },
+    {
+      "id": "0a5f8fb3a594fbdc707f71547a76eb8b",
+      "source_api": "NewsAPI",
+      "title": "Toyota opens new U.S. battery plant, confirms $10 billion in new investments - CNBC",
+      "url": "https://www.cnbc.com/2025/11/12/toyota-battery-plant-north-carolina.html",
+      "published_at": "2025-11-12T16:10:47Z",
+      "author": "Michael Wayland",
+      "description": "Toyota started production at a $13.9 billion U.S. battery plant and confirmed plans to invest up to $10 billion more than expected domestically over five years.",
+      "source_name": "CNBC",
+      "category": null,
+      "metadata": {
+        "content": "Toyota Motor on Wednesday said it has started production at a new $13.9 billion battery plant in North Carolina and confirmed plans to invest up to $10 billion more than previously expected over the … [+1317 chars]",
+        "url_to_image": "https://image.cnbcfm.com/api/v1/image/108134295-1745263978236-NYIAS_DeVries_04162025-128.jpg?v=1745264614&w=1920&h=1080"
+      }
+    },
+    {
+      "id": "3eadd8ad3bb9c7a7b86c3535705b8f6e",
+      "source_api": "NewsAPI",
+      "title": "Review: New Framework Laptop 16 takes a fresh stab at the upgradeable laptop GPU - Ars Technica",
+      "url": "https://arstechnica.com/gadgets/2025/11/review-new-framework-laptop-16-takes-a-fresh-stab-at-the-upgradeable-laptop-gpu/",
+      "published_at": "2025-11-12T16:00:39Z",
+      "author": "Andrew Cunningham",
+      "description": "New components make it more useful and powerful but no less odd.",
+      "source_name": "Ars Technica",
+      "category": "ars-technica",
+      "metadata": {
+        "content": null,
+        "url_to_image": "https://cdn.arstechnica.net/wp-content/uploads/2025/11/IMG_1624-1152x648.jpeg"
+      }
+    },
+    {
+      "id": "a4f8121e44c66a4f09f27d88dfd78cea",
+      "source_api": "NewsAPI",
+      "title": "Venezuela launches huge military exercise as U.S. Navy flotilla nears Caribbean waters - CBS News",
+      "url": "https://www.cbsnews.com/news/venezuela-military-mobilization-us-navy-flotilla-nears-caribbean-uss-ford/",
+      "published_at": "2025-11-12T16:00:03Z",
+      "author": "Haley  Ott",
+      "description": "Venezuela has announced a major military exercise, reportedly involving 200,000 troops, as a U.S. Navy flotilla nears Caribbean waters.",
+      "source_name": "CBS News",
+      "category": "cbs-news",
+      "metadata": {
+        "content": "Venezuela announced Tuesday that it was launching a massive military exercise across the country, reportedly involving some 200,000 forces, in response to the increasing presence of U.S. military ass… [+3602 chars]",
+        "url_to_image": "https://assets1.cbsnewsstatic.com/hub/i/r/2025/11/12/ccc08833-1467-46c7-a469-745e979f94d1/thumbnail/1200x630/e66ad97ea2c9f58ede7faba75e3c0a0e/cbsn-fusion-navy-moves-worlds-most-sophisticated-carrier-closer-to-venezuela-as-boat-strikes-continue-thumbnail.jpg"
+      }
+    },
+    {
+      "id": "83125fd8755ad3d446140494f07119a8",
+      "source_api": "NewsAPI",
+      "title": "Cleto Escobedo III, leader of Jimmy Kimmel's house band, dies at 59 - NPR",
+      "url": "https://www.npr.org/2025/11/12/nx-s1-5606911/cleto-escobedo-dead-jimmy-kimmel-band",
+      "published_at": "2025-11-12T15:55:44Z",
+      "author": "",
+      "description": "Escobedo had been leading Kimmel's house band since the show launched in 2003. The musician and the comedian were childhood friends in Las Vegas.",
+      "source_name": "NPR",
+      "category": null,
+      "metadata": {
+        "content": "As a kid growing up in Las Vegas, Cleto Escobedo and his best friend delighted in playing pranks together.\r\n\"We kind of had the same sense of humor,\" he recalled in a 2022 oral history interview with… [+2371 chars]",
+        "url_to_image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2009x1130+0+393/resize/1400/quality/100/format/jpeg/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F48%2F94%2Fe8212b284be8aa9b31bbe6cfbaca%2Fgettyimages-595227328.jpg"
+      }
+    },
+    {
+      "id": "78bcd871b8722a4749114f2ecb3de352",
+      "source_api": "NewsAPI",
+      "title": "Fifty-year mortgages and $2,000 cheques: What's behind Trump's affordability drive? - BBC",
+      "url": "https://www.bbc.com/news/articles/c231y3dm8jko",
+      "published_at": "2025-11-12T15:48:06Z",
+      "author": null,
+      "description": "The US president is increasingly focusing on affordability amid growing public pessimism on the economy.",
+      "source_name": "BBC News",
+      "category": null,
+      "metadata": {
+        "content": "Anthony ZurcherNorth America correspondent\r\nTrump has floated the idea of payments for Americans based on tariff revenue\r\nFacing growing public pessimism about his handling of the economy, US Preside… [+6816 chars]",
+        "url_to_image": "https://ichef.bbci.co.uk/news/1024/branded_news/df25/live/a3aa7810-bfd6-11f0-8bee-9be167c22f3b.jpg"
+      }
+    },
+    {
+      "id": "174524273632d4ec206a252dd0c969ff",
+      "source_api": "NewsAPI",
+      "title": "Rumors swirl of a plot to oust Keir Starmer as the embattled British leader denies attacking his rivals - CNN",
+      "url": "https://www.cnn.com/2025/11/12/uk/starmer-leadership-plot-streeting-intl",
+      "published_at": "2025-11-12T15:37:59Z",
+      "author": "Christian Edwards",
+      "description": "British Prime Minister Keir Starmer was forced Wednesday to address reports that rivals in his Labour Party are plotting to replace him as leader, just two weeks ahead of a government budget announcement that could worsen his already dire poll ratings.",
+      "source_name": "CNN",
+      "category": "cnn",
+      "metadata": {
+        "content": "British Prime Minister Keir Starmer was forced Wednesday to address reports that rivals in his Labour Party are plotting to replace him as leader, just two weeks ahead of a government budget announce… [+3697 chars]",
+        "url_to_image": "https://media.cnn.com/api/v1/images/stellar/prod/ap25316436928348.jpg?c=16x9&q=w_800,c_fill"
+      }
+    },
+    {
+      "id": "9d0950417a17f1ac00e256d3d5a4dcda",
+      "source_api": "NewsAPI",
+      "title": "The U.S. saw vivid northern lights as far south as Florida — and more could be coming - NPR",
+      "url": "https://www.npr.org/2025/11/12/nx-s1-5274739/northern-lights-aurora-borealis-solar-storms",
+      "published_at": "2025-11-12T15:19:21Z",
+      "author": "Rachel Treisman",
+      "description": "Strong geomagnetic storms brought colorful northern lights to the skies above many states on Tuesday night. Forecasters are expecting more on Wednesday.",
+      "source_name": "NPR",
+      "category": null,
+      "metadata": {
+        "content": "Geomagnetic storms brought the northern lights to much of the U.S. on Tuesday night, painting the sky in vibrant hues of green and pink.\r\nThe Aurora Borealis was spotted in a large swath of states, i… [+4456 chars]",
+        "url_to_image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8164x4592+0+1531/resize/1400/quality/100/format/jpeg/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fab%2F9f%2F4204d93c4931945629513ce37b85%2Fgettyimages-2245755012.jpg"
+      }
+    },
+    {
+      "id": "da421fd707181e61213fc6157ef8a634",
+      "source_api": "NewsAPI",
+      "title": "Treatment of Venezuelan migrants held at Salvadoran prison at U.S. request amounted to \"arbitrary detention\" and \"torture,\" report argues - CBS News",
+      "url": "https://www.cbsnews.com/news/venezuelan-migrants-el-salvador-cecot/",
+      "published_at": "2025-11-12T14:53:00Z",
+      "author": "Camilo  Montoya-Galvez",
+      "description": "A report released by human rights groups found that the treatment of Venezuelan migrants imprisoned in El Salvador's CECOT prison amounted to arbitrary detention and enforced disappearance.",
+      "source_name": "CBS News",
+      "category": "cbs-news",
+      "metadata": {
+        "content": "A report released Wednesday by human rights groups determined that the deportation and treatment of more than 200 Venezuelan migrants imprisoned in El Salvador for months at the request of the U.S. a… [+3257 chars]",
+        "url_to_image": "https://assets2.cbsnewsstatic.com/hub/i/r/2025/04/11/e38aa060-28b7-421c-9741-1c9e084a4638/thumbnail/1200x630/57631939f0b5f6fefc3c8ac5e4b0f276/gettyimages-2207967273.jpg"
+      }
+    },
+    {
+      "id": "14ca7387e7c86f00c488be994187e224",
+      "source_api": "NewsAPI",
+      "title": "iPhone 18 Pro Max will be thicker and heavier than ever, says leaker - 9to5Mac",
+      "url": "https://9to5mac.com/2025/11/12/iphone-18-pro-max-will-be-thicker-and-heavier-than-ever-says-leaker/",
+      "published_at": "2025-11-12T14:26:00Z",
+      "author": "Ryan Christoffel",
+      "description": "A new leak says the iPhone 18 Pro Max will get even thicker and heavier than iPhone 17 Pro Max, potentially giving users even more battery.",
+      "source_name": "9to5Mac",
+      "category": null,
+      "metadata": {
+        "content": "Apple went all-in on the Pro angle with its iPhone 17 Pro and Pro Max, making the models thicker and heavier than their predecessors. Now, one leaker says the same thing will happen against next year… [+1497 chars]",
+        "url_to_image": "https://i0.wp.com/9to5mac.com/wp-content/uploads/sites/6/2025/10/iphone-17-pro-blue.jpg?resize=1200%2C628&quality=82&strip=all&ssl=1"
+      }
+    },
+    {
+      "id": "94d89638e422cf6f2f7f41949afe2019",
+      "source_api": "NewsAPI",
+      "title": "How AI Notification Summaries work on the Pixel 9 and 10 - 9to5Google",
+      "url": "http://9to5google.com/2025/11/12/pixel-ai-notification-summaries/",
+      "published_at": "2025-11-12T14:05:00Z",
+      "author": "Abner Li",
+      "description": "With the November 2025 Feature Drop, Google announced AI Notification Summaries for the latest Pixel phones...",
+      "source_name": "9to5google.com",
+      "category": null,
+      "metadata": {
+        "content": "With the November 2025 Feature Drop, Google announced AI Notification Summaries for the latest Pixel phones. The capability is rolling out now, and heres how it works.\r\nTo enable on the Pixel 9 and 1… [+1402 chars]",
+        "url_to_image": "https://i0.wp.com/9to5google.com/wp-content/uploads/sites/4/2025/11/Pixel-AI-Notification-Summaries-cover.jpg?resize=1200%2C628&quality=82&strip=all&ssl=1"
+      }
+    },
+    {
+      "id": "58a0b131bc7ccdc728eb5e2a8f3f409a",
+      "source_api": "NewsAPI",
+      "title": "US Mint in Philadelphia to press final penny as the 1-cent coin gets canceled - AP News",
+      "url": "https://apnews.com/article/us-mint-treasury-department-penny-end-production-86139df5644ef0885a9baf98e9677380",
+      "published_at": "2025-11-12T13:57:00Z",
+      "author": "Maryclaire Dale",
+      "description": "The U.S. Mint in Philadelphia is set to strike its last circulating penny as the president has canceled the 1-cent coin. President Donald Trump has ordered its demise as costs climb to nearly 4 cents per penny and the 1-cent valuation becomes somewhat obsolet…",
+      "source_name": "Associated Press",
+      "category": "associated-press",
+      "metadata": {
+        "content": "PHILADELPHIA (AP) The U.S. Mint in Philadelphia is set to strike its last circulating penny on Wednesday as the president has canceled the 1-cent coin.\r\nPresident Donald Trump has ordered its demise … [+2905 chars]",
+        "url_to_image": "https://dims.apnews.com/dims4/default/a5d786a/2147483647/strip/true/crop/6000x3375+0+312/resize/1440x810!/quality/90/?url=https%3A%2F%2Fassets.apnews.com%2Fef%2F81%2F4d0f4a2294335159f5cd47b621f0%2Fee0d2e90dc634aae90a7cbea4d932525"
+      }
+    },
+    {
+      "id": "f3930cbab16dba807b52b6c5453f1e18",
+      "source_api": "NewsAPI",
+      "title": "The first Toy Story 5 teaser threatens the toys with a tablet - The Verge",
+      "url": "https://www.theverge.com/news/818762/toy-story-5-pixar-disney-first-teaser-trailer",
+      "published_at": "2025-11-12T13:44:54Z",
+      "author": "Jess Weatherbed",
+      "description": "﻿iPad kids are the next Disney villains.",
+      "source_name": "The Verge",
+      "category": "the-verge",
+      "metadata": {
+        "content": "<ul><li></li><li></li><li></li></ul>\r\niPad kids are the next Disney villains.\r\niPad kids are the next Disney villains.\r\nby\r\nJess WeatherbedClose\r\nJess Weatherbed\r\nPosts from this author will be added… [+2428 chars]",
+        "url_to_image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/11/Toy-Story-5-trailer-screenshot.jpg?quality=90&strip=all&crop=0%2C9.3210096183715%2C100%2C81.357980763257&w=1200"
+      }
+    },
+    {
+      "id": "b3daf80b5fb209561591ec344447ed56",
+      "source_api": "NewsAPI",
+      "title": "Jameis Winston moves ahead of Russell Wilson, will start if Jaxson Dart can’t - NBC Sports",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jameis-winston-moves-ahead-of-russell-wilson-will-start-if-jaxson-dart-cant",
+      "published_at": "2025-11-12T13:01:41Z",
+      "author": "Michael David Smith",
+      "description": "The Giants have a new No. 2 quarterback, as Winston has moved up the depth chart and Wilson has moved down.",
+      "source_name": "NBCSports.com",
+      "category": null,
+      "metadata": {
+        "content": "The Giants have a new No. 2 quarterback. Who might need to be their No. 1 quarterback on Sunday against the Packers.\r\nJameis Winston has leapfrogged Russell Wilson on the Giants quarterback depth cha… [+1006 chars]",
+        "url_to_image": "https://nbcsports.brightspotcdn.com/dims4/default/4f7ae86/2147483647/strip/true/crop/4903x2758+0+217/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F67%2F49%2F1cbacf41410db9058921d91a1841%2Fhttps-delivery-gettyimages.com%2Fdownloads%2F2243694348"
+      }
+    },
+    {
+      "id": "7075b3994ff771eda31702ee57e0ef80",
+      "source_api": "NewsAPI",
+      "title": "MAGA grills Donald Trump over H-1B shift: ‘POTUS turned his back on Americans, sold us out to foreigners’ - The Times of India",
+      "url": "https://timesofindia.indiatimes.com/world/us/maga-grills-donald-trump-over-h-1b-shift-potus-turned-his-back-on-americans-sold-us-out-to-foreigners/articleshow/125275111.cms",
+      "published_at": "2025-11-12T12:54:00Z",
+      "author": "TOI World Desk",
+      "description": "US News: President Trump's recent remarks on H-1B visas have ignited a backlash from his MAGA base. He suggested the U.S. needs more skilled foreign workers, a",
+      "source_name": "The Times of India",
+      "category": "the-times-of-india",
+      "metadata": {
+        "content": null,
+        "url_to_image": "https://static.toiimg.com/thumb/msid-125275431,width-1070,height-580,imgsize-616741,resizemode-75,overlay-toi_sw,pt-32,y_pad-40/photo.jpg"
+      }
+    }
+  ],
+  "sources_breakdown": {
+    "Reddit_Hot": 5,
+    "Guardian": 5,
+    "Mediastack": 5,
+    "Reddit_Top": 5,
+    "NewsAPI": 23
+  }
+}

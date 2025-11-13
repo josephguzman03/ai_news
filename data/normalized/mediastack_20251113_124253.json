@@ -1,0 +1,90 @@
+{
+  "metadata": {
+    "source": "Mediastack",
+    "fetch_timestamp": "2025-11-13T12:42:53.300935",
+    "article_count": 5,
+    "normalized": true
+  },
+  "articles": [
+    {
+      "id": "50b503e375d1930018c58378286c65e8",
+      "source_api": "Mediastack",
+      "title": "LightPath Technologies (NASDAQ:LPTH) Price Target Raised to $11.00 at LADENBURG THALM/SH SH",
+      "url": "https://www.marketbeat.com/instant-alerts/lightpath-technologies-nasdaqlpth-price-target-raised-to-1100-at-ladenburg-thalmsh-sh-2025-11-12/",
+      "published_at": "2025-11-13T20:01:29+00:00",
+      "author": null,
+      "description": "LADENBURG THALM/SH SH upped their price objective on shares of LightPath Technologies from $9.00 to $11.00 and gave the company a \"buy\" rating in a research note on Wednesday.",
+      "source_name": "lulegacy",
+      "category": "general",
+      "metadata": {
+        "country": "us",
+        "language": "en",
+        "image": null
+      }
+    },
+    {
+      "id": "6852683718d65361eeece5a5718315fe",
+      "source_api": "Mediastack",
+      "title": "10x Genomics on the “last mile” problem in single-cell analysis",
+      "url": "https://www.rdworldonline.com/10x-genomics-on-the-last-mile-problem-in-single-cell-analysis/",
+      "published_at": "2025-11-13T19:59:59+00:00",
+      "author": "Brian Buntz",
+      "description": "As 10x Genomics plugs Anthropic&#8217;s Claude into its cloud analysis stack, Michael Schnall-Levin, the company&#8217;s chief technology officer, is less interested in the novelty of &#8220;natural-language pipelines&#8221; than in solving a stubborn problem he calls the last mile of single-cell analysis. For years, 10x has invested heavily in software and visualization tools to automate early-stage&#8230;The post 10x Genomics on the “last mile” problem in single-cell analysis appeared first on Research & Development World.",
+      "source_name": "rdmag",
+      "category": "general",
+      "metadata": {
+        "country": "us",
+        "language": "en",
+        "image": null
+      }
+    },
+    {
+      "id": "dbcd7da15503b8539e59d3eaf8a93452",
+      "source_api": "Mediastack",
+      "title": "Jumia Technologies (NYSE:JMIA) Releases Earnings Results",
+      "url": "https://www.marketbeat.com/instant-alerts/jumia-technologies-nysejmia-releases-earnings-results-2025-11-12/",
+      "published_at": "2025-11-13T19:59:06+00:00",
+      "author": null,
+      "description": "Jumia Technologies (NYSE:JMIA - Get Free Report) issued its earnings results on Wednesday. The company reported ($999.00) EPS for the quarter. Jumia Technologies had a negative net margin of 42.52% and a negative return on equity of 89.98%.",
+      "source_name": "lulegacy",
+      "category": "general",
+      "metadata": {
+        "country": "us",
+        "language": "en",
+        "image": null
+      }
+    },
+    {
+      "id": "e12bfa703a9c6d0550b8d80f638a6d1f",
+      "source_api": "Mediastack",
+      "title": "New biosensor technology maps enzyme mystery inside cells",
+      "url": "https://phys.org/news/2025-11-biosensor-technology-enzyme-mystery-cells.html",
+      "published_at": "2025-11-13T19:47:55+00:00",
+      "author": null,
+      "description": "Cornell researchers have developed a powerful new biosensor that reveals, in unprecedented detail, how and where kinases—enzymes that control nearly all cellular processes—turn on and off inside living cells.",
+      "source_name": "Phys.org - News And Articles On Science And Technology",
+      "category": "science",
+      "metadata": {
+        "country": "us",
+        "language": "en",
+        "image": "https://scx1.b-cdn.net/csz/news/tmb/2025/new-biosensor-technolo.jpg"
+      }
+    },
+    {
+      "id": "26a5ecfb460a024ab8c22b39a31a3bae",
+      "source_api": "Mediastack",
+      "title": "Who is buying VR and XR headsets anyway?",
+      "url": "https://www.theverge.com/tech/820416/vr-xr-headsets-vision-pro-galaxy-xr-steam-frame-enterprise",
+      "published_at": "2025-11-13T19:45:48+00:00",
+      "author": "Victoria Song",
+      "description": "From the outside, it looks like virtual and mixed reality is having a moment. Three new headsets have launched or been announced in the last month: Apple's M5 Vision Pro, the Samsung Galaxy XR, and, just this week, Valve announced the Steam Frame. Given the marketing, you might assume that means Big Tech thinks this tech finally has some mass-market appeal. But, in the nearly 60 years since the first-ever VR headset, one thing remains true: this isn't the next iPhone. \"Let's put it this way,\" says Gartner's Tuong Huy Nguyen, a director analyst on Gartner's emerging technologies and trends team...",
+      "source_name": "The Verge",
+      "category": "technology",
+      "metadata": {
+        "country": "us",
+        "language": "en",
+        "image": null
+      }
+    }
+  ]
+}
