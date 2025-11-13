@@ -1,17 +1,17 @@
 {
   "metadata": {
     "source": "Reddit_Top",
-    "fetch_timestamp": "2025-11-13T12:42:53.322726",
+    "fetch_timestamp": "2025-11-13T14:10:25.663087",
     "article_count": 5,
     "normalized": true
   },
   "articles": [
     {
-      "id": "b6a4aa4d2ac4d487ba4407c2278ff915",
+      "id": "7dc6bb9590894975a642b03b14f31246",
       "source_api": "Reddit",
       "title": "An anti-gay Hungarian politician has resigned after being caught by police fleeing a 25-man orgy through a window",
       "url": "https://www.businessinsider.com/hungarian-mep-resigns-breaking-covid-rules-gay-orgy-brussels-2020-12",
-      "published_at": "2025-11-13T12:42:53.322626",
+      "published_at": "2025-11-13T14:10:25.663033",
       "author": "Reddit User",
       "description": "Reddit post with 204547 upvotes and 8363 comments",
       "source_name": "r/worldnews",
@@ -23,65 +23,65 @@
       }
     },
     {
-      "id": "b099b97895696d245ccc48aeee5054ff",
+      "id": "b7c69d00a0e0bf600ef28152ae7ff684",
       "source_api": "Reddit",
       "title": "Trump Impeached for Abuse of Power",
       "url": "https://www.nytimes.com/interactive/2019/12/18/us/politics/trump-impeachment-vote.html",
-      "published_at": "2025-11-13T12:42:53.322653",
+      "published_at": "2025-11-13T14:10:25.663048",
       "author": "Reddit User",
-      "description": "Reddit post with 202897 upvotes and 19947 comments",
+      "description": "Reddit post with 202902 upvotes and 19947 comments",
       "source_name": "r/worldnews",
       "category": "worldnews",
       "metadata": {
-        "score": 202897,
+        "score": 202902,
         "num_comments": 19947,
         "subreddit": "worldnews"
       }
     },
     {
-      "id": "9eeaa26ffa72c9e5b04c7a344382c6d4",
+      "id": "74dc63db82b5bd19605d51fdcfd73683",
       "source_api": "Reddit",
       "title": "Vladimir Putin's black belt revoked by international taekwondo organization",
       "url": "https://www.newsweek.com/vladimir-putins-black-belt-revoked-international-taekwondo-organization-1683304",
-      "published_at": "2025-11-13T12:42:53.322673",
+      "published_at": "2025-11-13T14:10:25.663058",
       "author": "Reddit User",
-      "description": "Reddit post with 200153 upvotes and 6861 comments",
+      "description": "Reddit post with 200152 upvotes and 6861 comments",
       "source_name": "r/worldnews",
       "category": "worldnews",
       "metadata": {
-        "score": 200153,
+        "score": 200152,
         "num_comments": 6861,
         "subreddit": "worldnews"
       }
     },
     {
-      "id": "362f2afe8aa355c27766acb0d282be2b",
+      "id": "7f7e958723ace6ef294ccddc3b9c0472",
       "source_api": "Reddit",
       "title": "Two weeks before his inauguration, Donald J. Trump was shown highly classified intelligence indicating that President Vladimir V. Putin of Russia had personally ordered complex cyberattacks to sway the 2016 American election",
       "url": "https://www.nytimes.com/2018/07/18/world/europe/trump-intelligence-russian-election-meddling-.html?hp&action=click&pgtype=Homepage&clickSource=story-heading&module=a-lede-package-region&region=top-news&WT.nav=top-news",
-      "published_at": "2025-11-13T12:42:53.322693",
+      "published_at": "2025-11-13T14:10:25.663068",
       "author": "Reddit User",
-      "description": "Reddit post with 189355 upvotes and 17964 comments",
+      "description": "Reddit post with 189354 upvotes and 17964 comments",
       "source_name": "r/worldnews",
       "category": "worldnews",
       "metadata": {
-        "score": 189355,
+        "score": 189354,
         "num_comments": 17964,
         "subreddit": "worldnews"
       }
     },
     {
-      "id": "2814db6bfd24bb7c726b8bde21a2ff83",
+      "id": "51228f71f0e5dab4d246cf7ffcbb2165",
       "source_api": "Reddit",
       "title": "Queen Elizabeth II has died, Buckingham Palace announces",
       "url": "https://www.bbc.co.uk/news/uk-61585886",
-      "published_at": "2025-11-13T12:42:53.322711",
+      "published_at": "2025-11-13T14:10:25.663077",
       "author": "Reddit User",
-      "description": "Reddit post with 189026 upvotes and 16345 comments",
+      "description": "Reddit post with 189028 upvotes and 16345 comments",
       "source_name": "r/worldnews",
       "category": "worldnews",
       "metadata": {
-        "score": 189026,
+        "score": 189028,
         "num_comments": 16345,
         "subreddit": "worldnews"
       }

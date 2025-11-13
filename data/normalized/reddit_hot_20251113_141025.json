@@ -1,88 +1,88 @@
 {
   "metadata": {
     "source": "Reddit_Hot",
-    "fetch_timestamp": "2025-11-13T12:42:53.074631",
+    "fetch_timestamp": "2025-11-13T14:10:25.443789",
     "article_count": 5,
     "normalized": true
   },
   "articles": [
     {
-      "id": "a3e02c354c4d3e34ccf3c84c6f672a5a",
+      "id": "21c158c27ab144b19a94b7f32a68c3a5",
       "source_api": "Reddit",
       "title": "/r/WorldNews Live Thread: Russian Invasion of Ukraine Day 1358, Part 1 (Thread #1505)",
       "url": "https://www.reddit.com/live/18hnzysb1elcs",
-      "published_at": "2025-11-13T12:42:53.074568",
+      "published_at": "2025-11-13T14:10:25.443722",
       "author": "Reddit User",
-      "description": "Reddit post with 515 upvotes and 66 comments",
+      "description": "Reddit post with 529 upvotes and 78 comments",
       "source_name": "r/worldnews",
       "category": "worldnews",
       "metadata": {
-        "score": 515,
-        "num_comments": 66,
+        "score": 529,
+        "num_comments": 78,
         "subreddit": "worldnews"
       }
     },
     {
-      "id": "a14e2361c6ccb184a423c097fef4bdf1",
+      "id": "edb24ff6ae3e1e4e4d134c96a12f6d31",
       "source_api": "Reddit",
       "title": "Iceland deems possible Atlantic current collapse a security risk",
       "url": "https://www.reuters.com/sustainability/cop/iceland-sees-security-risk-existential-threat-atlantic-ocean-currents-possible-2025-11-12/",
-      "published_at": "2025-11-13T12:42:53.074590",
+      "published_at": "2025-11-13T14:10:25.443743",
       "author": "Reddit User",
-      "description": "Reddit post with 4197 upvotes and 204 comments",
+      "description": "Reddit post with 6731 upvotes and 344 comments",
       "source_name": "r/worldnews",
       "category": "worldnews",
       "metadata": {
-        "score": 4197,
-        "num_comments": 204,
+        "score": 6731,
+        "num_comments": 344,
         "subreddit": "worldnews"
       }
     },
     {
-      "id": "976a6e051ba0880b490bb96f3d5b3d8e",
+      "id": "abf5e1ebfe936833d92f9cf85f475f2e",
       "source_api": "Reddit",
       "title": "Putin's Russia preparing for \"big war\" soon, Ukraine warns",
       "url": "https://www.newsweek.com/russia-ukraine-war-putin-nato-europe-zelensky-11038606",
-      "published_at": "2025-11-13T12:42:53.074600",
+      "published_at": "2025-11-13T14:10:25.443755",
       "author": "Reddit User",
-      "description": "Reddit post with 18279 upvotes and 1811 comments",
+      "description": "Reddit post with 19121 upvotes and 1874 comments",
       "source_name": "r/worldnews",
       "category": "worldnews",
       "metadata": {
-        "score": 18279,
-        "num_comments": 1811,
+        "score": 19121,
+        "num_comments": 1874,
         "subreddit": "worldnews"
       }
     },
     {
-      "id": "f745ea7f9fca9fe2b8e3fc1c47083ad3",
+      "id": "0e6decb8298e069a156dfd878436c20d",
       "source_api": "Reddit",
       "title": "Tehran taps run dry as water crisis deepens across Iran",
       "url": "https://www.reuters.com/sustainability/land-use-biodiversity/tehran-taps-run-dry-water-crisis-deepens-across-iran-2025-11-12/",
-      "published_at": "2025-11-13T12:42:53.074610",
+      "published_at": "2025-11-13T14:10:25.443766",
       "author": "Reddit User",
-      "description": "Reddit post with 1072 upvotes and 126 comments",
+      "description": "Reddit post with 1858 upvotes and 187 comments",
       "source_name": "r/worldnews",
       "category": "worldnews",
       "metadata": {
-        "score": 1072,
-        "num_comments": 126,
+        "score": 1858,
+        "num_comments": 187,
         "subreddit": "worldnews"
       }
     },
     {
-      "id": "c649f803fc1479249038eecc252163fb",
+      "id": "c21cfdbdbdeeb90132766bbd43d73794",
       "source_api": "Reddit",
-      "title": "Japan eyes tripling departure tax to grapple with overtourism",
-      "url": "https://asia.nikkei.com/business/travel-leisure/japan-eyes-tripling-departure-tax-to-grapple-with-overtourism",
-      "published_at": "2025-11-13T12:42:53.074619",
+      "title": "US ‘disappointed’ that Rolls-Royce will build UK’s first small modular reactors",
+      "url": "https://www.theguardian.com/environment/2025/nov/13/us-disappointed-that-rolls-royce-will-build-uks-first-small-modular-reactors",
+      "published_at": "2025-11-13T14:10:25.443776",
       "author": "Reddit User",
-      "description": "Reddit post with 11595 upvotes and 858 comments",
+      "description": "Reddit post with 1530 upvotes and 287 comments",
       "source_name": "r/worldnews",
       "category": "worldnews",
       "metadata": {
-        "score": 11595,
-        "num_comments": 858,
+        "score": 1530,
+        "num_comments": 287,
         "subreddit": "worldnews"
       }
     }

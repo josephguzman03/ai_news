@@ -161,7 +161,7 @@ def normalize_all_sources(results):
                 result['data']
             )
             normalized_results[source_name] = normalized_articles
-            print(f"✓ Normalized {len(normalized_articles)} articles from {source_name}")
+            print(f"Normalized {len(normalized_articles)} articles from {source_name}")
         else:
             normalized_results[source_name] = []
     

@@ -1,0 +1,90 @@
+{
+  "metadata": {
+    "source": "Guardian",
+    "fetch_timestamp": "2025-11-13T14:10:25.505377",
+    "article_count": 5,
+    "normalized": true
+  },
+  "articles": [
+    {
+      "id": "1f69c495b14b48fe5593fa5141427d1a",
+      "source_api": "Guardian",
+      "title": "Ronaldo sent off in Republic of Ireland’s 2-0 win over Portugal: World Cup 2026 qualifying – as it happened",
+      "url": "https://www.theguardian.com/football/live/2025/nov/13/republic-of-ireland-v-portugal-france-v-ukraine-world-cup-2026-qualifying-live",
+      "published_at": "2025-11-13T22:09:32Z",
+      "author": "Luke McLaughlin",
+      "description": "Troy Parrott scored both Ireland’s goals and Cristiano Ronaldo was sent off as the hosts kept their World Cup dream alive",
+      "source_name": "The Guardian",
+      "category": "Football",
+      "metadata": {
+        "section_id": "football",
+        "type": "liveblog",
+        "api_url": "https://content.guardianapis.com/football/live/2025/nov/13/republic-of-ireland-v-portugal-france-v-ukraine-world-cup-2026-qualifying-live"
+      }
+    },
+    {
+      "id": "924cbd80b5b761f5c7329c479e87121a",
+      "source_api": "Guardian",
+      "title": "Democrat Eric Swalwell faces federal criminal inquiry for alleged mortgage fraud",
+      "url": "https://www.theguardian.com/us-news/2025/nov/13/eric-swalwell-federal-criminal-inquiry-trump",
+      "published_at": "2025-11-13T22:05:24Z",
+      "author": "Rachel Leingang",
+      "description": "Latest target of Trump’s retribution campaign says ‘only thing I am surprised about is that it took him this long’",
+      "source_name": "The Guardian",
+      "category": "US news",
+      "metadata": {
+        "section_id": "us-news",
+        "type": "article",
+        "api_url": "https://content.guardianapis.com/us-news/2025/nov/13/eric-swalwell-federal-criminal-inquiry-trump"
+      }
+    },
+    {
+      "id": "2e32164b289fe80140f91c0839ae27a8",
+      "source_api": "Guardian",
+      "title": "England 2-0 Serbia: World Cup 2026 qualifying – as it happened",
+      "url": "https://www.theguardian.com/football/live/2025/nov/13/england-v-serbia-world-cup-2026-qualifying-live",
+      "published_at": "2025-11-13T22:04:59Z",
+      "author": "Scott Murray",
+      "description": "<strong>Minute-by-minute report:</strong> Bukayo Saka and Eberechi Eze scored the goals as England maintained their perfect record in Group K. Scott Murray was watching",
+      "source_name": "The Guardian",
+      "category": "Football",
+      "metadata": {
+        "section_id": "football",
+        "type": "liveblog",
+        "api_url": "https://content.guardianapis.com/football/live/2025/nov/13/england-v-serbia-world-cup-2026-qualifying-live"
+      }
+    },
+    {
+      "id": "b92d2e2fe39d1fb1a5d983b769151983",
+      "source_api": "Guardian",
+      "title": "Saka and Eze strikes sink Serbia as England maintain perfect World Cup qualifying record",
+      "url": "https://www.theguardian.com/football/2025/nov/13/england-serbia-world-cup-2026-qualifying-match-report",
+      "published_at": "2025-11-13T22:03:47Z",
+      "author": "David Hytner at Wembley",
+      "description": "Goals from Bukayo Saka and Eberechi Eze secured a 2-0 victory for England against Serbia at Wembley",
+      "source_name": "The Guardian",
+      "category": "Football",
+      "metadata": {
+        "section_id": "football",
+        "type": "article",
+        "api_url": "https://content.guardianapis.com/football/2025/nov/13/england-serbia-world-cup-2026-qualifying-match-report"
+      }
+    },
+    {
+      "id": "39d18b57439e04290c371e66e89df457",
+      "source_api": "Guardian",
+      "title": "Australia news live: Ley says Liberals will ‘step on the gas’ to lower power prices; ACT closes schools after health warning over play sand",
+      "url": "https://www.theguardian.com/australia-news/live/2025/nov/14/australia-news-live-net-zero-coalition-sussan-ley-liberals-climate-change-anthony-albanese-labor-hobart-stadium-ntwnfb",
+      "published_at": "2025-11-13T22:03:02Z",
+      "author": "Nick Visser",
+      "description": "Follow live",
+      "source_name": "The Guardian",
+      "category": "Australia news",
+      "metadata": {
+        "section_id": "australia-news",
+        "type": "liveblog",
+        "api_url": "https://content.guardianapis.com/australia-news/live/2025/nov/14/australia-news-live-net-zero-coalition-sussan-ley-liberals-climate-change-anthony-albanese-labor-hobart-stadium-ntwnfb"
+      }
+    }
+  ]
+}
