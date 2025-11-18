@@ -24,13 +24,13 @@ class ConcurrentAPIFetcher:
         self.normalize = normalize
         
         # Create directory structure
-        self.raw_dir = os.path.join(base_dir, 'raw')
-        self.normalized_dir = os.path.join(base_dir, 'normalized')
-        self.combined_dir = os.path.join(base_dir, 'combined')
+        # self.raw_dir = os.path.join(base_dir, 'raw')
+        # self.normalized_dir = os.path.join(base_dir, 'normalized')
+        # self.combined_dir = os.path.join(base_dir, 'combined')
         
-        Path(self.raw_dir).mkdir(parents=True, exist_ok=True)
-        Path(self.normalized_dir).mkdir(parents=True, exist_ok=True)
-        Path(self.combined_dir).mkdir(parents=True, exist_ok=True)
+        # Path(self.raw_dir).mkdir(parents=True, exist_ok=True)
+        # Path(self.normalized_dir).mkdir(parents=True, exist_ok=True)
+        # Path(self.combined_dir).mkdir(parents=True, exist_ok=True)
     
     def add_task(self, name: str, func: Callable, *args, **kwargs) -> Dict[str, Callable]:
         return {
@@ -40,7 +40,7 @@ class ConcurrentAPIFetcher:
             'kwargs': kwargs
         }
     
-    def save_to_json(self, source_name, data, metadata):
+    def save_to_json(self, source_name: str, data: Any, metadata: Dict = None):
         timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
         filename = f"{source_name.lower()}_{timestamp}.json"
         
@@ -60,7 +60,7 @@ class ConcurrentAPIFetcher:
         try:
             with open(raw_filepath, 'w', encoding='utf-8') as f:
                 json.dump(raw_output, f, indent=2, ensure_ascii=False, default=str)
-            print(f"   [SAVED RAW] {filename} to data/raw/")
+            print(f"   [SAVED RAW] {filename} → data/raw/")
         except Exception as e:
             print(f"   [ERROR] Failed to save raw {filename}: {str(e)}")
             return None
@@ -84,7 +84,7 @@ class ConcurrentAPIFetcher:
                 
                 with open(normalized_filepath, 'w', encoding='utf-8') as f:
                     json.dump(normalized_output, f, indent=2, ensure_ascii=False, default=str)
-                print(f"   [SAVED NORMALIZED] {filename} to data/normalized/")
+                print(f"   [SAVED NORMALIZED] {filename} → data/normalized/")
                 
                 return normalized_filepath
                 
@@ -150,27 +150,28 @@ class ConcurrentAPIFetcher:
 
         elapsed = time.time() - start_time
         print(f"\n{'='*80}")
-        print(f"All API calls completed in {elapsed:.2f} seconds")
+        print(f"✨ All API calls completed in {elapsed:.2f} seconds")
         print(f"{'='*80}\n")
         
         self.results = results
         return results
     
-    def get_result(self, name):
+    def get_result(self, name: str) -> Any:
         if name in self.results and self.results[name]['status'] == 'success':
             return self.results[name]['data']
         return None
     
-    def get_all_successful_results(self):
+    def get_all_successful_results(self) -> Dict[str, Any]:
         return {
             name: result['data'] 
             for name, result in self.results.items() 
             if result['status'] == 'success'
         }
     
-    def get_normalized_results(self):
+    def get_normalized_results(self) -> Dict[str, List[Dict]]:
         """
         Get normalized results from all successful fetches.
+        Only works if normalization is enabled.
         """
         if not self.normalize or not ArticleNormalizer:
             print("Warning: Normalization is not enabled")
@@ -179,7 +180,7 @@ class ConcurrentAPIFetcher:
         normalized = normalize_all_sources(self.results)
         return normalized
     
-    def get_all_articles_combined(self):
+    def get_all_articles_combined(self) -> List[Dict]:
         """
         Get all articles from all sources combined into a single flat list.
         Articles will be normalized if normalization is enabled.
@@ -214,10 +215,10 @@ class ConcurrentAPIFetcher:
         
         if successful > 0:
             print(f"\nFiles saved in:")
-            print(f"    data/raw/ - Original API responses")
+            print(f"  📁 data/raw/ - Original API responses")
             if self.normalize:
-                print(f"    data/normalized/ - Normalized individual files")
-            print(f"    data/combined/ - Combined files (all sources)")
+                print(f"  📁 data/normalized/ - Normalized individual files")
+            print(f"  📁 data/combined/ - Combined files (all sources)")
         
         print(f"{'='*80}\n")
     
@@ -282,7 +283,7 @@ class ConcurrentAPIFetcher:
             with open(filepath, 'w', encoding='utf-8') as f:
                 json.dump(combined_data, f, indent=2, ensure_ascii=False, default=str)
             
-            print(f"\n[SAVED COMBINED] {filename} to data/combined/")
+            print(f"\n[SAVED COMBINED] {filename} → data/combined/")
             print(f"                 Total articles: {combined_data['metadata']['total_articles']}")
             return filepath
             

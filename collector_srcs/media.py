@@ -8,20 +8,24 @@ load_dotenv()
 media_api = config.settings.MEDIASTACK_KEY
 base_url = config.settings.MEDIASTACK_BASE_URL
 
-def fetch_articles(limit=5, countries="us", keywords=None):
+def fetch_articles(limit=5, countries="us", keywords=None, categories=None):
     """
     Fetches latest articles from Mediastack API.
+    Categories: general, business, entertainment, health, science, sports, technology
     """
     params = {
         "access_key": media_api,
-        "countries": countries,      # comma-separated list, e.g., 'us,gb'
+        "countries": countries,      
         "languages": "en",
-        "limit": limit,              # number of articles to return
-        "sort": "published_desc"     # newest first
+        "limit": limit,            
+        "sort": "published_desc"     
     }
 
     if keywords:
         params["keywords"] = keywords
+    
+    if categories:
+        params["categories"] = categories
 
     print(f"Fetching latest {limit} articles from Mediastack...")
 

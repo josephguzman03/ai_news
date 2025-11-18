@@ -42,6 +42,57 @@ def fetch_all_articles(query, pages=1):
 
     return all_articles
 
+
+def fetch_by_category(category, limit=5):
+    """
+    Fetches articles from NewsAPI by category using the 'top-headlines' endpoint.
+    Categories: business, entertainment, general, health, science, sports, technology
+    """
+    params = {
+        "category": category,
+        "pageSize": limit,
+        "language": "en",
+        "country": "us",
+        "apiKey": news_api
+    }
+    
+    print(f"Fetching {limit} articles from NewsAPI category: {category}")
+    
+    response = requests.get("https://newsapi.org/v2/top-headlines", params=params)
+    data = response.json()
+    
+    if response.status_code != 200:
+        print(f"Error {response.status_code}: {data.get('message', '')}")
+        return []
+    
+    articles = data.get("articles", [])
+    return articles
+
+
+def fetch_breaking_news(country="us", limit=10):
+    """
+    Fetches breaking news from NewsAPI using the 'top-headlines' endpoint.
+    No category filter - just latest breaking news.
+    """
+    params = {
+        "pageSize": limit,
+        "language": "en",
+        "country": country,
+        "apiKey": news_api
+    }
+    
+    print(f"Fetching {limit} breaking news articles from NewsAPI")
+    
+    response = requests.get("https://newsapi.org/v2/top-headlines", params=params)
+    data = response.json()
+    
+    if response.status_code != 200:
+        print(f"Error {response.status_code}: {data.get('message', '')}")
+        return []
+    
+    articles = data.get("articles", [])
+    return articles
+
 def display_articles(articles):
     """
     Displays article metadata in a clean format.
@@ -55,4 +106,3 @@ def display_articles(articles):
         print(f"   Published: {article['publishedAt']}")
         print(f"   Description: {article.get('description', 'No description')}")
         print("-" * 80)
-

@@ -1,11 +1,7 @@
-"""
-Article extraction script - modifies combined JSON directly with full article text.
-"""
-
 import json
 import os
 import glob
-from article_extractor.article_extractor import ArticleExtractor
+from article_extractor import ArticleExtractor
 
 
 def open_json_by_date(date_str):
@@ -46,21 +42,16 @@ def save_json(data, filepath):
     try:
         with open(filepath, 'w', encoding='utf-8') as f:
             json.dump(data, f, indent=2, ensure_ascii=False)
-        print(f"\n💾 Saved updated JSON to: {os.path.basename(filepath)}")
+        print(f"\nSaved updated JSON to: {os.path.basename(filepath)}")
         return True
     except Exception as e:
-        print(f"\n❌ Error saving JSON: {e}")
+        print(f"\nError saving JSON: {e}")
         return False
 
 
 def extract_articles_for_date(date_str, limit=None, start_from=0):
     """
     Extract full text for all articles and add to combined JSON.
-    
-    Args:
-        date_str: Date in YYYYMMDD format
-        limit: Optional limit on number of articles to process
-        start_from: Skip first N articles (useful for resuming)
     """
     # Load normalized data and get filepath
     data, filepath = open_json_by_date(date_str)
@@ -121,10 +112,10 @@ def extract_articles_for_date(date_str, limit=None, start_from=0):
     
     # Save the modified JSON
     if save_json(data, filepath):
-        print(f"\n✅ Combined JSON updated with full article text!")
-        print(f"📁 File: {filepath}")
+        print(f"\nCombined JSON updated with full article text!")
+        print(f"File: {filepath}")
     else:
-        print(f"\n❌ Failed to save updated JSON")
+        print(f"\n Failed to save updated JSON")
 
 
 def preview_articles(date_str, num=5):
@@ -147,7 +138,7 @@ def preview_articles(date_str, num=5):
         # Check if already has full_text
         if article.get('full_text'):
             word_count = article.get('word_count', 0)
-            print(f"   ✅ Already extracted ({word_count} words)")
+            print(f"   Already extracted ({word_count} words)")
         else:
             # Check if it has API content
             metadata = article.get('metadata', {})
@@ -210,9 +201,9 @@ def test_single_article(date_str, index=0):
     
     # Save updated JSON
     if save_json(data, filepath):
-        print(f"\n✅ Article added to combined JSON!")
+        print(f"\n Article added to combined JSON!")
     else:
-        print(f"\n❌ Failed to update JSON")
+        print(f"\n Failed to update JSON")
 
 
 def check_extraction_status(date_str):
@@ -233,11 +224,11 @@ def check_extraction_status(date_str):
     print(f"EXTRACTION STATUS - {date_str}")
     print(f"{'='*80}")
     print(f"Total articles:       {total}")
-    print(f"✅ Extracted:         {extracted} ({extracted/total*100:.1f}%)")
-    print(f"✅ Successful:        {success} ({success/total*100:.1f}%)")
-    print(f"🚫 Paywall:           {paywall} ({paywall/total*100:.1f}%)")
-    print(f"❌ Failed:            {failed} ({failed/total*100:.1f}%)")
-    print(f"⏳ Not attempted:     {total - extracted}")
+    print(f" Extracted:         {extracted} ({extracted/total*100:.1f}%)")
+    print(f" Successful:        {success} ({success/total*100:.1f}%)")
+    print(f" Paywall:           {paywall} ({paywall/total*100:.1f}%)")
+    print(f" Failed:            {failed} ({failed/total*100:.1f}%)")
+    print(f" Not attempted:     {total - extracted}")
     print(f"{'='*80}\n")
 
 

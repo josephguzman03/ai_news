@@ -1,0 +1,680 @@
+{
+  "metadata": {
+    "phase": "summaries",
+    "timestamp": "2025-11-18T15:10:39.067757",
+    "total_stories": 35,
+    "methods_used": {
+      "distilbart": 14,
+      "extractive": 20,
+      "description": 2,
+      "extractive_brief": 4
+    }
+  },
+  "stories": [
+    {
+      "global_rank": 1,
+      "category": "WorldNews",
+      "category_rank": 1,
+      "score": 65.75,
+      "title": "Trump claims slain journalist Khashoggi was ‘extremely controversial,’ defends Saudi crown prince | CNN Politics",
+      "article_count": 2,
+      "unified_summary": " President Donald Trump says Jamal Khashoggi was \"extremely controversial\" and \"a lot of people didn't like that gentleman that you're talking about\" The White House hosted a state visit to Saudi Arabia for the first time in more than seven years . The president touted new deals on Saudi investments in the United States .",
+      "article_summaries": [
+        {
+          "source": "Reddit",
+          "url": "https://www.cnn.com/2025/11/18/politics/khashoggi-murder-trump-bin-saudi-crown-prince",
+          "title": "Trump claims slain journalist Khashoggi was ‘extremely controversial,’ defends Saudi crown prince | CNN Politics",
+          "summary": " President Donald Trump says Jamal Khashoggi was \"extremely controversial\" and \"a lot of people didn't like that gentleman that you're talking about\" The White House hosted a state visit to Saudi Arabia for the first time in more than seven years . The president touted new deals on Saudi investments in the United States, and affirmed his plans to sell the American-made F-35s .",
+          "method": "distilbart"
+        },
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/world/live/2025/nov/18/donald-trump-mbs-saudi-arabia-meeting-f35-jets-latest",
+          "title": "Trump defends Saudi crown prince over Khashoggi killing, threatens ABC News in White House meeting – as it happened",
+          "summary": " Mohammed bin Salman makes first White House visit since 2018 killing of Jamal Khashoggi . US intelligence concluded bin Salman had approved the capture or killing of the journalist . The crown prince has denied ordering the operation but acknowledged responsibility as the kingdom’s de facto ruler .",
+          "method": "distilbart"
+        }
+      ]
+    },
+    {
+      "global_rank": 2,
+      "category": "WorldNews",
+      "category_rank": 2,
+      "score": 65.75,
+      "title": "Explosion on rail line 'initiated by Russian secret services', Polish government says",
+      "article_count": 2,
+      "unified_summary": " Explosion on rail line 'initiated by Russian secret services' Polish authorities identify two Ukrainian men as key suspects in two cases of rail sabotage . The men are alleged to have planted a military-grade explosive device and attached a steel clamp to rail tracks in two incidents on a strategic rail route used for aid deliveries for Ukraine .",
+      "article_summaries": [
+        {
+          "source": "Reddit",
+          "url": "https://news.sky.com/story/explosion-on-rail-line-initiated-by-russian-secret-services-polish-government-says-13472197?dcmp=snt-sf-twitter",
+          "title": "Explosion on rail line 'initiated by Russian secret services', Polish government says",
+          "summary": " Explosion on rail line 'initiated by Russian secret services', Polish government says . A segment of a rail line linking Poland's capital, Warsaw, to the border with Ukraine was blown up over the weekend . Prime Minister Donald Tusk called it an \"unprecedented act of sabotage\"",
+          "method": "distilbart"
+        },
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/world/2025/nov/18/ukrainians-working-for-russia-rail-blasts-says-poland-prime-minister-donald-tusk",
+          "title": "Ukrainians working for Russia were behind rail blasts, alleges Polish PM",
+          "summary": " Polish authorities identify two Ukrainian men as key suspects in two cases of rail sabotage . The men are alleged to have planted a military-grade explosive device and attached a steel clamp to rail tracks in two incidents on a strategic rail route used for aid deliveries for Ukraine . Polish prime minister Donald Tusk said the two incidents were “unprecedented” and “perhaps the most serious, when it comes to the security of the Polish state, situation since the beginning of the full-scale invasion on Ukraine”",
+          "method": "distilbart"
+        }
+      ]
+    },
+    {
+      "global_rank": 3,
+      "category": "Technology",
+      "category_rank": 1,
+      "score": 64.5,
+      "title": "Cloudflare says ‘incident now resolved’ after outage causes error messages across the internet – as it happened",
+      "article_count": 2,
+      "unified_summary": " Outages took place in the early hours of US morning and during UK business hours . Spotify, ChatGPT, X, Zoom, Microsoft Teams and Canva among those affected . US company provides protection and defensive services to millions of sites and claims to handle fifth of web traffic .",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/technology/live/2025/nov/18/cloudflare-down-internet-outage-latest-live-news-updates",
+          "title": "Cloudflare says ‘incident now resolved’ after outage causes error messages across the internet – as it happened",
+          "summary": " Cloudflare, a US company whose services include defending websites against attacks, experienced an unidentified problem on Tuesday . Outages took place in the early hours of US morning and during UK business hours . Spotify, ChatGPT, X, Zoom, Microsoft Teams and Canva were among those affected . US company provides protection and defensive services to millions of sites and claims to handle fifth of web traffic .",
+          "method": "distilbart"
+        },
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/technology/2025/nov/18/cloudflare-outage-causes-error-messages-across-the-internet",
+          "title": "Cloudflare outage causes error messages across the internet",
+          "summary": " Cloudflare, a US company whose services include defending millions of websites against malicious attacks, experienced an unidentified problem that meant internet users could not access some of its customers’ websites . The outage was reported at 11.48am London time and by 2.48pm the company said: “A fix has been implemented and we believe the incident is now resolved”",
+          "method": "distilbart"
+        }
+      ]
+    },
+    {
+      "global_rank": 4,
+      "category": "Business",
+      "category_rank": 1,
+      "score": 64.5,
+      "title": "Ocado’s share price is back where it started. Are its robots just too fancy?",
+      "article_count": 2,
+      "unified_summary": " Kroger is closing three of its eight warehouses that use Ocado's technology . Kroger was the client that put a rocket under the UK group's share price in 2018 . Shares in the company were down more than 17% on Tuesday .",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2025/nov/18/ocado-share-price-back-where-it-started-fancy-robots",
+          "title": "Ocado’s share price is back where it started. Are its robots just too fancy?",
+          "summary": " Kroger is closing three of its eight warehouses that use Ocado's technology . Kroger was the client that put a rocket under the UK group’s share price in the first place in 2018 .",
+          "method": "distilbart"
+        },
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/business/2025/nov/18/ocado-shares-drop-after-us-partner-announces-warehouse-closures-kroger",
+          "title": "Ocado shares fall 17% after US partner announces warehouse closures",
+          "summary": " The value of online grocer Ocado has fallen sharply after Kroger announced the closure of three warehouses using the UK company’s high-tech equipment . Shares in the company were down more than 17% on Tuesday after the announcement, wiping about £350m off the company's value .",
+          "method": "distilbart"
+        }
+      ]
+    },
+    {
+      "global_rank": 5,
+      "category": "Technology",
+      "category_rank": 2,
+      "score": 63.0,
+      "title": "The best stocking stuffers you can get for $50 or less",
+      "article_count": 1,
+      "unified_summary": " The best stocking stuffers you can get for $50 or less are some of our favorite techie gift ideas . Ugreen's Uno chargers have cute little digital faces that light up whilst you're powering up . Twelve South's AirFly Bluetooth transmitters have four different models, but for most people, the best bet is the $40 SE .",
+      "article_summaries": [
+        {
+          "source": "Mediastack",
+          "url": "https://www.engadget.com/computing/accessories/the-best-stocking-stuffers-you-can-get-for-50-or-less-130049325.html?src=rss",
+          "title": "The best stocking stuffers you can get for $50 or less",
+          "summary": " The best stocking stuffers you can get for $50 or less are some of our favorite techie gift ideas . Ugreen's Uno chargers have cute little digital faces that light up whilst you're powering up . Twelve South's AirFly Bluetooth transmitters have four different models, but for most people, the best bet is the $40 SE .",
+          "method": "distilbart"
+        }
+      ]
+    },
+    {
+      "global_rank": 6,
+      "category": "Technology",
+      "category_rank": 3,
+      "score": 63.0,
+      "title": "The best Nintendo Switch controllers to buy right now",
+      "article_count": 1,
+      "unified_summary": " The Nintendo Switch 2 Pro controller is the only Switch 2 controller released so far that won’t work on the original Switch . The official Nintendo Switch Pro Controller is one of very few gamepads to include every feature mentioned above . The GuliKit KingKong 3 Pro and Max each offer more exhaustive customization at lower prices . The options below are great for many types of gamers .",
+      "article_summaries": [
+        {
+          "source": "Mediastack",
+          "url": "https://www.theverge.com/23350899/nintendo-switch-controllers-best-wireless-joy-con-gamepad",
+          "title": "The best Nintendo Switch controllers to buy right now",
+          "summary": " The Nintendo Switch 2 Pro controller is the only Switch 2 controller released so far that won’t work on the original Switch . The official Nintendo Switch Pro Controller is one of very few gamepads to include every feature mentioned above . The GuliKit KingKong 3 Pro and Max each offer more exhaustive customization at lower prices . The options below are great for many types of gamers .",
+          "method": "distilbart"
+        }
+      ]
+    },
+    {
+      "global_rank": 7,
+      "category": "Technology",
+      "category_rank": 4,
+      "score": 63.0,
+      "title": "Meta wins major US antitrust case and won’t have to break off WhatsApp or Instagram",
+      "article_count": 1,
+      "unified_summary": " US judge rules Meta does not hold a monopoly in social networking . Case could have forced the tech giant to spin off Instagram and WhatsApp . Case was brought by the US Federal Trade Commission . The tech giant bought WhatsApp for $19bn in 2014 .",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/technology/2025/nov/18/meta-antitrust-win-whatsapp-instagram",
+          "title": "Meta wins major US antitrust case and won’t have to break off WhatsApp or Instagram",
+          "summary": " US judge rules Meta does not hold a monopoly in social networking . Case could have forced the tech giant to spin off Instagram and WhatsApp . Case was brought by the US Federal Trade Commission . The tech giant bought WhatsApp for $19bn in 2014 .",
+          "method": "distilbart"
+        }
+      ]
+    },
+    {
+      "global_rank": 8,
+      "category": "Technology",
+      "category_rank": 5,
+      "score": 63.0,
+      "title": "What is Cloudflare – and why did its outage take down so many websites?",
+      "article_count": 1,
+      "unified_summary": " Bet365, League of Legends, Sage, YouTube and Google were among those taken offline as provider tried to fix problem . Cloudflare provides services to one in five of the world’s websites .",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/technology/2025/nov/18/what-is-cloudflare-and-why-did-its-outage-take-down-so-many-websites",
+          "title": "What is Cloudflare – and why did its outage take down so many websites?",
+          "summary": " Bet365, League of Legends, Sage, YouTube and Google were among those taken offline as provider tried to fix problem . Cloudflare provides services to one in five of the world’s websites .",
+          "method": "distilbart"
+        }
+      ]
+    },
+    {
+      "global_rank": 9,
+      "category": "Health",
+      "category_rank": 1,
+      "score": 63.0,
+      "title": "Senate agrees to automatically pass bill to release Epstein files as Trump claims to not care – US politics live",
+      "article_count": 1,
+      "unified_summary": " Senate agrees to automatically pass bill to release Epstein files as Trump claims to not care – US politics live . President says ‘I don’t care when the Senate passes the House Bill’ after it agrees to unanimous consent request to pass act as soon as legislation arrives from House . The bill would compel the justice department to release investigative files on Jeffrey Epstein, the late sex offender Trump socialized with for more than 15 years .",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/us-news/live/2025/nov/18/house-vote-jeffrey-epstein-files-donald-trump-republicans-democrats-us-politics-live-news",
+          "title": "Senate agrees to automatically pass bill to release Epstein files as Trump claims to not care – US politics live",
+          "summary": " Senate agrees to automatically pass bill to release Epstein files as Trump claims to not care – US politics live . President says ‘I don’t care when the Senate passes the House Bill’ after it agrees to unanimous consent request to pass act as soon as legislation arrives from House . The bill would compel the justice department to release investigative files on Jeffrey Epstein, the late sex offender Trump socialized with for more than 15 years .",
+          "method": "distilbart"
+        }
+      ]
+    },
+    {
+      "global_rank": 10,
+      "category": "Health",
+      "category_rank": 2,
+      "score": 63.0,
+      "title": "The 18 very best US Black Friday and Cyber Monday deals, curated and vetted",
+      "article_count": 1,
+      "unified_summary": " Best Black Friday and Cyber Monday deals are based on products tested and loved by our writers and contributors . These are products we believe are worth purchasing year-round – the discount is just a bonus . The best Black Friday kitchen deal: Staub Dutch ovens, the best kitchen deal .",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/thefilter-us/2025/nov/18/best-black-friday-cyber-monday-deals",
+          "title": "The 18 very best US Black Friday and Cyber Monday deals, curated and vetted",
+          "summary": " Best Black Friday and Cyber Monday deals are based on products tested and loved by our writers and contributors . These are products we believe are worth purchasing year-round – the discount is just a bonus . The best Black Friday kitchen deal: Staub Dutch ovens, the best kitchen deal .",
+          "method": "distilbart"
+        }
+      ]
+    },
+    {
+      "global_rank": 11,
+      "category": "Health",
+      "category_rank": 3,
+      "score": 63.0,
+      "title": "‘Our future is being burnt down’: youth activists call for fossil phaseout at Cop30 – as it happened",
+      "article_count": 1,
+      "unified_summary": "Ministers join together for the Mutirão call for a fossil fuel roadmap\nSo many ministers gathered today, to join the Mutirão call for a fossil fuel roadmap, that there were challenges fitting them all behind a podium. During a press conference to unite in support of a just, orderly, and equitable transition away from fossil fuels representatives from around the world spoke about the urgent need for a plan for a phase out.\n“Today we bring today many diverse interests who all support the call for a roadmap,” Tina Stege, of the Marshall Islands said, flanked by dozens standing behind her. “The best chance of landing an agreement at this COP is in the Mutirão package,” she said.",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/environment/live/2025/nov/18/cop30-climate-protests-latest-news-live-updates-brazil-belem",
+          "title": "‘Our future is being burnt down’: youth activists call for fossil phaseout at Cop30 – as it happened",
+          "summary": "Ministers join together for the Mutirão call for a fossil fuel roadmap\nSo many ministers gathered today, to join the Mutirão call for a fossil fuel roadmap, that there were challenges fitting them all behind a podium. During a press conference to unite in support of a just, orderly, and equitable transition away from fossil fuels representatives from around the world spoke about the urgent need for a plan for a phase out.\n“Today we bring today many diverse interests who all support the call for a roadmap,” Tina Stege, of the Marshall Islands said, flanked by dozens standing behind her. “The best chance of landing an agreement at this COP is in the Mutirão package,” she said.",
+          "method": "extractive"
+        }
+      ]
+    },
+    {
+      "global_rank": 12,
+      "category": "Health",
+      "category_rank": 4,
+      "score": 63.0,
+      "title": "Caribbean slavery reparations body calls for ‘mutually beneficial’ restorative justice from UK",
+      "article_count": 1,
+      "unified_summary": "The Caribbean’s slavery reparations body has decried misleading press reports that suggest their aim is to “break the British Treasury” by demanding trillions of pounds, as they call for a mutually beneficial restorative justice programme.\nProf Sir Hilary Beckles, chair of the Caricom Reparations Commission (CRC), which was set up to progress the Caribbean’s pursuit of justice for centuries of enslavement and colonisation by European nations, made the comments during the body’s first official visit to the UK.\nIn a press conference on Tuesday he said the conversation and debate around reparations was important, but stressed that it was critical to raise awareness of the enduring harm caused when African people were kidnapped, enslaved and oppressed – and when Caribbean countries were later left, after independence, “with no resources, bankrupt treasuries [and] no economic strategies”.\n“We have spoken historically about how Britain has extracted wealth from our societies, our communities … All dimensions of our civilisation have been subject to severe extraction of wealth that has helped to build out the institutions of this country and to build up the nation that is Great Britain today,” he said, adding that the Caribbean was not “seeking to offer the same extractive agenda”.\nThe reparations movement, he said, was about collaboration between former colonies and former colonisers, justice for crimes committed against humanity, and reparations for the resulting human suffering that still persisted today. It was about cleaning up the “mess” left by colonialism “so that we can all go forward together”, he said.\nSpeaking at a lecture in London on Monday, he said the CRC’s ultimate aim was for the UK and its former colonies to identify “mutual strategies for mutual benefits”.\n“Every week, we open the newspapers and we hear the most terrible things about these reparations people from the Caribbean. Some have said that we have come here to break the British Treasury by demanding millions and billions and billions of pounds.",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/world/2025/nov/18/caribbean-slavery-reparations-body-calls-for-mutually-beneficial-restorative-justice-from-uk",
+          "title": "Caribbean slavery reparations body calls for ‘mutually beneficial’ restorative justice from UK",
+          "summary": "The Caribbean’s slavery reparations body has decried misleading press reports that suggest their aim is to “break the British Treasury” by demanding trillions of pounds, as they call for a mutually beneficial restorative justice programme.\nProf Sir Hilary Beckles, chair of the Caricom Reparations Commission (CRC), which was set up to progress the Caribbean’s pursuit of justice for centuries of enslavement and colonisation by European nations, made the comments during the body’s first official visit to the UK.\nIn a press conference on Tuesday he said the conversation and debate around reparations was important, but stressed that it was critical to raise awareness of the enduring harm caused when African people were kidnapped, enslaved and oppressed – and when Caribbean countries were later left, after independence, “with no resources, bankrupt treasuries [and] no economic strategies”.\n“We have spoken historically about how Britain has extracted wealth from our societies, our communities … All dimensions of our civilisation have been subject to severe extraction of wealth that has helped to build out the institutions of this country and to build up the nation that is Great Britain today,” he said, adding that the Caribbean was not “seeking to offer the same extractive agenda”.\nThe reparations movement, he said, was about collaboration between former colonies and former colonisers, justice for crimes committed against humanity, and reparations for the resulting human suffering that still persisted today. It was about cleaning up the “mess” left by colonialism “so that we can all go forward together”, he said.\nSpeaking at a lecture in London on Monday, he said the CRC’s ultimate aim was for the UK and its former colonies to identify “mutual strategies for mutual benefits”.\n“Every week, we open the newspapers and we hear the most terrible things about these reparations people from the Caribbean. Some have said that we have come here to break the British Treasury by demanding millions and billions and billions of pounds.",
+          "method": "extractive"
+        }
+      ]
+    },
+    {
+      "global_rank": 13,
+      "category": "Sports",
+      "category_rank": 1,
+      "score": 63.0,
+      "title": "England call up Noah Caluori for Argentina Test after triple injury blow",
+      "article_count": 1,
+      "unified_summary": "England have been hit by a triple injury blow before their final autumn Test with Ollie Lawrence, Jamie George and Tom Roebuck all ruled out of the game against Argentina on Sunday. The 19‑year-old uncapped wing Noah Caluori has been called into the squad and could profit from Roebuck’s absence.\nAll three injured players started the 33-19 win against the All Blacks on Saturday, forcing Steve Borthwick into a significant reshuffle as his side targets an 11th successive victory and a clean sweep of four November Tests for the first time since Eddie Jones’s first autumn in charge in 2016.\nAs revealed by the Guardian, Lawrence’s participation to face the Pumas was in grave doubt after he picked up a hamstring injury in the closing stages of the win on Saturday. His absence is a blow to Borthwick given how his centre partnership with Fraser Dingwall has blossomed.",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/sport/2025/nov/18/england-noah-caluori-argentina-test-triple-injury-blow",
+          "title": "England call up Noah Caluori for Argentina Test after triple injury blow",
+          "summary": "England have been hit by a triple injury blow before their final autumn Test with Ollie Lawrence, Jamie George and Tom Roebuck all ruled out of the game against Argentina on Sunday. The 19‑year-old uncapped wing Noah Caluori has been called into the squad and could profit from Roebuck’s absence.\nAll three injured players started the 33-19 win against the All Blacks on Saturday, forcing Steve Borthwick into a significant reshuffle as his side targets an 11th successive victory and a clean sweep of four November Tests for the first time since Eddie Jones’s first autumn in charge in 2016.\nAs revealed by the Guardian, Lawrence’s participation to face the Pumas was in grave doubt after he picked up a hamstring injury in the closing stages of the win on Saturday. His absence is a blow to Borthwick given how his centre partnership with Fraser Dingwall has blossomed.",
+          "method": "extractive"
+        }
+      ]
+    },
+    {
+      "global_rank": 14,
+      "category": "Sports",
+      "category_rank": 2,
+      "score": 63.0,
+      "title": " I can’t remember ever being so confident at the start of an away Ashes series",
+      "article_count": 1,
+      "unified_summary": "It’s the Ashes in Australia and that is a series England have become used to losing, so much so that even Jimmy Anderson, the greatest English Test wicket‑taker of all time, has the home side as favourites. But if Australia have ever been there for the taking, it is now. Looking at how the two sides are shaping up before the opening game I feel punchy about England’s chances: the team are strong, settled, and I think that if Ben Stokes plays all five Tests they will win the Ashes and win them comfortably.",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/sport/2025/nov/18/england-australia-confident-ashes-series-2025-mark-ramprakash-cricket",
+          "title": " I can’t remember ever being so confident at the start of an away Ashes series",
+          "summary": "It’s the Ashes in Australia and that is a series England have become used to losing, so much so that even Jimmy Anderson, the greatest English Test wicket‑taker of all time, has the home side as favourites. But if Australia have ever been there for the taking, it is now. Looking at how the two sides are shaping up before the opening game I feel punchy about England’s chances: the team are strong, settled, and I think that if Ben Stokes plays all five Tests they will win the Ashes and win them comfortably.",
+          "method": "extractive"
+        }
+      ]
+    },
+    {
+      "global_rank": 15,
+      "category": "Sports",
+      "category_rank": 3,
+      "score": 63.0,
+      "title": "Ben Stokes the thunder god primed for Ashes series that may change his Australian legacy",
+      "article_count": 1,
+      "unified_summary": "England hope to strike a healthy balance between work and play and at the start of this Ashes week: as Australia trained at the ground to prepare for the first Test, the tourists were being, well, tourists.\nAs well as the usual golfers, a handful of players took a boat trip out to Rottnest Island, with Brydon Carse later showing off an impressive fish he had caught. No doubt some of the grouchier past players would sooner his mind was on reeling in a far bigger one: Steve Smith.\nBut they resumed in earnest on Tuesday morning in nets that had Joe Root purring about their quality. There was certainly more pace and bounce than during the warmup game at Lilac Hill last week, Root confident that three good sessions is plenty before the big push on Friday.\nThe most positive news was Mark Wood’s 40-minute spell, with a recent scan on a stiff hamstring showing no injury.",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/sport/2025/nov/18/ben-stokes-the-thunder-god-primed-for-an-ashes-series-that-may-define-his-career-cricket",
+          "title": "Ben Stokes the thunder god primed for Ashes series that may change his Australian legacy",
+          "summary": "England hope to strike a healthy balance between work and play and at the start of this Ashes week: as Australia trained at the ground to prepare for the first Test, the tourists were being, well, tourists.\nAs well as the usual golfers, a handful of players took a boat trip out to Rottnest Island, with Brydon Carse later showing off an impressive fish he had caught. No doubt some of the grouchier past players would sooner his mind was on reeling in a far bigger one: Steve Smith.\nBut they resumed in earnest on Tuesday morning in nets that had Joe Root purring about their quality. There was certainly more pace and bounce than during the warmup game at Lilac Hill last week, Root confident that three good sessions is plenty before the big push on Friday.\nThe most positive news was Mark Wood’s 40-minute spell, with a recent scan on a stiff hamstring showing no injury.",
+          "method": "extractive"
+        }
+      ]
+    },
+    {
+      "global_rank": 16,
+      "category": "Sports",
+      "category_rank": 4,
+      "score": 63.0,
+      "title": " ‘This wasn’t about money, this was a life at stake’: the world of a sports lawyer",
+      "article_count": 1,
+      "unified_summary": "Simon Leaf was sitting in the doctor’s office next to a footballer receiving news that would change the player’s life. The footballer knew something wasn’t quite right and medical tests had been ordered. This was not long after Fabrice Muamba had been saved by the speed of paramedics after having a cardiac arrest on the pitch at White Hart Lane, Leaf recalls, so tensions were heightened.\nAs the player’s lawyer, Leaf was asked to attend when the worst was confirmed and the consultant revealed the player had hypertrophic cardiomyopathy – the same condition as Muamba, where the heart muscles thicken and blood is pumped less efficiently.\n“To get the results with him, to talk him through his options, to try to guide him through that process was a truly humbling experience,” Leaf says.",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/sport/2025/nov/18/this-wasnt-about-money-this-was-a-life-at-stake-the-world-of-a-sports-lawyer",
+          "title": " ‘This wasn’t about money, this was a life at stake’: the world of a sports lawyer",
+          "summary": "Simon Leaf was sitting in the doctor’s office next to a footballer receiving news that would change the player’s life. The footballer knew something wasn’t quite right and medical tests had been ordered. This was not long after Fabrice Muamba had been saved by the speed of paramedics after having a cardiac arrest on the pitch at White Hart Lane, Leaf recalls, so tensions were heightened.\nAs the player’s lawyer, Leaf was asked to attend when the worst was confirmed and the consultant revealed the player had hypertrophic cardiomyopathy – the same condition as Muamba, where the heart muscles thicken and blood is pumped less efficiently.\n“To get the results with him, to talk him through his options, to try to guide him through that process was a truly humbling experience,” Leaf says.",
+          "method": "extractive"
+        }
+      ]
+    },
+    {
+      "global_rank": 17,
+      "category": "Sports",
+      "category_rank": 5,
+      "score": 63.0,
+      "title": "Why Australia will win v why England can win: two Guardian cricket writers make their Ashes cases",
+      "article_count": 1,
+      "unified_summary": "Australia will win\nEven the greats of the Ashes have been weighed down by 143 years of shared history, tradition and controversy. For keen observers of Australia and England, Ashes anxiety can cloud judgments, hopes and dreams. Personally, a heart still bearing the scars from more than a decade spent living behind enemy lines as a once all-conquering Australia failed to tie – let alone win – an Ashes series in England, now insists on managing expectations.",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/sport/blog/2025/nov/18/ashes-cricket-why-australia-will-win-v-why-england-can-win",
+          "title": "Why Australia will win v why England can win: two Guardian cricket writers make their Ashes cases",
+          "summary": "Australia will win\nEven the greats of the Ashes have been weighed down by 143 years of shared history, tradition and controversy. For keen observers of Australia and England, Ashes anxiety can cloud judgments, hopes and dreams. Personally, a heart still bearing the scars from more than a decade spent living behind enemy lines as a once all-conquering Australia failed to tie – let alone win – an Ashes series in England, now insists on managing expectations.",
+          "method": "extractive"
+        }
+      ]
+    },
+    {
+      "global_rank": 18,
+      "category": "Business",
+      "category_rank": 2,
+      "score": 63.0,
+      "title": "CATL’s 92% Rally in Hong Kong Faces Threat From Lockup Expiry",
+      "article_count": 1,
+      "unified_summary": "CATL's 92% Rally in Hong Kong Faces Threat From Lockup Expiry\nShares of Contemporary Amperex Technology Co. Ltd., up 92% since their listing in Hong Kong this May, are bracing for a crucial test as selling restrictions on early investors expire on Wednesday.\n(Bloomberg) — Shares of Contemporary Amperex Technology Co. Ltd., up 92% since their listing in Hong Kong this May, are bracing for a crucial test as selling restrictions on early investors expire on Wednesday.\nThe end of the six-month lockup period will potentially free up about 77.5 million shares, based on data from the Chinese battery giant’s prospectus.",
+      "article_summaries": [
+        {
+          "source": "Mediastack",
+          "url": "https://financialpost.com/pmn/business-pmn/catls-92-rally-in-hong-kong-faces-threat-from-lockup-expiry",
+          "title": "CATL’s 92% Rally in Hong Kong Faces Threat From Lockup Expiry",
+          "summary": "CATL's 92% Rally in Hong Kong Faces Threat From Lockup Expiry\nShares of Contemporary Amperex Technology Co. Ltd., up 92% since their listing in Hong Kong this May, are bracing for a crucial test as selling restrictions on early investors expire on Wednesday.\n(Bloomberg) — Shares of Contemporary Amperex Technology Co. Ltd., up 92% since their listing in Hong Kong this May, are bracing for a crucial test as selling restrictions on early investors expire on Wednesday.\nThe end of the six-month lockup period will potentially free up about 77.5 million shares, based on data from the Chinese battery giant’s prospectus.",
+          "method": "extractive"
+        }
+      ]
+    },
+    {
+      "global_rank": 19,
+      "category": "Business",
+      "category_rank": 3,
+      "score": 63.0,
+      "title": "Visma approaches City grandee to act as chair if €20bn London listing goes ahead",
+      "article_count": 1,
+      "unified_summary": "Visma, one of Europe’s biggest software companies, has approached a leading City grandee to become its chair if it goes ahead with a blockbuster €20bn (£17.6bn) listing in London next spring.\nSir Ron Kalifa, a former boss of payments group Worldpay and a director of the Bank of England, is considered the leading candidate for the potential role after a round of interviews in recent weeks, the Guardian understands.\nHowever, sources close to the process cautioned that London was not yet certain to land the sought-after listing of the Norwegian company, which has been backed by the UK-based private equity company Hg Capital for almost two decades.\nStockholm has emerged as a rival because Visma is better known in Scandinavian markets, and because the Swedish bourse last month hosted the successful €13.7bn flotation, or initial public offering (IPO), of the security services group Verisure, whose shares rose 25% on debut.\nThe absence of similar-sized IPOs in recent years is seen as one risk to listing in London. An offer to Kalifa to join Visma’s board may depend on London being chosen. Its executive chair, Øystein Moan, who was Visma’s chief executive from 1997 to 2020, could yet stay in that role.\nThe Oslo-based company is running “early look” meetings with large fund managers to gauge likely demand for the shares and investors’ preference on listing venue and governance.",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2025/nov/18/visma-london-stock-exchange-listing",
+          "title": "Visma approaches City grandee to act as chair if €20bn London listing goes ahead",
+          "summary": "Visma, one of Europe’s biggest software companies, has approached a leading City grandee to become its chair if it goes ahead with a blockbuster €20bn (£17.6bn) listing in London next spring.\nSir Ron Kalifa, a former boss of payments group Worldpay and a director of the Bank of England, is considered the leading candidate for the potential role after a round of interviews in recent weeks, the Guardian understands.\nHowever, sources close to the process cautioned that London was not yet certain to land the sought-after listing of the Norwegian company, which has been backed by the UK-based private equity company Hg Capital for almost two decades.\nStockholm has emerged as a rival because Visma is better known in Scandinavian markets, and because the Swedish bourse last month hosted the successful €13.7bn flotation, or initial public offering (IPO), of the security services group Verisure, whose shares rose 25% on debut.\nThe absence of similar-sized IPOs in recent years is seen as one risk to listing in London. An offer to Kalifa to join Visma’s board may depend on London being chosen. Its executive chair, Øystein Moan, who was Visma’s chief executive from 1997 to 2020, could yet stay in that role.\nThe Oslo-based company is running “early look” meetings with large fund managers to gauge likely demand for the shares and investors’ preference on listing venue and governance.",
+          "method": "extractive"
+        }
+      ]
+    },
+    {
+      "global_rank": 20,
+      "category": "InternalAffairs",
+      "category_rank": 1,
+      "score": 63.0,
+      "title": "Trump officials wrongly deport trans woman in violation of court order",
+      "article_count": 1,
+      "unified_summary": "The Trump administration is working to return another individual to the United States who was wrongfully deported to their home country in violation of a court order.\nOfficials acknowledged in a court filing last week that Britania Uriostegui Rios, a transgender woman, was “inadvertently” deported to Mexico in violation of a March court order which ruled that she was likely to face torture if she returned there.\nThe administration is working to bring Uriostegui Rios back to the US from Tijuana while it looks for an alternative country to deport her to. Uriostegui Rios is also suing to force the administration to release her from custody when she returns to the US.\nThe Nevada resident, who has a criminal record, lost her lawful permanent resident status in 2023 after pleading guilty to a felony assault with a deadly weapon. She received a suspended criminal sentence and was then placed in deportation proceedings, where an immigration judge ordered her deportation earlier this year.\nBut the judge barred the administration from deporting her to Mexico, finding it likely that she would be tortured or killed as a result of her transgender status.\nDespite that order, lawyers for Uriostegui Rios told Politico that last week that she was abruptly transported from Louisiana to Texas and placed on a bus to Mexico.",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/us-news/2025/nov/18/trump-mexico-deportation",
+          "title": "Trump officials wrongly deport trans woman in violation of court order",
+          "summary": "The Trump administration is working to return another individual to the United States who was wrongfully deported to their home country in violation of a court order.\nOfficials acknowledged in a court filing last week that Britania Uriostegui Rios, a transgender woman, was “inadvertently” deported to Mexico in violation of a March court order which ruled that she was likely to face torture if she returned there.\nThe administration is working to bring Uriostegui Rios back to the US from Tijuana while it looks for an alternative country to deport her to. Uriostegui Rios is also suing to force the administration to release her from custody when she returns to the US.\nThe Nevada resident, who has a criminal record, lost her lawful permanent resident status in 2023 after pleading guilty to a felony assault with a deadly weapon. She received a suspended criminal sentence and was then placed in deportation proceedings, where an immigration judge ordered her deportation earlier this year.\nBut the judge barred the administration from deporting her to Mexico, finding it likely that she would be tortured or killed as a result of her transgender status.\nDespite that order, lawyers for Uriostegui Rios told Politico that last week that she was abruptly transported from Louisiana to Texas and placed on a bus to Mexico.",
+          "method": "extractive"
+        }
+      ]
+    },
+    {
+      "global_rank": 21,
+      "category": "InternalAffairs",
+      "category_rank": 2,
+      "score": 63.0,
+      "title": "New York Times cuts ties with Larry Summers over Epstein emails",
+      "article_count": 1,
+      "unified_summary": "The New York Times is cutting ties with Larry Summers following the publication of a series of email exchanges the Harvard professor and economist had with Jeffrey Epstein.\nThe former US treasury secretary said on Monday he would step back from public commitments after House Republicans released thousands of files relating to the late paedophile who in a 2018 email described himself as Summers’ “wing man”.\nThe documents revealed Summers maintained a friendly relationship with Epstein long after the disgraced financier pleaded guilty to soliciting prostitution from an underage girl in 2008, and continued to correspond with him until 5 July 2019, the day before Epstein was arrested on sex-trafficking charges.\nThe revelations prompted lawmakers to urge companies and institutions to cut ties with Summers, who stepped down from his position as Harvard president in 2006.\nOn Tuesday, Charlie Stadtlander, the New York Times’ executive director for media relations and communications, said: “Lawrence Summers was a contributing writer for New York Times Opinion on a one-year contract beginning in January 2025. We do not intend to renew this contract. We thank him for his contributions.”\nIt is the latest fallout following last week’s release of Epstein files in which Summers asked the convicted sex offender for relationship advice and the probability of “getting horizontal” with a woman the pair referred to as “peril”.\nThe left-leaning thinktank Center for American Progress told the Guardian that Summers’ position as “distinguished senior fellow” had ended, while a spokesperson for the Budget Lab at Yale said Summers was no longer a member of the organisation’s advisory group.\nBut on Tuesday OpenAI, the maker of ChatGPT, declined to say if Summers would be stepping down from its board of directors, which he joined in November 2023.\nSummers said in a statement on Monday that he would continue to fulfil his teaching obligations while stepping back from public commitments to “rebuild trust and repair relationships with the people closest to me”.\n“I am deeply ashamed of my actions and recognise the pain they have caused.",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/us-news/2025/nov/18/new-york-times-larry-summers-epstein-email",
+          "title": "New York Times cuts ties with Larry Summers over Epstein emails",
+          "summary": "The New York Times is cutting ties with Larry Summers following the publication of a series of email exchanges the Harvard professor and economist had with Jeffrey Epstein.\nThe former US treasury secretary said on Monday he would step back from public commitments after House Republicans released thousands of files relating to the late paedophile who in a 2018 email described himself as Summers’ “wing man”.\nThe documents revealed Summers maintained a friendly relationship with Epstein long after the disgraced financier pleaded guilty to soliciting prostitution from an underage girl in 2008, and continued to correspond with him until 5 July 2019, the day before Epstein was arrested on sex-trafficking charges.\nThe revelations prompted lawmakers to urge companies and institutions to cut ties with Summers, who stepped down from his position as Harvard president in 2006.\nOn Tuesday, Charlie Stadtlander, the New York Times’ executive director for media relations and communications, said: “Lawrence Summers was a contributing writer for New York Times Opinion on a one-year contract beginning in January 2025. We do not intend to renew this contract. We thank him for his contributions.”\nIt is the latest fallout following last week’s release of Epstein files in which Summers asked the convicted sex offender for relationship advice and the probability of “getting horizontal” with a woman the pair referred to as “peril”.\nThe left-leaning thinktank Center for American Progress told the Guardian that Summers’ position as “distinguished senior fellow” had ended, while a spokesperson for the Budget Lab at Yale said Summers was no longer a member of the organisation’s advisory group.\nBut on Tuesday OpenAI, the maker of ChatGPT, declined to say if Summers would be stepping down from its board of directors, which he joined in November 2023.\nSummers said in a statement on Monday that he would continue to fulfil his teaching obligations while stepping back from public commitments to “rebuild trust and repair relationships with the people closest to me”.\n“I am deeply ashamed of my actions and recognise the pain they have caused.",
+          "method": "extractive"
+        }
+      ]
+    },
+    {
+      "global_rank": 22,
+      "category": "InternalAffairs",
+      "category_rank": 3,
+      "score": 63.0,
+      "title": "Man charged with murder of Oakland football coach ordered to stay in jail without bail",
+      "article_count": 1,
+      "unified_summary": "The 27-year-old man charged with murder in the fatal shooting death of revered Oakland college football coach John Beam made his first appearance in court on Tuesday and was ordered to remain in jail without bail.\nCedric Irving Jr, who does not have a criminal record, was charged with murder and use of a gun during the crime, the Alameda county district attorney, Ursula Jones Dickson, said at a news conference. He did not enter a plea on Tuesday and is scheduled to do so at a hearing on 16 December.\nIrving could face 50 years to life if convicted. He also faces enhancement charges, with prosecutors alleging he personally fired a gun that caused great bodily injury and that the victim was particularly vulnerable, possibly due to age, according to the charging complaint.\nThe prosecutor did not mention a possible motive for the killing.\nBeam was shot in the head during an incident at Laney College, the junior college campus in Oakland, California, where he worked for more than two decades and served as the director of athletics.",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/us-news/2025/nov/17/oakland-football-coach-murder-john-beam",
+          "title": "Man charged with murder of Oakland football coach ordered to stay in jail without bail",
+          "summary": "The 27-year-old man charged with murder in the fatal shooting death of revered Oakland college football coach John Beam made his first appearance in court on Tuesday and was ordered to remain in jail without bail.\nCedric Irving Jr, who does not have a criminal record, was charged with murder and use of a gun during the crime, the Alameda county district attorney, Ursula Jones Dickson, said at a news conference. He did not enter a plea on Tuesday and is scheduled to do so at a hearing on 16 December.\nIrving could face 50 years to life if convicted. He also faces enhancement charges, with prosecutors alleging he personally fired a gun that caused great bodily injury and that the victim was particularly vulnerable, possibly due to age, according to the charging complaint.\nThe prosecutor did not mention a possible motive for the killing.\nBeam was shot in the head during an incident at Laney College, the junior college campus in Oakland, California, where he worked for more than two decades and served as the director of athletics.",
+          "method": "extractive"
+        }
+      ]
+    },
+    {
+      "global_rank": 23,
+      "category": "Breaking",
+      "category_rank": 1,
+      "score": 63.0,
+      "title": "World Cup 2026: which countries have qualified and how did they do it?",
+      "article_count": 1,
+      "unified_summary": "Africa\nAll nine of the automatic places have been filled by the nine group winners, with the four best runners-up – DR Congo, Gabon, Cameroon and Nigeria – competing in November’s playoffs in Morocco. Nigeria beat Gabon 4-1 in the first semi-final, while Cameroon fell to a last-gasp 1-0 defeat by DR Congo in the second tie. DR Congo upset Nigeria after a gripping penalty shootout in the final, and go through to represent Africa in the intercontinental playoffs in March.\nEgypt\nMohamed Salah scored twice as Hossam Hassan’s side beat Djibouti 3-0 in Casablanca in October and made up for missing out on Qatar 2022 by reaching the finals with a game in hand.",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/football/2025/oct/10/world-cup-2026-which-countries-have-qualified-and-how-did-they-do-it",
+          "title": "World Cup 2026: which countries have qualified and how did they do it?",
+          "summary": "Africa\nAll nine of the automatic places have been filled by the nine group winners, with the four best runners-up – DR Congo, Gabon, Cameroon and Nigeria – competing in November’s playoffs in Morocco. Nigeria beat Gabon 4-1 in the first semi-final, while Cameroon fell to a last-gasp 1-0 defeat by DR Congo in the second tie. DR Congo upset Nigeria after a gripping penalty shootout in the final, and go through to represent Africa in the intercontinental playoffs in March.\nEgypt\nMohamed Salah scored twice as Hossam Hassan’s side beat Djibouti 3-0 in Casablanca in October and made up for missing out on Qatar 2022 by reaching the finals with a game in hand.",
+          "method": "extractive"
+        }
+      ]
+    },
+    {
+      "global_rank": 24,
+      "category": "Breaking",
+      "category_rank": 2,
+      "score": 63.0,
+      "title": "Wilson treble helps Wales thrash North Macedonia to boost World Cup dream",
+      "article_count": 1,
+      "unified_summary": "Wales saved their best until last and head into the World Cup playoffs on the back of an emphatic demolition of North Macedonia that guarantees Craig Bellamy’s team a home semi-final next March. Opponents will be rightly apprehensive of visiting Cardiff on this evidence.\nBellamy’s depleted side were superb as they routed the previously unbeaten and previously second-placed team in Group J courtesy of a Harry Wilson hat-trick plus flashes of brilliance from Brennan Johnson and Dan James. Wales knew they had a place in the playoffs courtesy of winning their Nations League group but, stepping up when it mattered most, they ensured the more favourable route towards the next World Cup.\nIt was a proud night on an individual level for Wilson who returned from suspension to captain his country for the first time.",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/football/2025/nov/18/wales-north-macedonia-world-cup-2026-qualifying-match-report",
+          "title": "Wilson treble helps Wales thrash North Macedonia to boost World Cup dream",
+          "summary": "Wales saved their best until last and head into the World Cup playoffs on the back of an emphatic demolition of North Macedonia that guarantees Craig Bellamy’s team a home semi-final next March. Opponents will be rightly apprehensive of visiting Cardiff on this evidence.\nBellamy’s depleted side were superb as they routed the previously unbeaten and previously second-placed team in Group J courtesy of a Harry Wilson hat-trick plus flashes of brilliance from Brennan Johnson and Dan James. Wales knew they had a place in the playoffs courtesy of winning their Nations League group but, stepping up when it mattered most, they ensured the more favourable route towards the next World Cup.\nIt was a proud night on an individual level for Wilson who returned from suspension to captain his country for the first time.",
+          "method": "extractive"
+        }
+      ]
+    },
+    {
+      "global_rank": 25,
+      "category": "Breaking",
+      "category_rank": 3,
+      "score": 63.0,
+      "title": "Tierney and McLean send Scotland to World Cup with thrilling win against Denmark",
+      "article_count": 1,
+      "unified_summary": "Hampden Park has hosted seismic, spine-tingling occasions in a storied history dating back to 1903. Add this one to the list. Scotland’s long, long wait is over.",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/football/2025/nov/18/scotland-denmark-world-cup-2026-qualifying-match-report",
+          "title": "Tierney and McLean send Scotland to World Cup with thrilling win against Denmark",
+          "summary": "Hampden Park has hosted seismic, spine-tingling occasions in a storied history dating back to 1903. Add this one to the list. Scotland’s long, long wait is over.",
+          "method": "extractive"
+        }
+      ]
+    },
+    {
+      "global_rank": 26,
+      "category": "WorldNews",
+      "category_rank": 3,
+      "score": 63.0,
+      "title": "British woman among four tourists killed in blizzard at nature reserve in Chile",
+      "article_count": 1,
+      "unified_summary": "A British woman and four other foreign tourists have been killed in a blizzard at a nature reserve in southern Chile.\nNine people went missing on Monday in the Torres del Paine reserve in Patagonia, a popular tourist destination, amid heavy snowfall and winds reaching up to 120mph.\nFour were rescued alive from a remote area in the mountains, but it was confirmed on Tuesday afternoon that two Mexicans, two Germans and a British woman had died.\nA total of 24 people were involved in the search – including police officers, soldiers, mountain rescue, and a search dog – but helicopters were unable to fly due to the adverse weather conditions.\nThe presidential delegate of the Magallanes region, José Antonio Ruiz, said: “We are in the process of evacuation and consular procedures, due to the nationality of these people.”\nHe added that preparations were under way to evacuate the bodies by air, when the weather was good enough for helicopters to operate safely.\nThe national park in southern Chile featuring mountains, glaciers and rivers is a popular spot for explorers. In 2024, more than 367,000 tourists visited the reserve, a rise of almost two-thirds compared with the previous year.\nGuillermo Ruiz, presidential delegate for the province of Ultima Esperanza, told reporters that the tourists became lost near the park’s Los Perros camp, reachable only by a four- to five-hour trek from the closest accessible point by vehicle.\nNovember is late spring in the southern hemisphere, with the busiest months in Torres del Paine coming in the summer months between December and February.\nChile’s president, Gabriel Boric, offered his condolences to the victims’ families in the “tragedy”, and paid tribute to the rescue teams who had “worked tirelessly from the very beginning in the search, rescue, and now evacuation efforts”.\nA spokesperson from the Foreign, Commonwealth and Development Office could not yet confirm the identity of the woman, but said: “We are in contact with the local authorities following an incident in Chile.”",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/world/2025/nov/18/british-woman-among-four-tourists-killed-in-blizzard-at-nature-reserve-in-chile",
+          "title": "British woman among four tourists killed in blizzard at nature reserve in Chile",
+          "summary": "A British woman and four other foreign tourists have been killed in a blizzard at a nature reserve in southern Chile.\nNine people went missing on Monday in the Torres del Paine reserve in Patagonia, a popular tourist destination, amid heavy snowfall and winds reaching up to 120mph.\nFour were rescued alive from a remote area in the mountains, but it was confirmed on Tuesday afternoon that two Mexicans, two Germans and a British woman had died.\nA total of 24 people were involved in the search – including police officers, soldiers, mountain rescue, and a search dog – but helicopters were unable to fly due to the adverse weather conditions.\nThe presidential delegate of the Magallanes region, José Antonio Ruiz, said: “We are in the process of evacuation and consular procedures, due to the nationality of these people.”\nHe added that preparations were under way to evacuate the bodies by air, when the weather was good enough for helicopters to operate safely.\nThe national park in southern Chile featuring mountains, glaciers and rivers is a popular spot for explorers. In 2024, more than 367,000 tourists visited the reserve, a rise of almost two-thirds compared with the previous year.\nGuillermo Ruiz, presidential delegate for the province of Ultima Esperanza, told reporters that the tourists became lost near the park’s Los Perros camp, reachable only by a four- to five-hour trek from the closest accessible point by vehicle.\nNovember is late spring in the southern hemisphere, with the busiest months in Torres del Paine coming in the summer months between December and February.\nChile’s president, Gabriel Boric, offered his condolences to the victims’ families in the “tragedy”, and paid tribute to the rescue teams who had “worked tirelessly from the very beginning in the search, rescue, and now evacuation efforts”.\nA spokesperson from the Foreign, Commonwealth and Development Office could not yet confirm the identity of the woman, but said: “We are in contact with the local authorities following an incident in Chile.”",
+          "method": "extractive"
+        }
+      ]
+    },
+    {
+      "global_rank": 27,
+      "category": "WorldNews",
+      "category_rank": 4,
+      "score": 63.0,
+      "title": "China in ‘covert and calculated’ effort to recruit MPs and peers, minister says",
+      "article_count": 1,
+      "unified_summary": "MPs and peers have been told they face “a covert and calculated” attempt to recruit parliamentarians through two LinkedIn profiles linked to the Chinese intelligence service.\nAfter MI5 issued an espionage alert on Tuesday, saying that two people were operating on LinkedIn to obtain “non-public and insider insights”, the security minister, Dan Jarvis, told MPs the effort was focused on those “with access to sensitive information about parliament and the UK government”.\nWith the Chinese embassy in London dismissing the accusations as “pure fabrication”, the diplomatic dispute appeared to be a new flashpoint in the increasingly tense relationship between China and the UK over alleged espionage.\nMI5 said the profiles were under the names Amanda Qiu, from BR-YR Executive Search, and Shirly Shen, who is linked to Internship Union, and told MPs and peers they were using LinkedIn to “conduct outreach at scale”.\nThe spy agency sent its warning to the speaker of the Commons, Lindsay Hoyle, and his Lords equivalent, John McFall, on Tuesday morning, both of whom relayed its contents to the members of their houses with a cover message.\nIn his email to peers, McFall said the individuals, linked to China’s ministry of state security spy agency (MSS), were aiming “to collect information and lay the groundwork for long-term relationships, using professional networking sites, recruitment agents and consultants acting on their behalf”.\nQiu’s profile on LinkedIn, written in English, describes her as having been the chief executive of BR-YR Executive Search for more than six years and says she is based in Beijing. Her listed interests include the UK’s Department for Transport and the Tony Blair Institute.\nShen’s profile, also largely in English, describes her as a co-founder of Internship Union, based in Hangzhou, eastern China. She says it “has helped hundreds of students come to China” and she describes herself as “a positive Asia girl” who would “welcome friends all over world join us to get a magic Chinese experience”.\nBoth appear to be young women but it is not known if the photographs are genuine.",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/world/2025/nov/18/mi5-issues-alert-to-mps-and-peers-over-chinese-espionage",
+          "title": "China in ‘covert and calculated’ effort to recruit MPs and peers, minister says",
+          "summary": "MPs and peers have been told they face “a covert and calculated” attempt to recruit parliamentarians through two LinkedIn profiles linked to the Chinese intelligence service.\nAfter MI5 issued an espionage alert on Tuesday, saying that two people were operating on LinkedIn to obtain “non-public and insider insights”, the security minister, Dan Jarvis, told MPs the effort was focused on those “with access to sensitive information about parliament and the UK government”.\nWith the Chinese embassy in London dismissing the accusations as “pure fabrication”, the diplomatic dispute appeared to be a new flashpoint in the increasingly tense relationship between China and the UK over alleged espionage.\nMI5 said the profiles were under the names Amanda Qiu, from BR-YR Executive Search, and Shirly Shen, who is linked to Internship Union, and told MPs and peers they were using LinkedIn to “conduct outreach at scale”.\nThe spy agency sent its warning to the speaker of the Commons, Lindsay Hoyle, and his Lords equivalent, John McFall, on Tuesday morning, both of whom relayed its contents to the members of their houses with a cover message.\nIn his email to peers, McFall said the individuals, linked to China’s ministry of state security spy agency (MSS), were aiming “to collect information and lay the groundwork for long-term relationships, using professional networking sites, recruitment agents and consultants acting on their behalf”.\nQiu’s profile on LinkedIn, written in English, describes her as having been the chief executive of BR-YR Executive Search for more than six years and says she is based in Beijing. Her listed interests include the UK’s Department for Transport and the Tony Blair Institute.\nShen’s profile, also largely in English, describes her as a co-founder of Internship Union, based in Hangzhou, eastern China. She says it “has helped hundreds of students come to China” and she describes herself as “a positive Asia girl” who would “welcome friends all over world join us to get a magic Chinese experience”.\nBoth appear to be young women but it is not known if the photographs are genuine.",
+          "method": "extractive"
+        }
+      ]
+    },
+    {
+      "global_rank": 28,
+      "category": "InternalAffairs",
+      "category_rank": 4,
+      "score": 62.96,
+      "title": "What to know about the US House vote on releasing the Epstein files",
+      "article_count": 1,
+      "unified_summary": "The intensively discussed files into the disgraced former financier and sex trafficker Jeffrey Epstein passed a significant milestone on Tuesday when representatives on Capitol Hill voted overwhelmingly in favor of releasing them.\nAfter months of deliberate delays and manoeuvres, the House of Representatives voted by 427 to one in favor of the Epstein Files Transparency Act, legislation which would, if enacted, require the justice department to release all unclassified materials on Epstein, who died in jail in 2019 while awaiting trial on sex-trafficking charges.\nTuesday’s sweeping vote was rendered all but inevitable after Donald Trump on Sunday reversed himself and called for the release of the files, declaring “we have nothing to hide” and labelling the controversy over the files a “Democrat hoax”.\nTrump’s volte-face followed the failure of intense White House efforts to persuade two female Republican members of Congress, Lauren Boebert and Nancy Mace, to withdraw their names from a discharge petition to force the House speaker, Mike Johnson, to hold a floor vote on releasing the files.\nFaced with the prospect of numerous Republicans defying his wishes by voting with Democrats in favor of releasing the files, the president decided to cut his losses by bowing to the inevitable. Before Trump changed his tune on the files, Thomas Massie, the maverick Republican representative from Kentucky – who had co-sponsored the bill along with Democrat Ro Khanna – had predicted that 100 Republicans would vote for release.\nIn the event, Trump’s green light appeared to have the effect of freeing even more GOP representatives of their previous inhibitions against joining all 214 House Democrats. Clay Higgins of Louisiana, a close Trump ally, was the sole member of the House to vote against the measure; five representatives did not vote.\nIn the final analysis, Trump could end all uncertainty by ordering the files to be released now regardless of what Congress does.",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/us-news/2025/nov/18/epstein-files-release-vote",
+          "title": "What to know about the US House vote on releasing the Epstein files",
+          "summary": "The intensively discussed files into the disgraced former financier and sex trafficker Jeffrey Epstein passed a significant milestone on Tuesday when representatives on Capitol Hill voted overwhelmingly in favor of releasing them.\nAfter months of deliberate delays and manoeuvres, the House of Representatives voted by 427 to one in favor of the Epstein Files Transparency Act, legislation which would, if enacted, require the justice department to release all unclassified materials on Epstein, who died in jail in 2019 while awaiting trial on sex-trafficking charges.\nTuesday’s sweeping vote was rendered all but inevitable after Donald Trump on Sunday reversed himself and called for the release of the files, declaring “we have nothing to hide” and labelling the controversy over the files a “Democrat hoax”.\nTrump’s volte-face followed the failure of intense White House efforts to persuade two female Republican members of Congress, Lauren Boebert and Nancy Mace, to withdraw their names from a discharge petition to force the House speaker, Mike Johnson, to hold a floor vote on releasing the files.\nFaced with the prospect of numerous Republicans defying his wishes by voting with Democrats in favor of releasing the files, the president decided to cut his losses by bowing to the inevitable. Before Trump changed his tune on the files, Thomas Massie, the maverick Republican representative from Kentucky – who had co-sponsored the bill along with Democrat Ro Khanna – had predicted that 100 Republicans would vote for release.\nIn the event, Trump’s green light appeared to have the effect of freeing even more GOP representatives of their previous inhibitions against joining all 214 House Democrats. Clay Higgins of Louisiana, a close Trump ally, was the sole member of the House to vote against the measure; five representatives did not vote.\nIn the final analysis, Trump could end all uncertainty by ordering the files to be released now regardless of what Congress does.",
+          "method": "extractive"
+        }
+      ]
+    },
+    {
+      "global_rank": 29,
+      "category": "Health",
+      "category_rank": 5,
+      "score": 62.4,
+      "title": "Australia news live: Ley dodges question on cost of net zero; NSW to introduce prison time for Nazi chants",
+      "article_count": 1,
+      "unified_summary": "Australia news live: Ley dodges question on cost of net zero; NSW to introduce prison time for Nazi chants\nHome affairs minister says police have ‘significant’ powers under current law but discussions ongoing after recent neo-Nazi rally in Sydney. Follow today’s news live\nSussan Ley dodges questions about how much net zero by 2050 would cost\nSussan Ley, the opposition leader, refused to say how much it would cost to transition the economy to net zero emissions by 2050.\nLey just had a heated back and forth on RN Breakfast, where she repeatedly declined to say if the Coalition knew how much the transition would cost:\nLabor doesn’t have a figure, we have a plan. And the point is that if you look at our plan, it injects more supply into the system, which pushes costs [down] if we’re arguing about cost …\nI just know that the cost is blowing out under Labor, which is why the cost of your power bill is going up.",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/australia-news/live/2025/nov/19/australia-news-live-optus-amazon-nsw-leaders-mark-speakman-challenge-spill-coalition-john-laws-funeral-ntwnfbhip-liberal",
+          "title": "Australia news live: Ley dodges question on cost of net zero; NSW to introduce prison time for Nazi chants",
+          "summary": "Australia news live: Ley dodges question on cost of net zero; NSW to introduce prison time for Nazi chants\nHome affairs minister says police have ‘significant’ powers under current law but discussions ongoing after recent neo-Nazi rally in Sydney. Follow today’s news live\nSussan Ley dodges questions about how much net zero by 2050 would cost\nSussan Ley, the opposition leader, refused to say how much it would cost to transition the economy to net zero emissions by 2050.\nLey just had a heated back and forth on RN Breakfast, where she repeatedly declined to say if the Coalition knew how much the transition would cost:\nLabor doesn’t have a figure, we have a plan. And the point is that if you look at our plan, it injects more supply into the system, which pushes costs [down] if we’re arguing about cost …\nI just know that the cost is blowing out under Labor, which is why the cost of your power bill is going up.",
+          "method": "extractive"
+        }
+      ]
+    },
+    {
+      "global_rank": 30,
+      "category": "Breaking",
+      "category_rank": 4,
+      "score": 62.4,
+      "title": "Scotland 4-2 Denmark: World Cup 2026 qualifying – as it happened",
+      "article_count": 1,
+      "unified_summary": "Thanks for your company on an historic night for Scotland. I’ll leave you with Ewan Murray’s report from Hampden – goodnight.\n- The European playoff seedings\n- John McGinn: 'I'll never feel like that on a football pitch again'\n- Andy Robertson: 'I had Diogo Jota in my head all day'\n- All tonight's results\n- Scotland reaction\n- SCOTLAND ARE GOING TO THE WORLD CUP!\n- GOAL! Scotland 4-2 Denmark (McLean 90+8)\n- GOAL!",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/football/live/2025/nov/18/scotland-v-denmark-world-cup-2026-qualifying-live",
+          "title": "Scotland 4-2 Denmark: World Cup 2026 qualifying – as it happened",
+          "summary": "Thanks for your company on an historic night for Scotland. I’ll leave you with Ewan Murray’s report from Hampden – goodnight.\n- The European playoff seedings\n- John McGinn: 'I'll never feel like that on a football pitch again'\n- Andy Robertson: 'I had Diogo Jota in my head all day'\n- All tonight's results\n- Scotland reaction\n- SCOTLAND ARE GOING TO THE WORLD CUP!\n- GOAL! Scotland 4-2 Denmark (McLean 90+8)\n- GOAL!",
+          "method": "extractive"
+        }
+      ]
+    },
+    {
+      "global_rank": 31,
+      "category": "Business",
+      "category_rank": 4,
+      "score": 61.8,
+      "title": "FTSE 100 in biggest drop since April as stock market sell-off continues – as it happened",
+      "article_count": 1,
+      "unified_summary": "Rolling coverage of the latest economic and financial news, as shares fall across Asia and bitcoin hits a seven-month low",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/business/live/2025/nov/18/stock-market-sell-off-ai-bubble-google-nvidia-ftse-100-bitcoin-business-live-news",
+          "title": "FTSE 100 in biggest drop since April as stock market sell-off continues – as it happened",
+          "summary": "Rolling coverage of the latest economic and financial news, as shares fall across Asia and bitcoin hits a seven-month low",
+          "method": "description"
+        }
+      ]
+    },
+    {
+      "global_rank": 32,
+      "category": "Business",
+      "category_rank": 5,
+      "score": 61.75,
+      "title": "Klarna says AI drive has helped halve staff numbers and boost pay",
+      "article_count": 1,
+      "unified_summary": "Buy now, pay later firm says pay has risen by 60% with staff numbers mostly cut by attrition and tech investment",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/business/2025/nov/18/buy-now-pay-later-klarna-ai-helped-halve-staff-boost-pay",
+          "title": "Klarna says AI drive has helped halve staff numbers and boost pay",
+          "summary": "Buy now, pay later firm says pay has risen by 60% with staff numbers mostly cut by attrition and tech investment",
+          "method": "description"
+        }
+      ]
+    },
+    {
+      "global_rank": 33,
+      "category": "InternalAffairs",
+      "category_rank": 5,
+      "score": 55.5,
+      "title": "Federal judges block Texas from using its new US House map in the 2026 midterms",
+      "article_count": 2,
+      "unified_summary": "Federal judges block Texas from using its new US House map in the 2026 midterms\nA federal court on Tuesday blocked Texas from using a redrawn U.S. House map that touched off a nationwide redistricting battle and is a major piece of President Donald Trump’s efforts to preserve a slim Republican majority ahead of the 2026 elections.\nThe ruling is a blow to Trump’s rush to create a more favorable political landscape for Republicans in next year’s midterms, at least for now.",
+      "article_summaries": [
+        {
+          "source": "Reddit",
+          "url": "https://apnews.com/article/redistricting-texas-map-blocked-lawsuit-trump-ab4dc519717c6661c63e116c9f26d899",
+          "title": "Federal judges block Texas from using its new US House map in the 2026 midterms",
+          "summary": "Federal judges block Texas from using its new US House map in the 2026 midterms\nA federal court on Tuesday blocked Texas from using a redrawn U.S. House map that touched off a nationwide redistricting battle and is a major piece of President Donald Trump’s efforts to preserve a slim Republican majority ahead of the 2026 elections.\nThe ruling is a blow to Trump’s rush to create a more favorable political landscape for Republicans in next year’s midterms, at least for now.",
+          "method": "extractive_brief"
+        },
+        {
+          "source": "Reddit",
+          "url": "https://apnews.com/article/redistricting-texas-map-blocked-lawsuit-trump-ab4dc519717c6661c63e116c9f26d899?utm_source=onesignal&utm_medium=push&utm_campaign=2025-11-18-Breaking+News",
+          "title": "Federal judges block Texas from using its new US House map in the 2026 midterms",
+          "summary": "Federal judges block Texas from using its new US House map in the 2026 midterms\nA federal court on Tuesday blocked Texas from using a redrawn U.S. House map that touched off a nationwide redistricting battle and is a major piece of President Donald Trump’s efforts to preserve a slim Republican majority ahead of the 2026 elections.\nThe ruling is a blow to Trump’s rush to create a more favorable political landscape for Republicans in next year’s midterms, at least for now.",
+          "method": "extractive_brief"
+        }
+      ]
+    },
+    {
+      "global_rank": 34,
+      "category": "Breaking",
+      "category_rank": 5,
+      "score": 54.9,
+      "title": "Jeffrey Epstein’s Brother Claims He Heard ‘from a Pretty Good Source’ That Epstein Files Are Being Scrubbed of Republican Names",
+      "article_count": 1,
+      "unified_summary": "Jeffrey Epstein’s Brother Claims He Heard ‘from a Pretty Good Source’ That Epstein Files Are Being Scrubbed of Republican Names \"Jeffrey definitely had dirt on Trump,\" Mark alleged in an interview with NewsNation By Rachel Raposas Rachel Raposas Rachel Raposas is a Digital News Writer at PEOPLE. She has been working at PEOPLE since 2024.",
+      "article_summaries": [
+        {
+          "source": "Reddit",
+          "url": "https://people.com/epstein-s-brother-heard-from-a-pretty-good-source-that-the-epstein-files-are-being-scrubbed-of-republican-names-11851691?utm_campaign=peoplemagazine&utm_medium=social&utm_source=reddit.com&utm_content=post",
+          "title": "Jeffrey Epstein’s Brother Claims He Heard ‘from a Pretty Good Source’ That Epstein Files Are Being Scrubbed of Republican Names",
+          "summary": "Jeffrey Epstein’s Brother Claims He Heard ‘from a Pretty Good Source’ That Epstein Files Are Being Scrubbed of Republican Names \"Jeffrey definitely had dirt on Trump,\" Mark alleged in an interview with NewsNation By Rachel Raposas Rachel Raposas Rachel Raposas is a Digital News Writer at PEOPLE. She has been working at PEOPLE since 2024.",
+          "method": "extractive_brief"
+        }
+      ]
+    },
+    {
+      "global_rank": 35,
+      "category": "WorldNews",
+      "category_rank": 5,
+      "score": 53.26,
+      "title": "/r/WorldNews Live Thread: Russian Invasion of Ukraine Day 1363, Part 1 (Thread #1510)",
+      "article_count": 1,
+      "unified_summary": "/r/WorldNews Live Thread for the Russian Invasion of Ukraine\nLive thread for aggregating news and updates to the Russian invasion of Ukraine.\ndisconnected\n- /u/dieyoufool3\ncut off portion of the tweet below:\nUkrainian forces appear to be trying to replicate Russia’s battlefield air interdiction (BAI) campaign on a limited scale.\nRussia’s large-scale production of glide bombs and Shahed-type drones will continue to facilitate Russia’s BAI campaign on the front.\nNorth Korea continues to provide military support to Russia and may be preparing to provide Russia with drones in the future.\nRussian forces continue their BAI campaign against Ukrainian railway infrastructure, seeking to disrupt Ukrainian rear logistics hubs to facilitate battlefield gains.\nRussia’s long-range drone and missile strike tactics are precisely targeting gas infrastructure in Ukraine during the heating season.\nRussia appears to be setting conditions to deploy involuntarily called up reservists to occupied Ukraine, likely in an effort to commit them to combat operations.\nRussian forces continue to boast about executing Ukrainian servicemembers.\nRussian forces recently advanced near Lyman, Novopavlivka, and Hulyaipole and in the Kostyantynivka-Druzhkivka tactical area.\nhttps://twitter.com/thestudyofwar/status/1989883648242233379?s=46&t=XLx4cvOgvIW_dgFWu8MKEg",
+      "article_summaries": [
+        {
+          "source": "Reddit",
+          "url": "https://www.reddit.com/live/18hnzysb1elcs",
+          "title": "/r/WorldNews Live Thread: Russian Invasion of Ukraine Day 1363, Part 1 (Thread #1510)",
+          "summary": "/r/WorldNews Live Thread for the Russian Invasion of Ukraine\nLive thread for aggregating news and updates to the Russian invasion of Ukraine.\ndisconnected\n- /u/dieyoufool3\ncut off portion of the tweet below:\nUkrainian forces appear to be trying to replicate Russia’s battlefield air interdiction (BAI) campaign on a limited scale.\nRussia’s large-scale production of glide bombs and Shahed-type drones will continue to facilitate Russia’s BAI campaign on the front.\nNorth Korea continues to provide military support to Russia and may be preparing to provide Russia with drones in the future.\nRussian forces continue their BAI campaign against Ukrainian railway infrastructure, seeking to disrupt Ukrainian rear logistics hubs to facilitate battlefield gains.\nRussia’s long-range drone and missile strike tactics are precisely targeting gas infrastructure in Ukraine during the heating season.\nRussia appears to be setting conditions to deploy involuntarily called up reservists to occupied Ukraine, likely in an effort to commit them to combat operations.\nRussian forces continue to boast about executing Ukrainian servicemembers.\nRussian forces recently advanced near Lyman, Novopavlivka, and Hulyaipole and in the Kostyantynivka-Druzhkivka tactical area.\nhttps://twitter.com/thestudyofwar/status/1989883648242233379?s=46&t=XLx4cvOgvIW_dgFWu8MKEg",
+          "method": "extractive_brief"
+        }
+      ]
+    }
+  ]
+}

@@ -105,7 +105,7 @@ class ConcurrentAPIFetcher:
 
         elapsed = time.time() - start_time
         print(f"\n{'='*80}")
-        print(f"✨ All API calls completed in {elapsed:.2f} seconds")
+        print(f"All API calls completed in {elapsed:.2f} seconds")
         print(f"{'='*80}\n")
         
         self.results = results
@@ -147,15 +147,7 @@ class ConcurrentAPIFetcher:
         
         print(f"{'='*80}\n")
     def save_combined_json(self, filename="combined_all_sources.json"):
-        """
-        Save all successful results into a single combined JSON file.
-        
-        Args:
-            filename (str): Name for the combined file
-            
-        Returns:
-            Path to the combined file or None if failed
-        """
+
         timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
         filepath = os.path.join(self.output_dir, f"{timestamp}_{filename}")
         

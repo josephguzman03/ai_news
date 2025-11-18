@@ -38,14 +38,7 @@ class ArticleExtractor:
         'register to continue'
     ]
     
-    def __init__(self, output_dir='data/articles', rate_limit=2.0):
-        """
-        Initialize the extractor.
-        
-        Args:
-            output_dir: Directory to save extracted articles
-            rate_limit: Seconds to wait between requests
-        """
+    def __init__(self, output_dir='data', rate_limit=2.0):
         self.output_dir = output_dir
         self.rate_limit = rate_limit
         self.stats = {
@@ -58,9 +51,9 @@ class ArticleExtractor:
         }
         
         # Create directory structure
-        Path(output_dir).mkdir(parents=True, exist_ok=True)
-        Path(os.path.join(output_dir, 'success')).mkdir(exist_ok=True)
-        Path(os.path.join(output_dir, 'failed')).mkdir(exist_ok=True)
+        # Path(output_dir).mkdir(parents=True, exist_ok=True)
+        # Path(os.path.join(output_dir, 'success')).mkdir(exist_ok=True)
+        # Path(os.path.join(output_dir, 'failed')).mkdir(exist_ok=True)
         
     def is_paywall_site(self, url):
         """Check if URL is from a known paywall site."""
@@ -122,9 +115,6 @@ class ArticleExtractor:
     def extract_with_playwright(self, url):
         """
         Extract article text using Playwright (JS rendering).
-        
-        Returns:
-            (extracted_text, status_message)
         """
         try:
             with sync_playwright() as p:
@@ -167,7 +157,6 @@ class ArticleExtractor:
     def extract_from_archive(self, url):
         """
         Try to extract from archive.is or web.archive.org.
-
         """
         # Try archive.is first
         try:
@@ -203,9 +192,6 @@ class ArticleExtractor:
         
         Args:
             article: Normalized article dictionary
-            
-        Returns:
-            Dictionary with extraction results
         """
         result = {
             'article_id': article.get('id'),
@@ -237,7 +223,7 @@ class ArticleExtractor:
             result['extraction_method'] = 'api'
             result['extraction_status'] = 'success'
             self.stats['api'] += 1
-            print("   ✅ Found in API content")
+            print("   Found in API content")
             return result
         
         # Check if it's a known paywall site

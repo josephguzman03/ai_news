@@ -11,9 +11,6 @@ base_url = config.settings.GUARDIAN_BASE_URL
 
 
 def fetch_guardian_articles(query=None, page_size=5, section=None, order_by="newest"):
-    """
-    Fetches articles from The Guardian Open Platform API.
-    """
     params = {
         "api-key": guard_api,
         "page-size": page_size,   # number of articles to return
