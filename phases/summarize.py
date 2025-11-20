@@ -1,5 +1,5 @@
 """
-Phase 4: Generate summaries for top stories.
+Phase 4.a: Generate summaries for top stories.
 
 Input: data/YYYYMMDD_ranked.json
 Output: data/YYYYMMDD_summaries.json

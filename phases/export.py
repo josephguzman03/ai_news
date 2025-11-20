@@ -1,5 +1,5 @@
 """
-Phase 5: Export to SQLite database for long-term storage.
+Phase 4.b: Export to SQLite database for long-term storage.
 
 Input: data/YYYYMMDD_summaries.json
 Output: data/news.db

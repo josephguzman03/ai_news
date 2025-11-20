@@ -17,10 +17,11 @@ def run(script):
 
 def main():
     scripts = [
-        "collect.py",
-        "cluster.py",
-        "rank.py",
-        "summarize.py"
+        "phases/collect.py",
+        "phases/cluster.py",
+        "phases/rank.py",
+        "phases/summarize.py",
+        # "phases/export.py" 
     ]
     
     print("\n" + "="*60)
