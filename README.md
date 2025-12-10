@@ -66,8 +66,6 @@ REDDIT_CLIENT_ID=your-client-id
 REDDIT_CLIENT_SECRET=your-client-secret
 ```
 
-[See setup_gmail.md](./setup_gmail.md) for detailed instructions on getting each API key.
-
 ## Project Structure
 
 ```
