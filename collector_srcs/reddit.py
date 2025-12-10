@@ -14,7 +14,7 @@ reddit = praw.Reddit(
     user_agent=u_s,
 )
 
-def fetch_reddit_news(subreddit="worldnews", limit=5, sort="hot"):
+def fetch_reddit_news(subreddit="worldnews", limit=20, sort="hot"):
     """
     Fetches posts from a subreddit.
     sort = 'hot', 'new', or 'top'
@@ -55,5 +55,5 @@ def display_articles(articles):
         print("-" * 80)
 
 if __name__ == "__main__":
-    posts = fetch_reddit_news(subreddit="worldnews", limit=5, sort="top")
+    posts = fetch_reddit_news(subreddit="worldnews", limit=20, sort="top")
     display_articles(posts)

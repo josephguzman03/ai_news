@@ -215,10 +215,10 @@ class ConcurrentAPIFetcher:
         
         if successful > 0:
             print(f"\nFiles saved in:")
-            print(f"  📁 data/raw/ - Original API responses")
+            print(f"   data/raw/ - Original API responses")
             if self.normalize:
-                print(f"  📁 data/normalized/ - Normalized individual files")
-            print(f"  📁 data/combined/ - Combined files (all sources)")
+                print(f"   data/normalized/ - Normalized individual files")
+            print(f"   data/combined/ - Combined files (all sources)")
         
         print(f"{'='*80}\n")
     

@@ -11,14 +11,14 @@ base_url = config.settings.NEWSAPI_BASE_URL
 def fetch_all_articles(query, pages=1):
     """
     Fetches articles from NewsAPI using the 'everything' endpoint.
-    By default, grabs up to 5 pages (100 results total).
+    By default, grabs up to 20 pages (100 results total).
     """
     all_articles = []
     
     for page in range(1, pages + 1):
         params = {
             "q": query,
-            "pageSize": 5,
+            "pageSize": 20,
             "page": page,
             "language": "en",
             "sortBy": "publishedAt",
@@ -43,7 +43,7 @@ def fetch_all_articles(query, pages=1):
     return all_articles
 
 
-def fetch_by_category(category, limit=5):
+def fetch_by_category(category, limit=20):
     """
     Fetches articles from NewsAPI by category using the 'top-headlines' endpoint.
     Categories: business, entertainment, general, health, science, sports, technology

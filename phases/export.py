@@ -1,8 +1,9 @@
 """
 Phase 4.b: Export to SQLite database for long-term storage.
+FIXED: Appends to existing database instead of recreating it.
 
 Input: data/YYYYMMDD_summaries.json
-Output: data/news.db
+Output: data/news.db (appends, doesn't overwrite)
 """
 
 import sqlite3
@@ -23,6 +24,7 @@ class Database:
         self._create_tables()
     
     def _create_tables(self):
+        """Create tables if they don't exist (won't overwrite existing)."""
         cursor = self.conn.cursor()
         
         cursor.execute("""
@@ -44,10 +46,21 @@ class Database:
         
         cursor.execute("CREATE INDEX IF NOT EXISTS idx_date ON stories(date)")
         cursor.execute("CREATE INDEX IF NOT EXISTS idx_category ON stories(category)")
+        cursor.execute("CREATE INDEX IF NOT EXISTS idx_date_title ON stories(date, title)")
         
         self.conn.commit()
     
+    def story_exists(self, date, title):
+        """Check if this story already exists for this date (prevent duplicates)."""
+        cursor = self.conn.cursor()
+        cursor.execute(
+            "SELECT id FROM stories WHERE date = ? AND title = ?",
+            (date, title)
+        )
+        return cursor.fetchone() is not None
+    
     def insert_story(self, date, story):
+        """Insert a story into the database."""
         cursor = self.conn.cursor()
         
         cursor.execute("""
@@ -65,18 +78,20 @@ class Database:
             story['article_count'],
             story['unified_summary'],
             json.dumps(story['article_summaries']),
-            json.dumps(story['score'])
+            json.dumps(story.get('delta_analysis', {}))
         ))
         
         self.conn.commit()
         return cursor.lastrowid
     
     def get_stories_by_date(self, date):
+        """Get all stories for a specific date."""
         cursor = self.conn.cursor()
         cursor.execute("SELECT * FROM stories WHERE date = ? ORDER BY global_rank", (date,))
         return [dict(row) for row in cursor.fetchall()]
     
     def cleanup(self, days=7):
+        """Delete stories older than N days to keep database size manageable."""
         cursor = self.conn.cursor()
         cutoff = (datetime.now() - timedelta(days=days)).strftime('%Y%m%d')
         
@@ -89,6 +104,7 @@ class Database:
         return deleted
     
     def stats(self):
+        """Get database statistics."""
         cursor = self.conn.cursor()
         
         cursor.execute("SELECT COUNT(*) FROM stories")
@@ -110,13 +126,13 @@ class Database:
 
 
 def load_summaries():
-    """Load latest summaries."""
+    """Load latest summaries from JSON."""
     filepath = get_latest_file("data", "_summaries.json")
     if not filepath:
-        print("❌ No summaries.json found. Run summarize.py first.")
+        print("No summaries.json found. Run summarize.py first.")
         return None, None
     
-    print(f"📂 Loading: {filepath}")
+    print(f"Loading: {filepath}")
     data = load_json(filepath)
     return data, filepath
 
@@ -130,41 +146,47 @@ def main():
         return
     
     stories = data.get('stories', [])
-    print(f"✅ Loaded {len(stories)} stories\n")
+    print(f"Loaded {len(stories)} stories\n")
     
-    # Initialize database
+    # Initialize database (uses existing if it exists)
     db = Database()
     
-    # Cleanup old data
+    # Cleanup old data (keep last 7 days)
     deleted = db.cleanup(days=7)
     if deleted:
-        print(f"🧹 Cleaned up {deleted} old stories")
+        print(f"Cleaned up {deleted} old stories")
     
-    # Check if already exported today
-    existing = db.get_stories_by_date(today())
-    if existing:
-        print(f"⚠️  {len(existing)} stories already exported for {today()}")
-        response = input("   Overwrite? (y/n): ").strip().lower()
-        if response != 'y':
-            print("   Skipped.")
-            db.close()
-            return
+    # Check which stories already exist for today
+    existing_count = 0
+    new_count = 0
+    skipped = []
     
-    # Export stories
-    print(f"\n📤 Exporting to database...")
+    print(f"\nProcessing stories for {today()}...")
     for story in stories:
-        db.insert_story(today(), story)
+        if db.story_exists(today(), story['title']):
+            existing_count += 1
+            skipped.append(story['title'][:40])
+        else:
+            db.insert_story(today(), story)
+            new_count += 1
     
     # Stats
     stats = db.stats()
     
     print_header("PHASE 5 COMPLETE")
-    print(f"📊 Exported: {len(stories)} stories")
-    print(f"💾 Database: {db.db_path}")
-    print(f"📈 Total stories: {stats['total_stories']}")
-    print(f"📅 Days of data: {stats['days']}")
-    print(f"📦 Size: {stats['size_kb']} KB")
+    print(f"New stories added: {new_count}")
+    if existing_count > 0:
+        print(f"Skipped (already existed): {existing_count}")
+    print(f"Database: {db.db_path}")
+    print(f"Total stories in DB: {stats['total_stories']}")
+    print(f"Days of data: {stats['days']}")
+    print(f"Size: {stats['size_kb']} KB")
     print_footer()
+    
+    if skipped and len(skipped) <= 5:
+        print(f"\nSkipped stories:")
+        for s in skipped:
+            print(f"  - {s}")
     
     db.close()
 

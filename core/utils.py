@@ -14,7 +14,7 @@ def save_json(data, filepath):
     os.makedirs(os.path.dirname(filepath) if os.path.dirname(filepath) else '.', exist_ok=True)
     with open(filepath, 'w', encoding='utf-8') as f:
         json.dump(data, f, indent=2, ensure_ascii=False)
-    print(f"💾 Saved: {filepath}")
+    print(f" Saved: {filepath}")
 
 
 def get_latest_file(directory, pattern):

@@ -27,7 +27,7 @@ def open_json_by_date(date_str):
     try:
         with open(latest_file, "r", encoding='utf-8') as f:
             data = json.load(f)
-        print(f"✅ Loaded file: {os.path.basename(latest_file)}")
+        print(f"Loaded file: {os.path.basename(latest_file)}")
         return data, latest_file
     except json.JSONDecodeError as e:
         print(f"JSON decode error: {e}")

@@ -17,25 +17,23 @@ def load_latest_combined_file():
     combined_dir = "data/combined"
     
     if not os.path.exists(combined_dir):
-        print(f"❌ Directory not found: {combined_dir}")
+        print(f" Directory not found: {combined_dir}")
         return None, None
     
     files = [f for f in os.listdir(combined_dir) if f.endswith('.json')]
     
     if not files:
-        print(f"❌ No JSON files found in {combined_dir}")
+        print(f" No JSON files found in {combined_dir}")
         return None, None
     
     latest_file = sorted(files)[-1]
     filepath = os.path.join(combined_dir, latest_file)
     
-    print(f"📂 Loading: {filepath}")
-    
     with open(filepath, 'r', encoding='utf-8') as f:
         data = json.load(f)
     
     articles = data.get('articles', [])
-    print(f"✅ Loaded {len(articles)} articles")
+    print(f"Loaded {len(articles)} articles")
     
     # Deduplicate articles by URL
     seen_urls = set()
@@ -51,17 +49,17 @@ def load_latest_combined_file():
         unique_articles.append(article)
     
     if duplicates > 0:
-        print(f"🧹 Removed {duplicates} duplicate articles (same URL)")
+        print(f" Removed {duplicates} duplicate articles (same URL)")
         data['articles'] = unique_articles
     
-    print(f"📊 Processing {len(unique_articles)} unique articles\n")
+    print(f" Processing {len(unique_articles)} unique articles\n")
     
     return data, filepath
 
 
 def organize_by_category(clusters):
     """Organize clusters by category and rank by score."""
-    print("📊 Organizing stories by category...")
+    print("Organizing stories by category...")
     
     scorer = AdvancedStoryScorer()
     

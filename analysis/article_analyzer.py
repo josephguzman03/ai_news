@@ -9,7 +9,6 @@ from rake_nltk import Rake
 class AdvancedArticleAnalyzer:
     def __init__(self):
         """Initialize NLP models."""
-        print("Loading NLP models...")
         
         # Sentence transformer for embeddings
         self.embedding_model = SentenceTransformer('all-MiniLM-L6-v2')

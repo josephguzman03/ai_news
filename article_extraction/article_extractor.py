@@ -50,11 +50,7 @@ class ArticleExtractor:
             'failed': 0
         }
         
-        # Create directory structure
-        # Path(output_dir).mkdir(parents=True, exist_ok=True)
-        # Path(os.path.join(output_dir, 'success')).mkdir(exist_ok=True)
-        # Path(os.path.join(output_dir, 'failed')).mkdir(exist_ok=True)
-        
+
     def is_paywall_site(self, url):
         """Check if URL is from a known paywall site."""
         url_lower = url.lower()

@@ -1,0 +1,694 @@
+{
+  "metadata": {
+    "phase": "summaries",
+    "timestamp": "2025-11-21T11:37:19.256580",
+    "total_stories": 35,
+    "methods_used": {
+      "distilbart": 15,
+      "extractive": 20,
+      "description": 2,
+      "extractive_brief": 5
+    }
+  },
+  "stories": [
+    {
+      "global_rank": 1,
+      "category": "Technology",
+      "category_rank": 1,
+      "score": 65.75,
+      "title": "French authorities investigate alleged Holocaust denial posts on Elon Musk’s Grok AI",
+      "article_count": 2,
+      "unified_summary": " French government ministers and human rights groups accuse AI chatbot Grok of denying the Holocaust . The post was ultimately deleted but was still online, with more than 1m views . Grok wrote in French that gas chambers at the Auschwitz-Birkenau death camp were designed for “disinfection with Zyklon B against typhus” rather than mass murder .",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/technology/2025/nov/20/french-authorities-look-into-holocaust-denial-posts-elon-musk-grok-ai",
+          "title": "French authorities investigate alleged Holocaust denial posts on Elon Musk’s Grok AI",
+          "summary": " French government ministers and human rights groups accuse AI chatbot Grok of denying the Holocaust . The Paris public prosecutor's office said on Wednesday it was expanding an existing inquiry into Musk’s social media platform, X, to include the “Holocaust-denying comments” The post was ultimately deleted but was still online, with more than 1m views .",
+          "method": "distilbart"
+        },
+        {
+          "source": "Reddit",
+          "url": "https://apnews.com/article/france-ai-musk-grok-holocaust-e8c952c5d878226aa917d7a65836ed88",
+          "title": "France will investigate Musk’s Grok chatbot after Holocaust denial claims",
+          "summary": " France will investigate Musk’s Grok chatbot after Holocaust denial claims . Grok wrote in French that gas chambers at the Auschwitz-Birkenau death camp were designed for “disinfection with Zyklon B against typhus” rather than mass murder . The Auschwitz Memorial highlighted the exchange on X, saying that the response distorted historical fact .",
+          "method": "distilbart"
+        }
+      ]
+    },
+    {
+      "global_rank": 2,
+      "category": "WorldNews",
+      "category_rank": 1,
+      "score": 65.75,
+      "title": "European Officials Reject US Peace Plan That Would Force Kyiv to Surrender Territory",
+      "article_count": 3,
+      "unified_summary": " White House's draft peace plan for Ukraine has drawn pushback from European officials . The plan would require Ukraine to surrender territory in the east it still controls, cap the size of its military, limit the weapons it receives . European capitals said they were neither involved nor briefed during drafting process . Ukraine's President Volodymyr Zelensky says his country faces 'one of the most difficult moments' in its history .",
+      "article_summaries": [
+        {
+          "source": "Reddit",
+          "url": "https://united24media.com/latest-news/european-officials-reject-us-peace-plan-that-would-force-kyiv-to-surrender-territory-13653",
+          "title": "European Officials Reject US Peace Plan That Would Force Kyiv to Surrender Territory",
+          "summary": " White House's draft peace plan for Ukraine has drawn pushback from European officials . The plan would require Ukraine to surrender territory in the east it still controls, cap the size of its military, limit the weapons it receives . European capitals said they were neither involved nor briefed during drafting process .",
+          "method": "distilbart"
+        },
+        {
+          "source": "Reddit",
+          "url": "https://www.cnn.com/2025/11/21/europe/ukraine-war-trump-plan-zelensky-intl?Date=20251121&Profile=CNN+Breaking+News&utm_content=1763738675&utm_medium=social&utm_source=twitter",
+          "title": "Ukraine faces losing dignity or US support with Trump’s plan to end war, Zelensky says",
+          "summary": " Ukraine's President Volodymyr Zelensky says his country faces “one of the most difficult moments” in its history . European leaders have spoken out in support of Ukraine since the details of Trump’s proposal were released . The 28-point plan puts pressure on Kyiv to cede territory, limit the size of its military and promise not to join NATO .",
+          "method": "distilbart"
+        },
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/world/2025/nov/21/zelenskyy-says-ukraine-faces-most-difficult-moment-as-trump-pushes-plan-to-end-war",
+          "title": "Zelenskyy says Ukraine has impossible choice as Trump pushes plan to end war",
+          "summary": " Ukrainian president Volodymyr Zelenskyy says he has an 'impossible choice' He said the country had to keep its dignity or risk losing a major partner in the US . The 28-point plan envisages Ukraine giving up the eastern Donbas region and shrinking the size of its army . It rules out the deployment of European peacekeepers and says Kyiv must relinquish long-range weapons .",
+          "method": "distilbart"
+        }
+      ]
+    },
+    {
+      "global_rank": 3,
+      "category": "Health",
+      "category_rank": 1,
+      "score": 64.5,
+      "title": "Cop30 live: summit president says ‘everybody will lose’ as fears rise that conference will end without a deal",
+      "article_count": 2,
+      "unified_summary": " Climate crisis talks look set to stretch into weekend as countries clash over ending fossil fuel era . New draft text expected late on Friday night or early on Saturday morning in Brazil . Cop30 president André Corrêa do Lago urges ministers and officials to find common ground .",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/world/live/2025/nov/21/cop30-live-fossil-fuel-phaseout-final-text-brazil-belem-latest-news-updates",
+          "title": "Cop30 live: summit president says ‘everybody will lose’ as fears rise that conference will end without a deal",
+          "summary": " Climate crisis talks look set to stretch into weekend as countries clash over ending fossil fuel era . A new draft text was expected late on Friday night or early on Saturday morning in Brazil .",
+          "method": "distilbart"
+        },
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/environment/2025/nov/21/cop30-delegates-far-apart-on-phasing-out-fossil-fuels-and-cutting-carbon",
+          "title": "Cop30 delegates ‘far apart’ on phasing out fossil fuels and cutting carbon",
+          "summary": " Cop30 president André Corrêa do Lago urges ministers and officials to find common ground . But no agreement looks likely on core issue of a ‘transition away from fossil fuels’",
+          "method": "distilbart"
+        }
+      ]
+    },
+    {
+      "global_rank": 4,
+      "category": "InternalAffairs",
+      "category_rank": 1,
+      "score": 63.54,
+      "title": "Fort Buchanan Hosts a B2B Workshop",
+      "article_count": 2,
+      "unified_summary": " B2B is an entrepreneurial education and training program offered by the Veterans Business Outreach Center (VBOC) of the Small Business Administration . The program provides participants with an overview of business ownership and is open to service members .",
+      "article_summaries": [
+        {
+          "source": "Mediastack",
+          "url": "https://www.dvidshub.net/news/552076/fort-buchanan-hosts-b2b-workshop",
+          "title": "Fort Buchanan Hosts a B2B Workshop",
+          "summary": " B2B is an entrepreneurial education and training program offered by the Veterans Business Outreach Center (VBOC) of the Small Business Administration . The program provides participants with an overview of business ownership and is open to service members .",
+          "method": "distilbart"
+        },
+        {
+          "source": "Mediastack",
+          "url": "https://www.dvidshub.net/image/9403655/fort-buchanan-hosts-b2b-workshop",
+          "title": "Fort Buchanan Hosts a B2B Workshop",
+          "summary": " B2B is an entrepreneurial education and training program offered by the Veterans Business Outreach Center (VBOC) of the Small Business Administration . The program is part of the Department of the Army’s Transition Assistance Program .",
+          "method": "distilbart"
+        }
+      ]
+    },
+    {
+      "global_rank": 5,
+      "category": "Technology",
+      "category_rank": 2,
+      "score": 63.0,
+      "title": "CrowdStrike fires ‘suspicious insider’ who passed information to hackers",
+      "article_count": 1,
+      "unified_summary": " Hacker collective Scattered Lapsus$ Hunters published screenshots showing insider access to CrowdStrike systems . CrowdStrike fired a “suspicious insider’s access after the company “determined he shared pictures of his computer screen externally” CrowdStrike says the hackers’ claims are “false,” and says it terminated the insider's access .",
+      "article_summaries": [
+        {
+          "source": "Mediastack",
+          "url": "https://techcrunch.com/2025/11/21/crowdstrike-fires-suspicious-insider-who-passed-information-to-hackers/",
+          "title": "CrowdStrike fires ‘suspicious insider’ who passed information to hackers",
+          "summary": " Hacker collective Scattered Lapsus$ Hunters published screenshots showing insider access to CrowdStrike systems . CrowdStrike fired a “suspicious insider’s access after the company “determined he shared pictures of his computer screen externally” CrowdStrike says the hackers’ claims are “false,” and says it terminated the insider's access .",
+          "method": "distilbart"
+        }
+      ]
+    },
+    {
+      "global_rank": 6,
+      "category": "Technology",
+      "category_rank": 3,
+      "score": 63.0,
+      "title": "These Beats Headphones Are Marked Down to $150 for Black Friday",
+      "article_count": 1,
+      "unified_summary": " The Beats Studio Pro are currently marked down as low as $150 on Amazon . They're available in matte white, sand gray, and dune, with a slightly higher $170 price tag for the remaining colors . While the Studio Pro lack some of the Apple-exclusive features you get with AirPods, the upside is that they're much more friendly with Android devices .",
+      "article_summaries": [
+        {
+          "source": "Mediastack",
+          "url": "https://www.wired.com/story/beats-studio-pro-deal-1125/",
+          "title": "These Beats Headphones Are Marked Down to $150 for Black Friday",
+          "summary": " The Beats Studio Pro are currently marked down as low as $150 on Amazon . They're available in matte white, sand gray, and dune, with a slightly higher $170 price tag for the remaining colors . While the Studio Pro lack some of the Apple-exclusive features you get with AirPods, the upside is that they're much more friendly with Android devices .",
+          "method": "distilbart"
+        }
+      ]
+    },
+    {
+      "global_rank": 7,
+      "category": "Technology",
+      "category_rank": 4,
+      "score": 63.0,
+      "title": "Google says hackers stole data from 200 companies following Gainsight breach",
+      "article_count": 1,
+      "unified_summary": " Google has confirmed that hackers have stolen the Salesforce-stored data of more than 200 companies in a large-scale supply chain hack . Salesforce disclosed a breach of “certain customers’ Salesforce data” that was stolen via apps published by Gainsight . The notorious and somewhat-nebulous hacking group known as Scattered Lapsus$ Hunters, which includes the ShinyHunters gang, claimed responsibility for the hacks .",
+      "article_summaries": [
+        {
+          "source": "Mediastack",
+          "url": "https://techcrunch.com/2025/11/21/google-says-hackers-stole-data-from-200-companies-following-gainsight-breach/",
+          "title": "Google says hackers stole data from 200 companies following Gainsight breach",
+          "summary": " Google has confirmed that hackers have stolen the Salesforce-stored data of more than 200 companies in a large-scale supply chain hack . Salesforce disclosed a breach of “certain customers’ Salesforce data” that was stolen via apps published by Gainsight . The notorious and somewhat-nebulous hacking group known as Scattered Lapsus$ Hunters, which includes the ShinyHunters gang, claimed responsibility for the hacks .",
+          "method": "distilbart"
+        }
+      ]
+    },
+    {
+      "global_rank": 8,
+      "category": "Technology",
+      "category_rank": 5,
+      "score": 63.0,
+      "title": "Leading law firm cuts London back-office staff as it embraces AI",
+      "article_count": 1,
+      "unified_summary": " Clifford Chance is reducing the number of business services staff at its London base by 10% . The law firm is making about 50 roles redundant in areas such as finance, HR and IT . The head of PwC has indicated that AI may lead to fewer workers being hired at the accountancy and consulting group .",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/technology/2025/nov/21/increased-ai-use-law-firm-clifford-chance-cuts-london-jobs-10-per-cent",
+          "title": "Leading law firm cuts London back-office staff as it embraces AI",
+          "summary": " Clifford Chance is reducing the number of business services staff at its London base by 10% . The law firm is making about 50 roles redundant in areas such as finance, HR and IT . The head of PwC has indicated that AI may lead to fewer workers being hired at the accountancy and consulting group .",
+          "method": "distilbart"
+        }
+      ]
+    },
+    {
+      "global_rank": 9,
+      "category": "Health",
+      "category_rank": 2,
+      "score": 63.0,
+      "title": "Trump claims he’s ‘not threatening death’ for Democrats but says ‘they’re in serious trouble’ as he prepares to meet Mamdani – US politics live",
+      "article_count": 1,
+      "unified_summary": " Trump says he and Zohran Mamdani will ‘get along fine’ in meeting . 'I'm not threatening death, but I think they're in serious trouble': Trump defends comments after accusing Democrats of sedition .",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/us-news/live/2025/nov/21/donald-trump-democrats-republicans-zohran-mamdani-us-politics-latest-news-updates",
+          "title": "Trump claims he’s ‘not threatening death’ for Democrats but says ‘they’re in serious trouble’ as he prepares to meet Mamdani – US politics live",
+          "summary": " Trump says he and Zohran Mamdani will ‘get along fine’ in meeting . 'I'm not threatening death, but I think they're in serious trouble': Trump defends comments after accusing Democrats of sedition .",
+          "method": "distilbart"
+        }
+      ]
+    },
+    {
+      "global_rank": 10,
+      "category": "Health",
+      "category_rank": 3,
+      "score": 63.0,
+      "title": "The Guardian view on the Covid-19 inquiry: the UK did too little, too late. Lessons must be learned",
+      "article_count": 1,
+      "unified_summary": " All four governments criticised in latest report from public inquiry into coronavirus pandemic of 2020-22 . Northern Ireland Executive’s response judged to have been marred by political divisions . Scotland's Nicola Sturgeon did not involve cabinet colleagues enough in decision-making . Wales's Mark Drakeford's government mirrored errors made in London .",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/commentisfree/2025/nov/21/the-guardian-view-on-the-covid-19-inquiry-the-uk-did-too-little-too-late-lessons-must-be-learned",
+          "title": "The Guardian view on the Covid-19 inquiry: the UK did too little, too late. Lessons must be learned",
+          "summary": " All four governments criticised in latest report from public inquiry into coronavirus pandemic of 2020-22 . Northern Ireland Executive’s response judged to have been marred by political divisions . Scotland's Nicola Sturgeon did not involve cabinet colleagues enough in decision-making . Wales's Mark Drakeford's government mirrored errors made in London .",
+          "method": "distilbart"
+        }
+      ]
+    },
+    {
+      "global_rank": 11,
+      "category": "Health",
+      "category_rank": 4,
+      "score": 63.0,
+      "title": "Eleven injured after grizzly bear attacks schoolchildren and teachers in Canada",
+      "article_count": 1,
+      "unified_summary": "Eleven people were injured, two of them critically, when a grizzly bear attacked a group of schoolchildren and teachers on a walking trail in British Columbia, Canada.\nThe attack happened on Thursday in Bella Coola, 435 miles (700km) north-west of Vancouver. The Nuxalk Nation said the “aggressive bear” remained on the loose and police and conservation officers were on the scene.\n“We are devastated for the individuals and families impacted by the bear incident,” Nuxalk Nation chief Samuel Schooner said in a statement. “All individuals involved are receiving medical support and our priority is to ensure that they are safe.”\nThe nation also said that officers were armed and patrolling the community, with more conservation officers headed to the area.",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/world/2025/nov/21/grizzly-bear-attacks-children-teachers-canada-british-columbia",
+          "title": "Eleven injured after grizzly bear attacks schoolchildren and teachers in Canada",
+          "summary": "Eleven people were injured, two of them critically, when a grizzly bear attacked a group of schoolchildren and teachers on a walking trail in British Columbia, Canada.\nThe attack happened on Thursday in Bella Coola, 435 miles (700km) north-west of Vancouver. The Nuxalk Nation said the “aggressive bear” remained on the loose and police and conservation officers were on the scene.\n“We are devastated for the individuals and families impacted by the bear incident,” Nuxalk Nation chief Samuel Schooner said in a statement. “All individuals involved are receiving medical support and our priority is to ensure that they are safe.”\nThe nation also said that officers were armed and patrolling the community, with more conservation officers headed to the area.",
+          "method": "extractive"
+        }
+      ]
+    },
+    {
+      "global_rank": 12,
+      "category": "Health",
+      "category_rank": 5,
+      "score": 63.0,
+      "title": "Vote for competent leaders, not entertainers – that’s what I wish the Covid report could say",
+      "article_count": 1,
+      "unified_summary": "It feels as though a collective amnesia has set in around Covid-19. We all just want to move forward and pretend it didn’t happen. But, as the saying goes, those who don’t learn from history are doomed to repeat it.\nOn 20 April 2020 I tweeted, “At what point will the British public realise what has happened over the past 9 weeks?” On Thursday, the Covid inquiry published its module 2 report on the political response to the pandemic.",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/commentisfree/2025/nov/21/covid-report-leaders-pandemic-political-system",
+          "title": "Vote for competent leaders, not entertainers – that’s what I wish the Covid report could say",
+          "summary": "It feels as though a collective amnesia has set in around Covid-19. We all just want to move forward and pretend it didn’t happen. But, as the saying goes, those who don’t learn from history are doomed to repeat it.\nOn 20 April 2020 I tweeted, “At what point will the British public realise what has happened over the past 9 weeks?” On Thursday, the Covid inquiry published its module 2 report on the political response to the pandemic.",
+          "method": "extractive"
+        }
+      ]
+    },
+    {
+      "global_rank": 13,
+      "category": "Sports",
+      "category_rank": 1,
+      "score": 63.0,
+      "title": "Brian Rolapp Warned Pushing Scottie Scheffler & Co. Into NFL-Style Changes Could Backfire",
+      "article_count": 1,
+      "unified_summary": "Brian Rolapp wants all eyes on the PGA Tour. And he’s doing everything he can to make that happen. Even if that means pushing the beginning of the season back by a month and a half.",
+      "article_summaries": [
+        {
+          "source": "Mediastack",
+          "url": "https://www.essentiallysports.com/golf-news-brian-rolapp-warned-pushing-scottie-scheffler-and-co-into-nfl-style-changes-could-backfire/",
+          "title": "Brian Rolapp Warned Pushing Scottie Scheffler & Co. Into NFL-Style Changes Could Backfire",
+          "summary": "Brian Rolapp wants all eyes on the PGA Tour. And he’s doing everything he can to make that happen. Even if that means pushing the beginning of the season back by a month and a half.",
+          "method": "extractive"
+        }
+      ]
+    },
+    {
+      "global_rank": 14,
+      "category": "Sports",
+      "category_rank": 2,
+      "score": 63.0,
+      "title": "Arman Tsarukyan Once Again Risks Dana White’s Punishment After Wild UFC Qatar Weigh-In Clash",
+      "article_count": 1,
+      "unified_summary": "Arman Tsarukyan seems intent on risking Dana White‘s temper again, with his UFC Qatar stunt raising alarms. The entire MMA world was convinced that Arman Tsarukyan wasn’t getting another title shot anytime soon after he pulled out of UFC 311 against Islam Makhachev. Now, back in action at the UFC Qatar Face-Offs, ‘Ahalkalakets’ is trying to gain the UFC boss’s attention for a title shot against Ilia Topuria.",
+      "article_summaries": [
+        {
+          "source": "Mediastack",
+          "url": "https://www.essentiallysports.com/ufc-mma-news-arman-tsarukyan-once-again-risks-dana-whites-punishment-after-wild-ufc-qatar-weigh-in-clash/",
+          "title": "Arman Tsarukyan Once Again Risks Dana White’s Punishment After Wild UFC Qatar Weigh-In Clash",
+          "summary": "Arman Tsarukyan seems intent on risking Dana White‘s temper again, with his UFC Qatar stunt raising alarms. The entire MMA world was convinced that Arman Tsarukyan wasn’t getting another title shot anytime soon after he pulled out of UFC 311 against Islam Makhachev. Now, back in action at the UFC Qatar Face-Offs, ‘Ahalkalakets’ is trying to gain the UFC boss’s attention for a title shot against Ilia Topuria.",
+          "method": "extractive"
+        }
+      ]
+    },
+    {
+      "global_rank": 15,
+      "category": "Sports",
+      "category_rank": 3,
+      "score": 63.0,
+      "title": "The Disneyfication of F1: Goofy in the pitlane and Fantasia in Vegas underline sport’s US transformation",
+      "article_count": 1,
+      "unified_summary": "The remarkable nature of the transformation in Formula One’s fortunes in the United States could not have been better illustrated than by the incongruous sight of Mickey Mouse and an assortment of his Disney pals leading a gang of enthusiastic fans on a walk down the pit lane at the Las Vegas Grand Prix.\nF1 successfully hosting a race in Sin City and the US now boasting three sellout meetings is testament to the sport’s burgeoning prosperity. For all of the somewhat surreal edge of seeing Donald Duck and Goofy outside garages, the fact Disney has chosen F1 as a partner is indicative of the sea change the sport has brought about in a market it has long coveted.\nAs little as a decade ago it would have been unthinkable that an American institution such as Disney would have chosen to hitch its wagon to F1, which was barely even a niche sport in North America. Yet this weekend in Vegas marks the beginning of a two-year collaboration.",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/sport/2025/nov/21/the-disneyfication-of-f1-goofy-in-the-pitlane-and-fantasia-in-vegas-underline-sports-us-transformation",
+          "title": "The Disneyfication of F1: Goofy in the pitlane and Fantasia in Vegas underline sport’s US transformation",
+          "summary": "The remarkable nature of the transformation in Formula One’s fortunes in the United States could not have been better illustrated than by the incongruous sight of Mickey Mouse and an assortment of his Disney pals leading a gang of enthusiastic fans on a walk down the pit lane at the Las Vegas Grand Prix.\nF1 successfully hosting a race in Sin City and the US now boasting three sellout meetings is testament to the sport’s burgeoning prosperity. For all of the somewhat surreal edge of seeing Donald Duck and Goofy outside garages, the fact Disney has chosen F1 as a partner is indicative of the sea change the sport has brought about in a market it has long coveted.\nAs little as a decade ago it would have been unthinkable that an American institution such as Disney would have chosen to hitch its wagon to F1, which was barely even a niche sport in North America. Yet this weekend in Vegas marks the beginning of a two-year collaboration.",
+          "method": "extractive"
+        }
+      ]
+    },
+    {
+      "global_rank": 16,
+      "category": "Sports",
+      "category_rank": 4,
+      "score": 63.0,
+      "title": "Maro Itoje backs late call-up Max Ojomoh to shine against Argentina",
+      "article_count": 1,
+      "unified_summary": "Max Ojomoh has been backed to bring his swagger to England’s pursuit of an autumn internationals clean sweep after he was a late call-up following more disruption to Steve Borthwick’s side. Ojomoh has been thrust into the No 12 jersey for a first Twickenham start in place of the injured Fraser Dingwall but Maro Itoje believes the Bath centre will flourish against Argentina.\nDingwall’s withdrawal with a side strain sustained last weekend is further upheaval for Borthwick, who has already lost Ollie Lawrence, Jamie George and Tom Roebuck since the 33-19 triumph over the All Blacks. With Tommy Freeman and Ollie Chessum also injury casualties of the autumn, Borthwick’s ranks have been depleted but Ojomoh has been in fine fettle for Bath this season and impressed on his debut against the USA last summer.\nHis inclusion alongside Henry Slade means a seventh different centre partnership of the year for Borthwick, who may have thought he had unearthed his combination for the future in Dingwall and Lawrence last weekend.",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/sport/2025/nov/21/maro-itoje-backs-late-call-up-max-ojomoh-to-shine-against-argentina",
+          "title": "Maro Itoje backs late call-up Max Ojomoh to shine against Argentina",
+          "summary": "Max Ojomoh has been backed to bring his swagger to England’s pursuit of an autumn internationals clean sweep after he was a late call-up following more disruption to Steve Borthwick’s side. Ojomoh has been thrust into the No 12 jersey for a first Twickenham start in place of the injured Fraser Dingwall but Maro Itoje believes the Bath centre will flourish against Argentina.\nDingwall’s withdrawal with a side strain sustained last weekend is further upheaval for Borthwick, who has already lost Ollie Lawrence, Jamie George and Tom Roebuck since the 33-19 triumph over the All Blacks. With Tommy Freeman and Ollie Chessum also injury casualties of the autumn, Borthwick’s ranks have been depleted but Ojomoh has been in fine fettle for Bath this season and impressed on his debut against the USA last summer.\nHis inclusion alongside Henry Slade means a seventh different centre partnership of the year for Borthwick, who may have thought he had unearthed his combination for the future in Dingwall and Lawrence last weekend.",
+          "method": "extractive"
+        }
+      ]
+    },
+    {
+      "global_rank": 17,
+      "category": "Sports",
+      "category_rank": 5,
+      "score": 63.0,
+      "title": "Bryony Frost makes flying Ascot return but still thriving on French foray",
+      "article_count": 1,
+      "unified_summary": "A familiar face made a fleeting return to the weighing room to Ascot on Friday as the multiple Grade One-winning jockey Bryony Frost paid a flying visit from her new home in France, and while her French has not improved significantly after 18 months riding there, her way with words remains intact.\n“I spoke no French when I arrived [in mid-2024],” Frost said before the first of her two rides, which finished third and eighth, “and I still don’t now, it’s not something that comes naturally to me. But luckily, the horses, they speak the language of feeling, so that’s good news for me.”\nFrost moved to ride in France, where female riders receive a weight allowance from male jockeys in many races, in May 2024, a few months after a high-profile disciplinary case in which Robbie Dunne was found to have pursued a campaign of bullying and harassment against her.\nAs she approaches the end of her first full season there – it runs from January to December – Frost is the country’s leading female rider over jumps, and top-20 overall in terms of both winners (24 from 203 rides) and prize-money won, with just under €1m (£880,000).\nIt has been an eye-opening introduction to a different approach to racing. “The French system has it sewn up,” she says.",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/sport/2025/nov/21/bryony-frost-ascot-horse-racing",
+          "title": "Bryony Frost makes flying Ascot return but still thriving on French foray",
+          "summary": "A familiar face made a fleeting return to the weighing room to Ascot on Friday as the multiple Grade One-winning jockey Bryony Frost paid a flying visit from her new home in France, and while her French has not improved significantly after 18 months riding there, her way with words remains intact.\n“I spoke no French when I arrived [in mid-2024],” Frost said before the first of her two rides, which finished third and eighth, “and I still don’t now, it’s not something that comes naturally to me. But luckily, the horses, they speak the language of feeling, so that’s good news for me.”\nFrost moved to ride in France, where female riders receive a weight allowance from male jockeys in many races, in May 2024, a few months after a high-profile disciplinary case in which Robbie Dunne was found to have pursued a campaign of bullying and harassment against her.\nAs she approaches the end of her first full season there – it runs from January to December – Frost is the country’s leading female rider over jumps, and top-20 overall in terms of both winners (24 from 203 rides) and prize-money won, with just under €1m (£880,000).\nIt has been an eye-opening introduction to a different approach to racing. “The French system has it sewn up,” she says.",
+          "method": "extractive"
+        }
+      ]
+    },
+    {
+      "global_rank": 18,
+      "category": "Business",
+      "category_rank": 1,
+      "score": 63.0,
+      "title": "US data agency cancels October inflation report as Fed considers whether to cut rates",
+      "article_count": 1,
+      "unified_summary": "The US federal government will not publish official data on inflation for October, depriving policymakers at the Federal Reserve of key information as they consider whether to cut interest rates.\nThe Bureau of Labor Statistics canceled the release of the closely watched consumer price index (CPI) for October, citing the government shutdown – the longest in history, before it ended earlier this month – and stating it could not “retroactively collect” the data required for the report.\nThe decision, announced on Friday, heightens uncertainty around the strength of the US economy. Jerome Powell, the Fed chair, had already likened the central bank’s task of guiding the economy, without standard data on its performance, to “driving in the fog”.\nPrice growth remains above typical levels, according to recent CPI releases. Donald Trump, who for months denied inflation was still high, has in recent weeks taken several steps to tackle concerns around affordability.\nFed officials, under pressure from persistent demands from Trump, are meanwhile weighing whether to cut interest rates.",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/business/2025/nov/21/october-inflation-report-cancelled-fed-rate",
+          "title": "US data agency cancels October inflation report as Fed considers whether to cut rates",
+          "summary": "The US federal government will not publish official data on inflation for October, depriving policymakers at the Federal Reserve of key information as they consider whether to cut interest rates.\nThe Bureau of Labor Statistics canceled the release of the closely watched consumer price index (CPI) for October, citing the government shutdown – the longest in history, before it ended earlier this month – and stating it could not “retroactively collect” the data required for the report.\nThe decision, announced on Friday, heightens uncertainty around the strength of the US economy. Jerome Powell, the Fed chair, had already likened the central bank’s task of guiding the economy, without standard data on its performance, to “driving in the fog”.\nPrice growth remains above typical levels, according to recent CPI releases. Donald Trump, who for months denied inflation was still high, has in recent weeks taken several steps to tackle concerns around affordability.\nFed officials, under pressure from persistent demands from Trump, are meanwhile weighing whether to cut interest rates.",
+          "method": "extractive"
+        }
+      ]
+    },
+    {
+      "global_rank": 19,
+      "category": "Business",
+      "category_rank": 2,
+      "score": 63.0,
+      "title": "Drax, the forestry industry and the guise of ‘green’ energy ",
+      "article_count": 1,
+      "unified_summary": "The environmental non-profit Stand.earth fails to see the wood from the trees when it comes to the Canadian forestry industry and Drax’s limited role within it (Drax still burning 250-year-old trees sourced from forests in Canada, experts say, 9 November). We do not own forests or sawmills, and we do not decide what areas are approved for harvesting.\nThe vast majority (81%) of our Canadian fibre came from sawdust and other sawmill residues created when sawmills produce wood products used in construction and other industries in 2024. The remaining 19% of our fibre came from forest residues, including low-grade roundwood, tops, branches and bark.\nForests in British Columbia are harvested for lumber by timber companies under strict regulations set by the province’s government in joint decision-making with indigenous First Nations.",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/business/2025/nov/21/drax-the-forestry-industry-and-the-guise-of-green-energy",
+          "title": "Drax, the forestry industry and the guise of ‘green’ energy ",
+          "summary": "The environmental non-profit Stand.earth fails to see the wood from the trees when it comes to the Canadian forestry industry and Drax’s limited role within it (Drax still burning 250-year-old trees sourced from forests in Canada, experts say, 9 November). We do not own forests or sawmills, and we do not decide what areas are approved for harvesting.\nThe vast majority (81%) of our Canadian fibre came from sawdust and other sawmill residues created when sawmills produce wood products used in construction and other industries in 2024. The remaining 19% of our fibre came from forest residues, including low-grade roundwood, tops, branches and bark.\nForests in British Columbia are harvested for lumber by timber companies under strict regulations set by the province’s government in joint decision-making with indigenous First Nations.",
+          "method": "extractive"
+        }
+      ]
+    },
+    {
+      "global_rank": 20,
+      "category": "Business",
+      "category_rank": 3,
+      "score": 63.0,
+      "title": "Europe’s economy is geared towards a disappearing world, says ECB’s Lagarde",
+      "article_count": 1,
+      "unified_summary": "Europe’s economy is “geared towards a world that is gradually disappearing”, according to a warning from Christine Lagarde that the EU needs reforms to spur growth.\nThe president of the European Central Bank (ECB) said the EU’s dependence on international trade had left it vulnerable, as major partners had turned away from the trade that made the bloc’s exporters wealthy.\nDonald Trump has led a global turn towards protectionism and against globalisation, with steep tariffs imposed on almost every trading partner. At the same time, China has used its dominance of production of certain critical materials and products to exert pressure.\nLagarde argued that Europe was vulnerable because of a “dependency on third countries for our security and the supply of critical raw materials”. She cited China’s control of the supply of rare earth metals that are crucial in electric motors and wind turbines, as well as the “choke point” of power chips made by Nexperia in China that threatened to shut down production across the global car industry.\nSpeaking at the European Banking Congress in Frankfurt, Germany, Lagarde said Europe had failed to address its own problems.",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/business/2025/nov/21/eu-economy-international-trade-reliance-vulnerable-ecb-lagarde",
+          "title": "Europe’s economy is geared towards a disappearing world, says ECB’s Lagarde",
+          "summary": "Europe’s economy is “geared towards a world that is gradually disappearing”, according to a warning from Christine Lagarde that the EU needs reforms to spur growth.\nThe president of the European Central Bank (ECB) said the EU’s dependence on international trade had left it vulnerable, as major partners had turned away from the trade that made the bloc’s exporters wealthy.\nDonald Trump has led a global turn towards protectionism and against globalisation, with steep tariffs imposed on almost every trading partner. At the same time, China has used its dominance of production of certain critical materials and products to exert pressure.\nLagarde argued that Europe was vulnerable because of a “dependency on third countries for our security and the supply of critical raw materials”. She cited China’s control of the supply of rare earth metals that are crucial in electric motors and wind turbines, as well as the “choke point” of power chips made by Nexperia in China that threatened to shut down production across the global car industry.\nSpeaking at the European Banking Congress in Frankfurt, Germany, Lagarde said Europe had failed to address its own problems.",
+          "method": "extractive"
+        }
+      ]
+    },
+    {
+      "global_rank": 21,
+      "category": "Business",
+      "category_rank": 4,
+      "score": 63.0,
+      "title": "UK government borrows more than expected in setback before budget",
+      "article_count": 1,
+      "unified_summary": "Rachel Reeves was urged to use next week’s budget to create significantly more headroom against her fiscal rules, after official figures showed the UK government borrowed almost £10bn more than forecast in the year to October.\nIn the final snapshot of the public finances before the chancellor’s crunch budget, the Office for National Statistics (ONS) said borrowing – the difference between public spending and income – was £17.4bn last month.\nThat was lower than the same month last year, but still the third-highest October deficit on record.\nIn the fiscal year so far, borrowing was running at £116.8bn, the ONS said – £9.9bn more than the independent Office for Budget Responsibility (OBR) expected the government would be borrowing at this point. It will publish new forecasts alongside the budget next week.\nMartin Beck, the chief economist at the consultancy WPI Strategy, said: “As things stand, total borrowing in 2025-26 could overshoot the OBR’s full-year forecast by around £10bn, pushing the deficit close to 5% of GDP.\n“Combined with policy U-turns, market movements, and a deteriorating productivity outlook, the chancellor’s headroom against her fiscal rules has almost certainly vanished.”\nThe bond markets are a key audience for next Wednesday’s budget, and will be paying close attention to how much “headroom” Reeves has left herself against her fiscal rules, at the end of the forecast period in five years’ time.\nNick Ridpath, a research economist at the Institute for Fiscal Studies, said the fact the deficit was running so far ahead of OBR projections made as recently as March emphasised the need for a larger financial buffer.\n“Forecasts for the level of borrowing this year are subject to considerable uncertainty, never mind those for borrowing in four or five years’ time,” he said.\n“Operating with minimal fiscal margin for error is risky, and this is one reason why the chancellor might sensibly take steps to increase her so-called ‘fiscal headroom’ at next week’s budget.”\nRussell Shor, senior market analyst at trading platform Tradu.com, said the size of the headroom would be a key test for government bonds, or gilts.\n“Gilt yields saw their biggest jump since July last Friday after reports that income-tax rises had been dropped, turning the budget into a crucial test of fiscal discipline, particularly whether Reeves can unlock roughly £20bn of headroom without unsettling sentiment,” he said.\nThe ONS said central government spending was £3.7bn higher in October than a year ago – pointing to rising benefits payments because of higher-than-expected inflation, and pay increases for public servants.\nReeves will deliver her second budget on Wednesday against a difficult political background, after the Treasury floated and then ditched plans to raise income tax.\nShe is still expected to raise taxes significantly, in response to a downgrade in economic forecasts from the OBR, and in order to increase the £10bn headroom against her fiscal rules.\nThe chief secretary to the Treasury, James Murray, said the data underlined the importance of Reeves’s efforts to bring the public finances under control.\n“Currently we spend £1 in every £10 of taxpayer money on the interest of our national debt. That money should be going to our schools, hospitals, police and armed forces.",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/business/2025/nov/21/uk-government-borrowing-october-rachel-reeves",
+          "title": "UK government borrows more than expected in setback before budget",
+          "summary": "Rachel Reeves was urged to use next week’s budget to create significantly more headroom against her fiscal rules, after official figures showed the UK government borrowed almost £10bn more than forecast in the year to October.\nIn the final snapshot of the public finances before the chancellor’s crunch budget, the Office for National Statistics (ONS) said borrowing – the difference between public spending and income – was £17.4bn last month.\nThat was lower than the same month last year, but still the third-highest October deficit on record.\nIn the fiscal year so far, borrowing was running at £116.8bn, the ONS said – £9.9bn more than the independent Office for Budget Responsibility (OBR) expected the government would be borrowing at this point. It will publish new forecasts alongside the budget next week.\nMartin Beck, the chief economist at the consultancy WPI Strategy, said: “As things stand, total borrowing in 2025-26 could overshoot the OBR’s full-year forecast by around £10bn, pushing the deficit close to 5% of GDP.\n“Combined with policy U-turns, market movements, and a deteriorating productivity outlook, the chancellor’s headroom against her fiscal rules has almost certainly vanished.”\nThe bond markets are a key audience for next Wednesday’s budget, and will be paying close attention to how much “headroom” Reeves has left herself against her fiscal rules, at the end of the forecast period in five years’ time.\nNick Ridpath, a research economist at the Institute for Fiscal Studies, said the fact the deficit was running so far ahead of OBR projections made as recently as March emphasised the need for a larger financial buffer.\n“Forecasts for the level of borrowing this year are subject to considerable uncertainty, never mind those for borrowing in four or five years’ time,” he said.\n“Operating with minimal fiscal margin for error is risky, and this is one reason why the chancellor might sensibly take steps to increase her so-called ‘fiscal headroom’ at next week’s budget.”\nRussell Shor, senior market analyst at trading platform Tradu.com, said the size of the headroom would be a key test for government bonds, or gilts.\n“Gilt yields saw their biggest jump since July last Friday after reports that income-tax rises had been dropped, turning the budget into a crucial test of fiscal discipline, particularly whether Reeves can unlock roughly £20bn of headroom without unsettling sentiment,” he said.\nThe ONS said central government spending was £3.7bn higher in October than a year ago – pointing to rising benefits payments because of higher-than-expected inflation, and pay increases for public servants.\nReeves will deliver her second budget on Wednesday against a difficult political background, after the Treasury floated and then ditched plans to raise income tax.\nShe is still expected to raise taxes significantly, in response to a downgrade in economic forecasts from the OBR, and in order to increase the £10bn headroom against her fiscal rules.\nThe chief secretary to the Treasury, James Murray, said the data underlined the importance of Reeves’s efforts to bring the public finances under control.\n“Currently we spend £1 in every £10 of taxpayer money on the interest of our national debt. That money should be going to our schools, hospitals, police and armed forces.",
+          "method": "extractive"
+        }
+      ]
+    },
+    {
+      "global_rank": 22,
+      "category": "InternalAffairs",
+      "category_rank": 2,
+      "score": 63.0,
+      "title": "New Mexico now offers free childcare for all. Here’s how parents and teachers made it happen",
+      "article_count": 1,
+      "unified_summary": "One crisp morning in 2018, Sandra Ibarra pulled on a pair of gloves to ward off the winter chill and picked up the first cardboard sign she had designed for a protest.\nAs a recent immigrant to the United States, Ibarra was wary of attending a demonstration. But since arriving in the United States from Mexico she had had to change careers – it was difficult to recertify her licensing as an accountant in a new country and easier to begin working in childcare – and was shocked by the poor pay. Although she taught, cooked, cleaned and did the books for a small childcare center, she was earning minimum wage.",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/us-news/2025/nov/21/new-mexico-universal-free-childcare-campaign",
+          "title": "New Mexico now offers free childcare for all. Here’s how parents and teachers made it happen",
+          "summary": "One crisp morning in 2018, Sandra Ibarra pulled on a pair of gloves to ward off the winter chill and picked up the first cardboard sign she had designed for a protest.\nAs a recent immigrant to the United States, Ibarra was wary of attending a demonstration. But since arriving in the United States from Mexico she had had to change careers – it was difficult to recertify her licensing as an accountant in a new country and easier to begin working in childcare – and was shocked by the poor pay. Although she taught, cooked, cleaned and did the books for a small childcare center, she was earning minimum wage.",
+          "method": "extractive"
+        }
+      ]
+    },
+    {
+      "global_rank": 23,
+      "category": "InternalAffairs",
+      "category_rank": 3,
+      "score": 63.0,
+      "title": " Tens of thousands of people were detained and deported during US government shutdown",
+      "article_count": 1,
+      "unified_summary": "US immigration officials arrested, detained and deported tens of thousands of people in operations nationwide during the federal government shutdown, new data reveals.\nThe arrests have led to a marked increase in the number of people held in immigration jails, with more than 65,000 currently detained nationwide – the highest number of people in immigration detention ever.\nWhile other federal employees were furloughed and without pay and many public services were limited or unavailable, officials with Immigration and Customs Enforcement (ICE) kept up enforcement operations nationwide, in line with the Trump administration’s aggressive anti-immigration agenda. This included detaining thousands of people with no criminal record.\nIn total, ICE arrested and detained approximately 54,000 people and deported approximately 56,000 people during the shutdown.\nThe latest data covers 1 October through 15 November, the entire period of the government shutdown, which ended on 12 November, plus an additional three days. Thursday evening’s release of the official statistics is the first time since September that ICE has published data on ongoing arrests and detentions.\nThe Guardian, using ICE’s data, has continued to track the number of people arrested, detained and deported by the agency.\nDuring the shutdown, top officials at the Department of Homeland Security (DHS), the parent agency of ICE and Customs and Border Protection (CBP), repeatedly claimed that immigration enforcement officers were arresting the “worst of the worst”.",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/us-news/2025/nov/21/deportations-us-government-shutdown-ice-data",
+          "title": " Tens of thousands of people were detained and deported during US government shutdown",
+          "summary": "US immigration officials arrested, detained and deported tens of thousands of people in operations nationwide during the federal government shutdown, new data reveals.\nThe arrests have led to a marked increase in the number of people held in immigration jails, with more than 65,000 currently detained nationwide – the highest number of people in immigration detention ever.\nWhile other federal employees were furloughed and without pay and many public services were limited or unavailable, officials with Immigration and Customs Enforcement (ICE) kept up enforcement operations nationwide, in line with the Trump administration’s aggressive anti-immigration agenda. This included detaining thousands of people with no criminal record.\nIn total, ICE arrested and detained approximately 54,000 people and deported approximately 56,000 people during the shutdown.\nThe latest data covers 1 October through 15 November, the entire period of the government shutdown, which ended on 12 November, plus an additional three days. Thursday evening’s release of the official statistics is the first time since September that ICE has published data on ongoing arrests and detentions.\nThe Guardian, using ICE’s data, has continued to track the number of people arrested, detained and deported by the agency.\nDuring the shutdown, top officials at the Department of Homeland Security (DHS), the parent agency of ICE and Customs and Border Protection (CBP), repeatedly claimed that immigration enforcement officers were arresting the “worst of the worst”.",
+          "method": "extractive"
+        }
+      ]
+    },
+    {
+      "global_rank": 24,
+      "category": "InternalAffairs",
+      "category_rank": 4,
+      "score": 63.0,
+      "title": "US Representative Eric Swalwell announces run for California governor",
+      "article_count": 1,
+      "unified_summary": "Eric Swalwell, a seven-term Democratic US representative known for his pugnacious and persistent opposition to Donald Trump, announced on Thursday night he will run for governor of California.\nThe congressman declared his candidacy during an appearance on the ABC late-night show hosted by Jimmy Kimmel.\n“This great state needs a fighter and a protector, someone who will bring prices down, lift wages up,” Swalwell said. “So I came here tonight, Jimmy to tell you and your audience that I’m running to be the next governor of California.”\nSwalwell’s announcement comes shortly after the billionaire environmental activist Tom Steyer entered the already crowded field vying to succeed Gavin Newsom, who is coming to the end of his term limit.\nA former Alameda county prosecutor, Swalwell, 45, rose to prominence through his clashes with Trump, a profile that could bolster his appeal among Democratic voters who in November overwhelmingly approved a new congressional map pitched as a way to check the president’s power before next year’s midterm elections.\nSwalwell briefly sought the 2020 Democratic presidential nomination and later served as a House impeachment manager during Trump’s second impeachment trial, which centered on Trump’s role in the 6 January 2021 attack on the US Capitol.\nOn Capitol Hill, he served for eight years on the House intelligence committee, including the CIA subcommittee, and was a key Democratic voice on national security and election interference issues. He is also a founding member of the Future Forum caucus, aimed at representing young voters in Congress.\nPolling shows the contest lacks a clear frontrunner after the former vice-president Kamala Harris and California senator Alex Padilla declined to run.",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/us-news/2025/nov/21/eric-swalwell-california-governor",
+          "title": "US Representative Eric Swalwell announces run for California governor",
+          "summary": "Eric Swalwell, a seven-term Democratic US representative known for his pugnacious and persistent opposition to Donald Trump, announced on Thursday night he will run for governor of California.\nThe congressman declared his candidacy during an appearance on the ABC late-night show hosted by Jimmy Kimmel.\n“This great state needs a fighter and a protector, someone who will bring prices down, lift wages up,” Swalwell said. “So I came here tonight, Jimmy to tell you and your audience that I’m running to be the next governor of California.”\nSwalwell’s announcement comes shortly after the billionaire environmental activist Tom Steyer entered the already crowded field vying to succeed Gavin Newsom, who is coming to the end of his term limit.\nA former Alameda county prosecutor, Swalwell, 45, rose to prominence through his clashes with Trump, a profile that could bolster his appeal among Democratic voters who in November overwhelmingly approved a new congressional map pitched as a way to check the president’s power before next year’s midterm elections.\nSwalwell briefly sought the 2020 Democratic presidential nomination and later served as a House impeachment manager during Trump’s second impeachment trial, which centered on Trump’s role in the 6 January 2021 attack on the US Capitol.\nOn Capitol Hill, he served for eight years on the House intelligence committee, including the CIA subcommittee, and was a key Democratic voice on national security and election interference issues. He is also a founding member of the Future Forum caucus, aimed at representing young voters in Congress.\nPolling shows the contest lacks a clear frontrunner after the former vice-president Kamala Harris and California senator Alex Padilla declined to run.",
+          "method": "extractive"
+        }
+      ]
+    },
+    {
+      "global_rank": 25,
+      "category": "InternalAffairs",
+      "category_rank": 5,
+      "score": 63.0,
+      "title": "The FBI spied on a Signal group chat of immigration activists, records reveal",
+      "article_count": 1,
+      "unified_summary": "The FBI spied on a private Signal group chat of immigrants’ rights activists who were organizing “courtwatch” efforts in New York City this spring, law enforcement records shared with the Guardian indicate.\nThe FBI, the documents show, gained access to conversations in a “courtwatch” Signal group that helps coordinate volunteer activists who monitor public proceedings at three New York federal immigration courts. The US government has repeatedly been accused of violating immigrants’ due process rights at those courts.\nA “joint situational information report” from the FBI and the New York police department (NYPD), dated 28 August 2025, quoted from a chat on Signal, the encrypted messaging app, and also characterized the court watchers as “anarchist violent extremist actors”. The two-page report was distributed to other law enforcement agencies across the US.\nThe records were obtained by Property of the People, a government transparency non-profit, through public records requests.\nActivist groups have expanded efforts to observe and document courthouse activities in recent months as Immigration and Customs Enforcement (ICE) has increasingly been detaining immigrants who have shown up to court for routine hearings.",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/us-news/2025/nov/21/fbi-signal-group-chat-immigration",
+          "title": "The FBI spied on a Signal group chat of immigration activists, records reveal",
+          "summary": "The FBI spied on a private Signal group chat of immigrants’ rights activists who were organizing “courtwatch” efforts in New York City this spring, law enforcement records shared with the Guardian indicate.\nThe FBI, the documents show, gained access to conversations in a “courtwatch” Signal group that helps coordinate volunteer activists who monitor public proceedings at three New York federal immigration courts. The US government has repeatedly been accused of violating immigrants’ due process rights at those courts.\nA “joint situational information report” from the FBI and the New York police department (NYPD), dated 28 August 2025, quoted from a chat on Signal, the encrypted messaging app, and also characterized the court watchers as “anarchist violent extremist actors”. The two-page report was distributed to other law enforcement agencies across the US.\nThe records were obtained by Property of the People, a government transparency non-profit, through public records requests.\nActivist groups have expanded efforts to observe and document courthouse activities in recent months as Immigration and Customs Enforcement (ICE) has increasingly been detaining immigrants who have shown up to court for routine hearings.",
+          "method": "extractive"
+        }
+      ]
+    },
+    {
+      "global_rank": 26,
+      "category": "Breaking",
+      "category_rank": 1,
+      "score": 63.0,
+      "title": "Iqbal Mohamed becomes second MP to quit Your Party",
+      "article_count": 1,
+      "unified_summary": "A second MP within a week has quit Your Party in acrimonious circumstances, throwing yet more doubt on the viability of the leftwing group co-led by Jeremy Corbyn and Zarah Sultana.\nIn a statement on X, Iqbal Mohamed, who was elected as the independent MP for Dewsbury and Batley last year, said his decision to leave was after “many false allegations and smears” against him and others, which he did not explain.\nLast Friday another independent MP involved in Your Party, Adnan Hussain, quit because of what he called “persistent infighting and a struggle for power” in the organisation.\nIn his statement, Mohamed said he wished the best for Your Party, but that “after careful consideration” he had decided to leave it and remain as an independent.\nHe wrote: “The many false allegations and smears made against me and others, and reported as fact without evidence, have been surprising and disappointing. However, I am confident that my colleagues and I have acted professionally, patiently, and in good faith throughout.”\nYour Party has faced a series of splits and disagreements in its short history, mainly pitting Sultana, who was elected as a Labour MP but now sits as an independent, against Corbyn, the former Labour leader, and four other independents who were allied with the group.\nLast week, Mohamed and Hussain, plus the two other independent MPs and Corbyn, signed a Your Party statement accusing Sultana of unnecessary delay in passing on £850,000 in donations, a move that infuriated Sultana.\nAllies of Sultana accused other MPs in Your Party of trying to undermine her with the statement, saying the timing, just before Sultana appeared on BBC One’s Question Time, seemed intended to hamper her chances of winning a possible leadership contest against Corbyn.\nIn response, Your Party sources said Sultana was creating unnecessary barriers in arguing that there were legal reasons why she could not immediately transfer all the money. More of the money has since been transferred, and that row appears to have calmed.\nHowever, there are some new tensions before the inaugural Your Party conference, scheduled for the weekend after next in Liverpool and intended to formally choose leaders and set out its policy platform.\nSome party figures associated with Corbyn have been annoyed by Sultana’s decision to hold her own pre-conference rally on the Friday night before the conference begins, billing it as a Your Party event when it is organised by her solely.\nThe row about the party funds originates from when a membership portal was launched, at which point Your Party had no formal structure or bank account.\nThe mass of membership levies and donations was thus directed to a newly formed company called MOU Operations Ltd, which now has Sultana as its sole director, with the idea that it would be passed on when Your Party was ready.\nYour Party officials said they urgently needed the £850,000 to run the conference.",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/politics/2025/nov/21/iqbal-mohamed-second-mp-quit-your-party-jeremy-corbyn",
+          "title": "Iqbal Mohamed becomes second MP to quit Your Party",
+          "summary": "A second MP within a week has quit Your Party in acrimonious circumstances, throwing yet more doubt on the viability of the leftwing group co-led by Jeremy Corbyn and Zarah Sultana.\nIn a statement on X, Iqbal Mohamed, who was elected as the independent MP for Dewsbury and Batley last year, said his decision to leave was after “many false allegations and smears” against him and others, which he did not explain.\nLast Friday another independent MP involved in Your Party, Adnan Hussain, quit because of what he called “persistent infighting and a struggle for power” in the organisation.\nIn his statement, Mohamed said he wished the best for Your Party, but that “after careful consideration” he had decided to leave it and remain as an independent.\nHe wrote: “The many false allegations and smears made against me and others, and reported as fact without evidence, have been surprising and disappointing. However, I am confident that my colleagues and I have acted professionally, patiently, and in good faith throughout.”\nYour Party has faced a series of splits and disagreements in its short history, mainly pitting Sultana, who was elected as a Labour MP but now sits as an independent, against Corbyn, the former Labour leader, and four other independents who were allied with the group.\nLast week, Mohamed and Hussain, plus the two other independent MPs and Corbyn, signed a Your Party statement accusing Sultana of unnecessary delay in passing on £850,000 in donations, a move that infuriated Sultana.\nAllies of Sultana accused other MPs in Your Party of trying to undermine her with the statement, saying the timing, just before Sultana appeared on BBC One’s Question Time, seemed intended to hamper her chances of winning a possible leadership contest against Corbyn.\nIn response, Your Party sources said Sultana was creating unnecessary barriers in arguing that there were legal reasons why she could not immediately transfer all the money. More of the money has since been transferred, and that row appears to have calmed.\nHowever, there are some new tensions before the inaugural Your Party conference, scheduled for the weekend after next in Liverpool and intended to formally choose leaders and set out its policy platform.\nSome party figures associated with Corbyn have been annoyed by Sultana’s decision to hold her own pre-conference rally on the Friday night before the conference begins, billing it as a Your Party event when it is organised by her solely.\nThe row about the party funds originates from when a membership portal was launched, at which point Your Party had no formal structure or bank account.\nThe mass of membership levies and donations was thus directed to a newly formed company called MOU Operations Ltd, which now has Sultana as its sole director, with the idea that it would be passed on when Your Party was ready.\nYour Party officials said they urgently needed the £850,000 to run the conference.",
+          "method": "extractive"
+        }
+      ]
+    },
+    {
+      "global_rank": 27,
+      "category": "Breaking",
+      "category_rank": 2,
+      "score": 63.0,
+      "title": "Netflix’s Selena doc sensitively focuses on her incredible life over her tragic death",
+      "article_count": 1,
+      "unified_summary": "The tragic circumstances surrounding Selena Quintanilla’s death are well documented. In 1995, while on the verge of US pop crossover success, the 23-year-old Queen of Tejano Music was murdered by one of her employees, Yolanda Saldívar.\nSelena’s life story has already been told in multiple ways, including through a movie, a musical and a podcast series. However, the touching Netflix documentary Selena y Los Dinos: A Family’s Legacy is the most empathetic and personal look at her life and career to date.",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/film/2025/nov/21/selena-y-los-dinos-documentary-netflix",
+          "title": "Netflix’s Selena doc sensitively focuses on her incredible life over her tragic death",
+          "summary": "The tragic circumstances surrounding Selena Quintanilla’s death are well documented. In 1995, while on the verge of US pop crossover success, the 23-year-old Queen of Tejano Music was murdered by one of her employees, Yolanda Saldívar.\nSelena’s life story has already been told in multiple ways, including through a movie, a musical and a podcast series. However, the touching Netflix documentary Selena y Los Dinos: A Family’s Legacy is the most empathetic and personal look at her life and career to date.",
+          "method": "extractive"
+        }
+      ]
+    },
+    {
+      "global_rank": 28,
+      "category": "WorldNews",
+      "category_rank": 2,
+      "score": 63.0,
+      "title": "A translation of the Nauruan president’s remarks will stay suppressed for a decade – but secrecy in Australia’s offshore policy is nothing new ",
+      "article_count": 1,
+      "unified_summary": "Offshore, secrecy dominates. But it doesn’t stop at the water’s edge.\nIn February, Australia brokered a new offshore arrangement with Nauru, striking a deal to send members of the so-called NZYQ cohort – non-citizens with criminal histories – to the Pacific island. Australia would give Nauru more than $400m in exchange.\nSo far, Australia has forcibly removed at least four people to Nauru, but the number could be higher, and their conditions inside the RPC3 detention centre remain shrouded in secrecy.\nWhen the new deal was publicly announced, the Nauruan president posted an interview online, explaining the arrangement to his country.\nInterviewed by a government staffer and speaking Nauruan, David Adeang emphasised those to be sent to the island had “served their time” in Australian prisons and were no longer subject to any punishment.\n“Australia is trying to send them back to their country but they are not wanted back home,” the president said.",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/world/2025/nov/22/a-translation-of-the-nauruan-presidents-remarks-will-stay-suppressed-for-a-decade-but-secrecy-in-australias-offshore-policy-is-nothing-new",
+          "title": "A translation of the Nauruan president’s remarks will stay suppressed for a decade – but secrecy in Australia’s offshore policy is nothing new ",
+          "summary": "Offshore, secrecy dominates. But it doesn’t stop at the water’s edge.\nIn February, Australia brokered a new offshore arrangement with Nauru, striking a deal to send members of the so-called NZYQ cohort – non-citizens with criminal histories – to the Pacific island. Australia would give Nauru more than $400m in exchange.\nSo far, Australia has forcibly removed at least four people to Nauru, but the number could be higher, and their conditions inside the RPC3 detention centre remain shrouded in secrecy.\nWhen the new deal was publicly announced, the Nauruan president posted an interview online, explaining the arrangement to his country.\nInterviewed by a government staffer and speaking Nauruan, David Adeang emphasised those to be sent to the island had “served their time” in Australian prisons and were no longer subject to any punishment.\n“Australia is trying to send them back to their country but they are not wanted back home,” the president said.",
+          "method": "extractive"
+        }
+      ]
+    },
+    {
+      "global_rank": 29,
+      "category": "Business",
+      "category_rank": 5,
+      "score": 61.8,
+      "title": "Falling stock markets and high shop prices push US consumer confidence down; bitcoin hits nine-month low – business live",
+      "article_count": 1,
+      "unified_summary": "US consumer sentiment weakens amid high prices and falling markets\nUS consumer sentiment fell in November to one of the lowest levels on record as Americans grow gloomier about their personal financial outlook.\nThe University of Michigan’s index of consumer morale has dropped to 51 for November, down from 53.6 in October.\nThe recent stock market falls appear to have dented sentiment among rich Americans, while other citizens are suffering from high prices in the shops.\nSurveys of Consumers director Joanne Hsu explains:\nAfter the federal shutdown ended, sentiment lifted slightly from its mid-month reading. However, consumers remain frustrated about the persistence of high prices and weakening incomes.\nThis month, current personal finances and buying conditions for durables both plunged more than 10%, whereas expectations for the future improved modestly.\nBy the end of the month, sentiment for consumers with the largest stock holdings lost the gains seen at the preliminary reading. This group’s sentiment dropped about 2 index points from October, likely a consequence of the stock market declines seen over the past two weeks.\nAstraZeneca announces $2bn Maryland investment in US manufacturing push\nSome late-breaking pharmaceuticals news.\nAnglo-Swedish drugmaker AstraZeneca is to invest $2bn to expand its manufacturing footprint in Maryland.",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/business/live/2025/nov/21/uk-public-finances-retail-sales-budget-energy-price-cap-stock-markets-ai-bubble-fears-business-live",
+          "title": "Falling stock markets and high shop prices push US consumer confidence down; bitcoin hits nine-month low – business live",
+          "summary": "US consumer sentiment weakens amid high prices and falling markets\nUS consumer sentiment fell in November to one of the lowest levels on record as Americans grow gloomier about their personal financial outlook.\nThe University of Michigan’s index of consumer morale has dropped to 51 for November, down from 53.6 in October.\nThe recent stock market falls appear to have dented sentiment among rich Americans, while other citizens are suffering from high prices in the shops.\nSurveys of Consumers director Joanne Hsu explains:\nAfter the federal shutdown ended, sentiment lifted slightly from its mid-month reading. However, consumers remain frustrated about the persistence of high prices and weakening incomes.\nThis month, current personal finances and buying conditions for durables both plunged more than 10%, whereas expectations for the future improved modestly.\nBy the end of the month, sentiment for consumers with the largest stock holdings lost the gains seen at the preliminary reading. This group’s sentiment dropped about 2 index points from October, likely a consequence of the stock market declines seen over the past two weeks.\nAstraZeneca announces $2bn Maryland investment in US manufacturing push\nSome late-breaking pharmaceuticals news.\nAnglo-Swedish drugmaker AstraZeneca is to invest $2bn to expand its manufacturing footprint in Maryland.",
+          "method": "extractive"
+        }
+      ]
+    },
+    {
+      "global_rank": 30,
+      "category": "Breaking",
+      "category_rank": 3,
+      "score": 61.8,
+      "title": "The best coffee machines for your home in 2025: your morning brew made easy, according to our expert",
+      "article_count": 1,
+      "unified_summary": "When it comes to something as earth-shatteringly important as coffee, everyone has an opinion. Some crave a single perfect shot of espresso, while others seek the milkiest latte; some love Starbucks and others, well, don’t. This is why the idea of there being a single best coffee machine is fanciful – everyone’s idea of the perfect coffee couldn’t be more different.\nAs a selfless service to coffee drinkers everywhere, I’ve spent the past year researching and trialling coffee machines to produce a shortlist of tried-and-tested recommendations.",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/thefilter/2024/nov/21/best-coffee-machines",
+          "title": "The best coffee machines for your home in 2025: your morning brew made easy, according to our expert",
+          "summary": "When it comes to something as earth-shatteringly important as coffee, everyone has an opinion. Some crave a single perfect shot of espresso, while others seek the milkiest latte; some love Starbucks and others, well, don’t. This is why the idea of there being a single best coffee machine is fanciful – everyone’s idea of the perfect coffee couldn’t be more different.\nAs a selfless service to coffee drinkers everywhere, I’ve spent the past year researching and trialling coffee machines to produce a shortlist of tried-and-tested recommendations.",
+          "method": "extractive"
+        }
+      ]
+    },
+    {
+      "global_rank": 31,
+      "category": "WorldNews",
+      "category_rank": 3,
+      "score": 60.6,
+      "title": "Ukraine risks losing key partner or its dignity, warns Zelenskyy, as Trump sets Thanksgiving deadline to accept deal – as it happened",
+      "article_count": 1,
+      "unified_summary": "US president says ‘Thursday is an appropriate time’ in radio interview as Ukrainian leader weighs up US proposal",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/world/live/2025/nov/21/europe-latest-news-russia-ukraine-war-updates-zelenskyy-putin-g20",
+          "title": "Ukraine risks losing key partner or its dignity, warns Zelenskyy, as Trump sets Thanksgiving deadline to accept deal – as it happened",
+          "summary": "US president says ‘Thursday is an appropriate time’ in radio interview as Ukrainian leader weighs up US proposal",
+          "method": "description"
+        }
+      ]
+    },
+    {
+      "global_rank": 32,
+      "category": "Breaking",
+      "category_rank": 4,
+      "score": 55.5,
+      "title": "Donald Trump faces articles of impeachment before Christmas",
+      "article_count": 1,
+      "unified_summary": "Democrat Representative Al Green has announced he will file articles of impeachment against President Donald Trump before Christmas.\nSpeaking in Washington, D.C., on Thursday, Green told supporters he would introduce the measures as a privileged motion before Congress breaks for the holidays.\n\"There will be articles of impeachment filed before the Christmas break, this I will pledge to you,\" Green said.\nNewsweek contacted the White House and Green for comment by email.\nWhy It Matters\nTrump was impeached twice during his first presidency, but was acquitted by the U.S. Senate in both cases.",
+      "article_summaries": [
+        {
+          "source": "Reddit",
+          "url": "https://www.newsweek.com/donald-trump-faces-articles-of-impeachment-before-christmas-al-green-11087381",
+          "title": "Donald Trump faces articles of impeachment before Christmas",
+          "summary": "Democrat Representative Al Green has announced he will file articles of impeachment against President Donald Trump before Christmas.\nSpeaking in Washington, D.C., on Thursday, Green told supporters he would introduce the measures as a privileged motion before Congress breaks for the holidays.\n\"There will be articles of impeachment filed before the Christmas break, this I will pledge to you,\" Green said.\nNewsweek contacted the White House and Green for comment by email.\nWhy It Matters\nTrump was impeached twice during his first presidency, but was acquitted by the U.S. Senate in both cases.",
+          "method": "extractive_brief"
+        }
+      ]
+    },
+    {
+      "global_rank": 33,
+      "category": "WorldNews",
+      "category_rank": 4,
+      "score": 54.5,
+      "title": "/r/WorldNews Live Thread: Russian Invasion of Ukraine Day 1366, Part 1 (Thread #1513)",
+      "article_count": 1,
+      "unified_summary": "/r/WorldNews Live Thread for the Russian Invasion of Ukraine\nLive thread for aggregating news and updates to the Russian invasion of Ukraine.\ndisconnected\n- /u/dieyoufool3\nThe death toll in Ternopil has now risen to 20, including at least two children, according to Ukrainian authorities. Initial reports suggest a Russian Kh-101 cruise missile struck the apartment block whilst families slept.\nhttps://twitter.com/jimmysecuk/status/1991101894836769202?s=46&t=XLx4cvOgvIW_dgFWu8MKEg\n- /u/dieyoufool3\nThe latest strike destroyed the largest unit, AVT-6 — nearly half of the refinery’s total capacity.",
+      "article_summaries": [
+        {
+          "source": "Reddit",
+          "url": "https://www.reddit.com/live/18hnzysb1elcs",
+          "title": "/r/WorldNews Live Thread: Russian Invasion of Ukraine Day 1366, Part 1 (Thread #1513)",
+          "summary": "/r/WorldNews Live Thread for the Russian Invasion of Ukraine\nLive thread for aggregating news and updates to the Russian invasion of Ukraine.\ndisconnected\n- /u/dieyoufool3\nThe death toll in Ternopil has now risen to 20, including at least two children, according to Ukrainian authorities. Initial reports suggest a Russian Kh-101 cruise missile struck the apartment block whilst families slept.\nhttps://twitter.com/jimmysecuk/status/1991101894836769202?s=46&t=XLx4cvOgvIW_dgFWu8MKEg\n- /u/dieyoufool3\nThe latest strike destroyed the largest unit, AVT-6 — nearly half of the refinery’s total capacity.",
+          "method": "extractive_brief"
+        }
+      ]
+    },
+    {
+      "global_rank": 34,
+      "category": "Breaking",
+      "category_rank": 5,
+      "score": 48.0,
+      "title": "NTSB releases frame-by-frame images of engine separating during deadly UPS crash in Louisville - CNN",
+      "article_count": 1,
+      "unified_summary": "The National Transportation Safety Board unveiled new details describing a stunning frame-by-frame images showing the left engine separating from the plane and going up and over the wing, after the fiery crash of a UPS plane in Louisville killed 14 people ear…",
+      "article_summaries": [
+        {
+          "source": "NewsAPI",
+          "url": "https://www.cnn.com/2025/11/20/us/ups-plane-crash-ntsb-report",
+          "title": "NTSB releases frame-by-frame images of engine separating during deadly UPS crash in Louisville - CNN",
+          "summary": "The National Transportation Safety Board unveiled new details describing a stunning frame-by-frame images showing the left engine separating from the plane and going up and over the wing, after the fiery crash of a UPS plane in Louisville killed 14 people ear…",
+          "method": "description"
+        }
+      ]
+    },
+    {
+      "global_rank": 35,
+      "category": "WorldNews",
+      "category_rank": 5,
+      "score": 45.86,
+      "title": "Zelenskiy vows not to betray Ukraine after US presents plan demanding concessions",
+      "article_count": 3,
+      "unified_summary": "Reddit post with 2549 upvotes and 132 comments",
+      "article_summaries": [
+        {
+          "source": "Reddit",
+          "url": "https://www.reuters.com/world/europe/top-ukraine-security-official-denies-accepting-terms-trumps-peace-plan-2025-11-21/",
+          "title": "Zelenskiy vows not to betray Ukraine after US presents plan demanding concessions",
+          "summary": "Reddit post with 2549 upvotes and 132 comments",
+          "method": "extractive_brief"
+        },
+        {
+          "source": "Reddit",
+          "url": "https://www.reuters.com/world/europe/us-threatens-cut-intel-weapons-press-ukraine-into-peace-deal-sources-2025-11-21/",
+          "title": "US threatens to cut intel, weapons to press Ukraine into peace deal - sources",
+          "summary": "Reddit post with 4837 upvotes and 727 comments",
+          "method": "extractive_brief"
+        },
+        {
+          "source": "Reddit",
+          "url": "https://www.reuters.com/world/europe/zelenskiy-say-he-wont-betray-ukrainian-interests-us-led-peace-process-2025-11-21/",
+          "title": "Zelenskiy says he won't betray Ukrainian interests in US-led peace process",
+          "summary": "Reddit post with 1653 upvotes and 70 comments",
+          "method": "extractive_brief"
+        }
+      ]
+    }
+  ]
+}

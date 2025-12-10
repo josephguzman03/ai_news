@@ -1,0 +1,676 @@
+{
+  "metadata": {
+    "phase": "summaries",
+    "timestamp": "2025-12-09T12:30:29.138166",
+    "total_stories": 34,
+    "methods_used": {
+      "distilbart": 14,
+      "extractive": 20,
+      "description": 3,
+      "extractive_brief": 4
+    }
+  },
+  "stories": [
+    {
+      "global_rank": 1,
+      "category": "Sports",
+      "category_rank": 1,
+      "score": 73.25,
+      "title": "Why Kyle Schwarber bailing on the Pirates and Reds could cost MLB in the long run",
+      "article_count": 2,
+      "unified_summary": " Kyle Schwarber opted to stay with the Philadelphia Phillies on a five-year, $150 million contract . The idea that Schwarber would bypass the Phillies to link up with the Reds, his childhood team, or Paul Skenes and the Pirates was nothing more than that .",
+      "article_summaries": [
+        {
+          "source": "Mediastack",
+          "url": "https://fansided.com/mlb/why-kyle-schwarber-bailing-on-the-pirates-and-reds-could-cost-mlb-in-the-long-run?utm_source=RSS",
+          "title": "Why Kyle Schwarber bailing on the Pirates and Reds could cost MLB in the long run",
+          "summary": " Kyle Schwarber opted to stay with the Philadelphia Phillies on a five-year, $150 million contract . The idea that Schwarber would bypass the Phillies to link up with the Reds, his childhood team, or Paul Skenes and the Pirates was nothing more than that: an idea, one that died before it had any chance of even becoming a possibility . Schwarber and the Phillies just proved that a lockout is inevitable .",
+          "method": "distilbart"
+        },
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/sport/2025/dec/09/phillies-kyle-schwarber-contract-150m-espn-report",
+          "title": "Kyle Schwarber reportedly signing $150m deal to remain with Phillies",
+          "summary": " Kyle Schwarber and the Phillies are finalizing a five-year, $150m contract, according to an ESPN report . The deal is keeping the NL home run champion in Philadelphia .",
+          "method": "distilbart"
+        }
+      ]
+    },
+    {
+      "global_rank": 2,
+      "category": "Technology",
+      "category_rank": 1,
+      "score": 65.75,
+      "title": "Millions of children and teens lose access to accounts as Australia’s world-first social media ban begins",
+      "article_count": 2,
+      "unified_summary": " Australia has enacted a world-first ban on social media for users aged under 16 . Facebook, Instagram, Threads, X, YouTube, Snapchat, Reddit, Kick, Twitch and TikTok are expected to have taken steps from Wednesday to remove accounts held by users under 16 years of age in Australia . Platforms that do not comply risk fines of up to $49.5m .",
+      "article_summaries": [
+        {
+          "source": "Reddit",
+          "url": "https://www.theguardian.com/australia-news/2025/dec/09/australia-under-16-social-media-ban-begins-apps-listed",
+          "title": "Millions of children and teens lose access to accounts as Australia’s world-first social media ban begins",
+          "summary": " Australia has enacted a world-first ban on social media for users aged under 16 . Facebook, Instagram, Threads, X, YouTube, Snapchat, Reddit, Kick, Twitch and TikTok are expected to have taken steps from Wednesday to remove accounts held by users under 16 years of age in Australia . Platforms that do not comply risk fines of up to $49.5m .",
+          "method": "distilbart"
+        },
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/technology/2025/dec/08/australia-social-media-ban-ai",
+          "title": "Australia launches a social media ban – and is AI a bubble about to pop?",
+          "summary": " Australia implemented a ban on social media use for people under 16 on 10 December . Tech platforms will have to deactivate accounts of too-young users . Malaysia plans to follow in Australia’s footsteps in 2026, Denmark and Norway are pursuing similar measures .",
+          "method": "distilbart"
+        }
+      ]
+    },
+    {
+      "global_rank": 3,
+      "category": "Business",
+      "category_rank": 1,
+      "score": 63.6,
+      "title": "Philanthropist MacKenzie Scott gave $7.1 billion to nonprofits in 2025, a major increase",
+      "article_count": 3,
+      "unified_summary": " The Associated Press has donated more than $10 million to Canadian charities . Philanthropist MacKenzie Scott gave $7.1 billion to nonprofits in 2025 . Anglo American Plc and Teck Resources Ltd. shareholders voted in favor of the two companies combining .",
+      "article_summaries": [
+        {
+          "source": "Mediastack",
+          "url": "https://financialpost.com/pmn/philanthropist-mackenzie-scott-gave-7-1-billion-to-nonprofits-in-2025-a-major-increase",
+          "title": "Philanthropist MacKenzie Scott gave $7.1 billion to nonprofits in 2025, a major increase",
+          "summary": " Philanthropist MacKenzie Scott gave $7.1 billion to nonprofits in 2025, a major increase . The Associated Press has donated more than $10 million to Canadian charities .",
+          "method": "distilbart"
+        },
+        {
+          "source": "Mediastack",
+          "url": "https://financialpost.com/pmn/business-pmn/anglo-and-teck-investors-back-deal-to-create-50-billion-miner",
+          "title": "Anglo and Teck Investors Back Deal to Create $50 Billion Miner",
+          "summary": " Anglo American Plc and Teck Resources Ltd. shareholders voted in favor of the two companies combining . Share your thoughts and join the conversation in the comments . Use the weekly Newsquiz to test your knowledge of stories you saw on CNN iReport .",
+          "method": "distilbart"
+        },
+        {
+          "source": "Mediastack",
+          "url": "https://financialpost.com/pmn/b-c-rent-decline-leads-canadian-jurisdictions-in-december",
+          "title": "B.C. rent decline leads Canadian jurisdictions in December",
+          "summary": " B.C. rent decline leads Canadian jurisdictions in December . National Post ePaper, an electronic replica of the print edition to view on any device, share and comment on . Daily content from Financial Times, the world's leading global business publication .",
+          "method": "distilbart"
+        }
+      ]
+    },
+    {
+      "global_rank": 4,
+      "category": "Technology",
+      "category_rank": 2,
+      "score": 63.0,
+      "title": "Trump clears way for Nvidia to sell powerful AI chips to China",
+      "article_count": 1,
+      "unified_summary": " The US had banned sales of Nvidia’s most advanced chips to China over national security concerns . The president said the US would receive 25% of the proceeds, more than the 15% previously agreed to with Nvidia in an earlier deal to lift restrictions . Huang has pledged to invest $500bn in AI infrastructure in the US over next four years .",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/technology/2025/dec/08/trump-nvidia-ai-chips-china",
+          "title": "Trump clears way for Nvidia to sell powerful AI chips to China",
+          "summary": " The US had banned sales of Nvidia’s most advanced chips to China over national security concerns . The president said the US would receive 25% of the proceeds, more than the 15% previously agreed to with Nvidia in an earlier deal to lift restrictions . Huang has pledged to invest $500bn in AI infrastructure in the US over next four years .",
+          "method": "distilbart"
+        }
+      ]
+    },
+    {
+      "global_rank": 5,
+      "category": "Technology",
+      "category_rank": 3,
+      "score": 63.0,
+      "title": "EU opens investigation into Google’s use of online content for AI models",
+      "article_count": 1,
+      "unified_summary": " European Commission investigating Google's use of online content from publishers and YouTube creators for artificial intelligence . Commission concerned Google may have used content from web publishers to generate AI-powered services on its search results pages without appropriate compensation to publishers . Google said it used a subset of videos for training purposes .",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/technology/2025/dec/09/eu-investigation-google-ai-models-gemini",
+          "title": "EU opens investigation into Google’s use of online content for AI models",
+          "summary": " European Commission investigating Google's use of online content from publishers and YouTube creators for artificial intelligence . Commission concerned Google may have used content from web publishers to generate AI-powered services on its search results pages without appropriate compensation to publishers . Google said it used a subset of videos for training purposes .",
+          "method": "distilbart"
+        }
+      ]
+    },
+    {
+      "global_rank": 6,
+      "category": "Health",
+      "category_rank": 1,
+      "score": 63.0,
+      "title": "Australia news live: under-16s social media ban begins; bed block surges in NSW hospitals",
+      "article_count": 1,
+      "unified_summary": " Toddler dies in NSW after being hit by ute near Port Stephens on Tuesday night . Driver uninjured and taken to hospital for mandatory testing . Child hit by a car at suburban home and died in critical condition . NSW bed block in NSW hospitals has surged by more than 50% in the last year . The federal government is deadlocked with states about extra health funding ahead of a meeting this Friday .",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/australia-news/live/2025/dec/10/under-16s-social-media-ban-reaction-victoria-vce-atar-results-queensland-parliament-mcphillamys-goldmine-federal-court-hearing-anthony-albanese-labor-sussan-ley-coalition-migration-policy-ntwnfb",
+          "title": "Australia news live: under-16s social media ban begins; bed block surges in NSW hospitals",
+          "summary": " Toddler dies in NSW after being hit by ute near Port Stephens on Tuesday night . Driver uninjured and taken to hospital for mandatory testing . Child hit by a car at suburban home and died in critical condition . NSW bed block in NSW hospitals has surged by more than 50% in the last year . The federal government is deadlocked with states about extra health funding ahead of a meeting this Friday .",
+          "method": "distilbart"
+        }
+      ]
+    },
+    {
+      "global_rank": 7,
+      "category": "Health",
+      "category_rank": 2,
+      "score": 63.0,
+      "title": "People urged to wear masks when they are ill as UK faces ‘tidal wave’ of flu",
+      "article_count": 1,
+      "unified_summary": " Daniel Elkeles, chief executive of NHS Providers, said the country was facing a “very nasty strain of flu” that had occurred earlier in the year than normal . The number of people in hospital with flu in England at a record level for this time of year .",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/society/2025/dec/09/nhs-leader-calls-for-revival-of-mask-wearing-amid-tidal-wave-of-flu",
+          "title": "People urged to wear masks when they are ill as UK faces ‘tidal wave’ of flu",
+          "summary": " Daniel Elkeles, chief executive of NHS Providers, said the country was facing a “very nasty strain of flu” that had occurred earlier in the year than normal . The number of people in hospital with flu in England at a record level for this time of year .",
+          "method": "distilbart"
+        }
+      ]
+    },
+    {
+      "global_rank": 8,
+      "category": "Health",
+      "category_rank": 3,
+      "score": 63.0,
+      "title": "London academy staff instilled ‘climate of fear’ among pupils",
+      "article_count": 1,
+      "unified_summary": " Staff at Mossbourne Victoria Park Academy used measures 'designed to humiliate pupils' Report by Sir Alan Wood, one of the country's foremost experts in children’s services, found a ‘climate of fear’ among pupils . Parents who campaigned for an investigation said they were relieved and called on leadership to change course or be replaced .",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/education/2025/dec/09/london-academy-staff-instilled-climate-of-fear-among-pupils",
+          "title": "London academy staff instilled ‘climate of fear’ among pupils",
+          "summary": " Staff at Mossbourne Victoria Park Academy used measures 'designed to humiliate pupils' Report by Sir Alan Wood, one of the country's foremost experts in children’s services, found a ‘climate of fear’ among pupils . Parents who campaigned for an investigation said they were relieved and called on leadership to change course or be replaced .",
+          "method": "distilbart"
+        }
+      ]
+    },
+    {
+      "global_rank": 9,
+      "category": "Health",
+      "category_rank": 4,
+      "score": 63.0,
+      "title": "Iain Douglas-Hamilton obituary",
+      "article_count": 1,
+      "unified_summary": " British scientist Iain Douglas-Hamilton, who has died aged 83, became the world’s leading authority on the behaviour of African elephants and played a vital part in ensuring their conservation . His efforts to save the African elephant began in 1965 when, as an Oxford zoology graduate, he flew his Piper Pacer bush plane from Nairobi down to Tanzania's pocket-sized Lake Manyara national park . For five years, he lived among the elephants, first teaching himself to recognise them as individuals in order to make the first systematic study of their behaviour .",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/science/2025/dec/09/iain-douglas-hamilton-obituary",
+          "title": "Iain Douglas-Hamilton obituary",
+          "summary": " British scientist Iain Douglas-Hamilton, who has died aged 83, became the world’s leading authority on the behaviour of African elephants and played a vital part in ensuring their conservation . His efforts to save the African elephant began in 1965 when, as an Oxford zoology graduate, he flew his Piper Pacer bush plane from Nairobi down to Tanzania's pocket-sized Lake Manyara national park . For five years, he lived among the elephants, first teaching himself to recognise them as individuals in order to make the first systematic study of their behaviour .",
+          "method": "distilbart"
+        }
+      ]
+    },
+    {
+      "global_rank": 10,
+      "category": "Sports",
+      "category_rank": 2,
+      "score": 63.0,
+      "title": "Questions over Champ playoffs with only two clubs applying for promotion",
+      "article_count": 1,
+      "unified_summary": " Only Ealing Trailfinders and Doncaster Knights have formally applied to be promoted to the Prem with Worcester Warriors having declined to do so . Worcester have taken the decision because the club is still “getting back on its feet” after its financial collapse in September 2022 with debts of over £25m .",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/sport/2025/dec/09/questions-champ-playoffs-two-clubs-applying-for-promotion",
+          "title": "Questions over Champ playoffs with only two clubs applying for promotion",
+          "summary": " Only Ealing Trailfinders and Doncaster Knights have formally applied to be promoted to the Prem with Worcester Warriors having declined to do so . Worcester have taken the decision because the club is still “getting back on its feet” after its financial collapse in September 2022 with debts of over £25m .",
+          "method": "distilbart"
+        }
+      ]
+    },
+    {
+      "global_rank": 11,
+      "category": "Sports",
+      "category_rank": 3,
+      "score": 63.0,
+      "title": "England’s Ashes approach is scrambling the brains of the next cricketing generation",
+      "article_count": 1,
+      "unified_summary": "The cracks are starting to show with this England team and with the narrative we’ve been fed for three years after another defeat. Their identity of always taking the aggressive option, of relentlessly putting pressure on their opponents, isn’t holding up to scrutiny. So far in this series they haven’t had the strength needed to achieve it, and they haven’t had the skills either.\nI was confident that they could win the Ashes this time, mainly because I thought there was quality in the squad and that they had adapted their game to add intelligence and adaptability to their armoury.",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/sport/2025/dec/09/england-ashes-approach-scrambling-brains-next-cricketing-generation",
+          "title": "England’s Ashes approach is scrambling the brains of the next cricketing generation",
+          "summary": "The cracks are starting to show with this England team and with the narrative we’ve been fed for three years after another defeat. Their identity of always taking the aggressive option, of relentlessly putting pressure on their opponents, isn’t holding up to scrutiny. So far in this series they haven’t had the strength needed to achieve it, and they haven’t had the skills either.\nI was confident that they could win the Ashes this time, mainly because I thought there was quality in the squad and that they had adapted their game to add intelligence and adaptability to their armoury.",
+          "method": "extractive"
+        }
+      ]
+    },
+    {
+      "global_rank": 12,
+      "category": "Sports",
+      "category_rank": 4,
+      "score": 63.0,
+      "title": "Claressa Shields to open $8m deal with Detroit rematch against Crews-Dezurn",
+      "article_count": 1,
+      "unified_summary": "Claressa Shields will defend her undisputed heavyweight championship in Detroit on 22 February, returning home for a rematch with Franchon Crews-Dezurn in her first fight since signing a landmark $8m promotional deal. The bout will headline a Dazn card at Little Caesars Arena, the home of the NBA’s Pistons and NHL’s Red Wings where Shields attracted a near-sellout crowd for her most recent fight last July.\nShields (17-0, 3 KO) and Crews-Dezurn (10-2, 2 KO) first met nearly a decade ago when they made their professional debuts against each other on the undercard of Andre Ward’s victory over Sergey Kovalev in 2016. Shields won a four-round unanimous decision that night in Las Vegas, a moment she still sees as formative.",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/sport/2025/dec/09/claressa-shields-franchon-crews-dezurn-rematch-detroit",
+          "title": "Claressa Shields to open $8m deal with Detroit rematch against Crews-Dezurn",
+          "summary": "Claressa Shields will defend her undisputed heavyweight championship in Detroit on 22 February, returning home for a rematch with Franchon Crews-Dezurn in her first fight since signing a landmark $8m promotional deal. The bout will headline a Dazn card at Little Caesars Arena, the home of the NBA’s Pistons and NHL’s Red Wings where Shields attracted a near-sellout crowd for her most recent fight last July.\nShields (17-0, 3 KO) and Crews-Dezurn (10-2, 2 KO) first met nearly a decade ago when they made their professional debuts against each other on the undercard of Andre Ward’s victory over Sergey Kovalev in 2016. Shields won a four-round unanimous decision that night in Las Vegas, a moment she still sees as formative.",
+          "method": "extractive"
+        }
+      ]
+    },
+    {
+      "global_rank": 13,
+      "category": "Sports",
+      "category_rank": 5,
+      "score": 63.0,
+      "title": "Peter Nichols obituary",
+      "article_count": 1,
+      "unified_summary": "My friend and former sports-writing colleague at the Observer Peter Nichols, who has died from Parkinson’s-related dementia aged 79, was a man of many talents: drama teacher, Time Out cabaret correspondent, athletics correspondent, London Marathon international race organiser, publisher and award-winning radio scriptwriter.\nPete was a sporting Google long before Google was invented. He was a sharer, the go-to source at the seven Olympiads he covered. “Pete was utterly invaluable,” recalls the former Guardian head of sport Ben Clissitt.",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/sport/2025/dec/09/peter-nichols-obituary",
+          "title": "Peter Nichols obituary",
+          "summary": "My friend and former sports-writing colleague at the Observer Peter Nichols, who has died from Parkinson’s-related dementia aged 79, was a man of many talents: drama teacher, Time Out cabaret correspondent, athletics correspondent, London Marathon international race organiser, publisher and award-winning radio scriptwriter.\nPete was a sporting Google long before Google was invented. He was a sharer, the go-to source at the seven Olympiads he covered. “Pete was utterly invaluable,” recalls the former Guardian head of sport Ben Clissitt.",
+          "method": "extractive"
+        }
+      ]
+    },
+    {
+      "global_rank": 14,
+      "category": "Business",
+      "category_rank": 2,
+      "score": 63.0,
+      "title": "Bank of England expects budget will cut inflation by up to half a percentage point",
+      "article_count": 1,
+      "unified_summary": "The Bank of England expects Rachel Reeves’s budget will reduce the UK’s headline inflation rate by as much as half a percentage point next year.\nIn a boost for the chancellor after last month’s high-stakes tax and spending statement, Clare Lombardelli, a deputy governor at the central bank, said its early analysis showed the policies would lower the annual inflation rate by 0.4 to 0.5 percentage points for a year from mid-2026.\nReeves made cutting inflation a central ambition of her budget alongside a sweeping £26bn package of tax increases to cover a shortfall in the public finances and fund scrapping the two-child benefit policy.\nHer measures to ease the cost of living included removing green subsidies from household energy bills and freezing rail fares. Levies on energy bills will now be paid out of general taxation, which the Treasury said could reduce bills by an average of £150 a year from next April.\nThe Bank’s early assessment, which matches the prediction published by the Office for Budget Responsibility alongside Reeves’s statement, said the bulk of the reduction was down to the energy bills measures and the chancellor freezing fuel duty for motorists.\nThreadneedle Street is widely expected to cut interest rates at its policy meeting on Thursday next week. Financial markets are anticipating a cut in borrowing costs to 3.75%, down from 4% and the sixth reduction since a recent peak of 5.25% in the middle of last year.\nLombardelli, a member of the Bank’s rate-setting monetary policy committee (MPC), said the central bank would take into account Reeves’s budget measures, although cautioned that longer-term inflation prospects would be important to take into account.\nAlthough Reeves’s measures will have a short-term impact on bringing down headline inflation, other government policy measures could push up the rate in future.",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/business/2025/dec/09/bank-of-england-expects-budget-cut-inflation-half-percentage-point",
+          "title": "Bank of England expects budget will cut inflation by up to half a percentage point",
+          "summary": "The Bank of England expects Rachel Reeves’s budget will reduce the UK’s headline inflation rate by as much as half a percentage point next year.\nIn a boost for the chancellor after last month’s high-stakes tax and spending statement, Clare Lombardelli, a deputy governor at the central bank, said its early analysis showed the policies would lower the annual inflation rate by 0.4 to 0.5 percentage points for a year from mid-2026.\nReeves made cutting inflation a central ambition of her budget alongside a sweeping £26bn package of tax increases to cover a shortfall in the public finances and fund scrapping the two-child benefit policy.\nHer measures to ease the cost of living included removing green subsidies from household energy bills and freezing rail fares. Levies on energy bills will now be paid out of general taxation, which the Treasury said could reduce bills by an average of £150 a year from next April.\nThe Bank’s early assessment, which matches the prediction published by the Office for Budget Responsibility alongside Reeves’s statement, said the bulk of the reduction was down to the energy bills measures and the chancellor freezing fuel duty for motorists.\nThreadneedle Street is widely expected to cut interest rates at its policy meeting on Thursday next week. Financial markets are anticipating a cut in borrowing costs to 3.75%, down from 4% and the sixth reduction since a recent peak of 5.25% in the middle of last year.\nLombardelli, a member of the Bank’s rate-setting monetary policy committee (MPC), said the central bank would take into account Reeves’s budget measures, although cautioned that longer-term inflation prospects would be important to take into account.\nAlthough Reeves’s measures will have a short-term impact on bringing down headline inflation, other government policy measures could push up the rate in future.",
+          "method": "extractive"
+        }
+      ]
+    },
+    {
+      "global_rank": 15,
+      "category": "Business",
+      "category_rank": 3,
+      "score": 63.0,
+      "title": "Ofgem approves early investment in three UK electricity ‘superhighways’",
+      "article_count": 1,
+      "unified_summary": "Three major UK electricity “superhighways” could move ahead sooner than expected to help limit the amount that households pay for windfarms to turn off during periods of high power generation.\nCurrent grid bottlenecks mean there is not enough capacity to transport the abundance of electricity generated in periods of strong winds to areas where energy demand is highest.\nThe new high-voltage cable projects linking windfarms in Scotland and off the North Sea coast to densely populated areas in the south of the country could start operations by the early 2030s rather than towards the end of the decade, according to the sector regulator.\nThis should help to cut the rising cost of paying windfarms to turn off when they generate more electricity than the grid can transport. Without better interconnection these payments, which consumers cover via their energy bills, are expected to reach more than £12bn a year by the end of the decade.\nUnder Ofgem’s plans, National Grid and SSE will be allowed to begin early investment on two Eastern Green Link subsea power cables to transport offshore windfarm electricity to the south by 2034.\nThey will also be allowed earlier investment for the 75-mile (120km) GWNC electricity link between Grimsby in Lincolnshire and Walpole in Norfolk to help transport the energy to consumers from 2033.\nOfgem says bringing forward the superhighway projects will mean consumers are between £3bn and £6bn better off compared with the later delivery date, in large part because it will reduce the almost £2bn paid each year to generators to cut their output when the grid is overloaded.\nFast-tracking the projects is expected to bring forward higher costs on consumer energy bills to pay for the work, however, days after the regulator gave the green light for companies to spend £28bn on Great Britain’s gas and electricity grids.\nAn Ofgem spokesperson was not able to say what the direct impact would be on energy bills, or when it would take effect.\nThe regulator’s decision is also expected to put the energy industry on a collision course with disgruntled local communities that have opposed the grid projects over concerns about the expected disruption of the building work and the long-term industrialisation of the countryside.\nOfgem’s director of major projects, Beatrice Filkin, said: “We’re neither handing [energy companies] blank cheques nor greenlighting the projects themselves, that is rightly for the relevant planning authorities to decide. Through intelligent use of early investment and setting realistic but ambitious timescales, we are helping shield consumers from unnecessary costs.”\nShe said fast-tracking the projects would put them in a prime position to compete in the global race for the supply chains needed to upgrade grids as all major economies turn away from fossil fuels to power their economic growth.\nThe European Commission is poised to unveil a €1.2tn (£1.05tn) plan to upgrade the EU’s electricity grids later this week, according to Euronews, including eight key projects designed to strengthen the bloc’s energy security.",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/business/2025/dec/09/ofgem-investment-uk-electricity-superhighways",
+          "title": "Ofgem approves early investment in three UK electricity ‘superhighways’",
+          "summary": "Three major UK electricity “superhighways” could move ahead sooner than expected to help limit the amount that households pay for windfarms to turn off during periods of high power generation.\nCurrent grid bottlenecks mean there is not enough capacity to transport the abundance of electricity generated in periods of strong winds to areas where energy demand is highest.\nThe new high-voltage cable projects linking windfarms in Scotland and off the North Sea coast to densely populated areas in the south of the country could start operations by the early 2030s rather than towards the end of the decade, according to the sector regulator.\nThis should help to cut the rising cost of paying windfarms to turn off when they generate more electricity than the grid can transport. Without better interconnection these payments, which consumers cover via their energy bills, are expected to reach more than £12bn a year by the end of the decade.\nUnder Ofgem’s plans, National Grid and SSE will be allowed to begin early investment on two Eastern Green Link subsea power cables to transport offshore windfarm electricity to the south by 2034.\nThey will also be allowed earlier investment for the 75-mile (120km) GWNC electricity link between Grimsby in Lincolnshire and Walpole in Norfolk to help transport the energy to consumers from 2033.\nOfgem says bringing forward the superhighway projects will mean consumers are between £3bn and £6bn better off compared with the later delivery date, in large part because it will reduce the almost £2bn paid each year to generators to cut their output when the grid is overloaded.\nFast-tracking the projects is expected to bring forward higher costs on consumer energy bills to pay for the work, however, days after the regulator gave the green light for companies to spend £28bn on Great Britain’s gas and electricity grids.\nAn Ofgem spokesperson was not able to say what the direct impact would be on energy bills, or when it would take effect.\nThe regulator’s decision is also expected to put the energy industry on a collision course with disgruntled local communities that have opposed the grid projects over concerns about the expected disruption of the building work and the long-term industrialisation of the countryside.\nOfgem’s director of major projects, Beatrice Filkin, said: “We’re neither handing [energy companies] blank cheques nor greenlighting the projects themselves, that is rightly for the relevant planning authorities to decide. Through intelligent use of early investment and setting realistic but ambitious timescales, we are helping shield consumers from unnecessary costs.”\nShe said fast-tracking the projects would put them in a prime position to compete in the global race for the supply chains needed to upgrade grids as all major economies turn away from fossil fuels to power their economic growth.\nThe European Commission is poised to unveil a €1.2tn (£1.05tn) plan to upgrade the EU’s electricity grids later this week, according to Euronews, including eight key projects designed to strengthen the bloc’s energy security.",
+          "method": "extractive"
+        }
+      ]
+    },
+    {
+      "global_rank": 16,
+      "category": "Business",
+      "category_rank": 4,
+      "score": 63.0,
+      "title": "BoE predicts budget measures will lower inflation, and denies uncertainty caused unusual bond market volatility – as it happened",
+      "article_count": 1,
+      "unified_summary": "Senior members of the Bank of England are appearing before the Treasury committee now.\nMPs will hear from deputy governors Clare Lombardelli and Sir Dave Ramsden, as well as two external members of the Monetary Policy Committee – Swati Dhingra and Catherine Mann.\nThe quartet are without governor AndrewBailey, who isn’t available due to “an unavoidable international commitment”.\nThey will discuss the Bank’s decision to maintain interest rates at 4% in November, and also its latest Monetary Policy Report.\nThe Bank also poured cold water on claims that uncertainty, and the flurry of news stories, in the run-up to the budget had caused market instability. Bank staff have calculated there was less volatility than normal.\nBut policymakers did also tell MPs that there was a “detrimental impact” on consumer confidence and investment, as people waited to learn what was in the budget.\nElsewhere…\nDonaldTrump’s decision to allow Nvidia to export its H200 artificial intelligence chip to China has been criticised as a “colossal economic and national security failure” by Democrat senators…\n…although it’s been welcomed by Nvidia!\nThe EU has opened an investigation to assess whether Google is breaching European competition rules in its use of online content from publishers and YouTube creators for artificial intelligence.\nThe boss of Ford has said western carmakers are “in a fight for our lives” against Chinese competition as the US manufacturer agreed a new partnership with France’s Renault.\nThe online card service Moonpig has reported a bump in sales thanks in part to its increased use of AI to help design cards, personalise customers’ messages and answer queries.\nMPC's Dhingra:commodity price shocks are behind UK's inflation surges\nThe Treasury committee hearing wraps up with an explanation of the drivers behind the UK’s episodes of high inflation.\nBoE policymaker Swati Dhingra explains she has looked at the impact of Brexit, the first Trump trade wars, and other times when inflation pressures rose.\nAnd, she says, the “ones that really really matter when it comes to our inflation target is still commodity price shocks.”\nDhingra adds:\nIf you go back to the 1960s, the times when the UK saw high inflation episodes is precisely the times when there have been big global commodity shocks.\nBank of England deputy governor Clare Lombardelli also told MPs she is more concerned about the supply side of the labour market than demand for new workers.\nLombardelli tells the Treasury Committee there has been quite a large increase in youth unemployment, and also says the UK appears to have a unique problem with the impact of ill health on economic inactivity levels.\nAlthough Dave Ramsden tried to swerve this issue, there was clearly a jump in UK borrowing costs on 14 November – the first day of trading after news broke that Rachel Reeves was not going to raise income tax.\nThat rise in 10-year bond yields reflected City worries that the chancellor might not expand her fiscal headroom as much as hoped.\nBut on 26th November, yields fell back after Rachel Reeves revealed she had more than doubled her headroom (to achieve a balanced budget).\nMonetary Policy Committee member Swati Dhingra then tells MPs that overall, the impact of the budget on inflation is not large but it is “in the right direction”.\nMann: Budget uncertainty was detrimental to confidence and investment\nBoE policymaker Catherine Mann is more critical about the build-up to the budget.\nShe tells the Treasury committee that the range of policy uncertainty, and the long period of time it dragged on for before the budget on 26 November, damaged the economy.\nMann explains:\nI would make the point that the duration of uncertainty with regard to the budget and, I would argue, the policy prevarications and policy uncertainty, was detrimental to consumer confidence and to business investment.\nWe heard this from our agents. We can see it happening in research.\nBank of England: Budget could knock 0.5 percentage points off inflation\nThe Bank of England has estimated that Rachel Reeves’ budget last month will knock off around 0.4 to 0.5 percentage points from the annual rate of inflation, starting from around the second quarter of 2026.\nDeputy governor ClareLombardelli has told the Treasury Committee during today’s hearing that Bank staff have analysed the budget, and believe it will have a “mechanical effect” pushing inflation down.",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/business/live/2025/dec/09/trump-nvidia-powerful-ai-chips-china-stock-markets-bonds-inflation-business-live-news-updates",
+          "title": "BoE predicts budget measures will lower inflation, and denies uncertainty caused unusual bond market volatility – as it happened",
+          "summary": "Senior members of the Bank of England are appearing before the Treasury committee now.\nMPs will hear from deputy governors Clare Lombardelli and Sir Dave Ramsden, as well as two external members of the Monetary Policy Committee – Swati Dhingra and Catherine Mann.\nThe quartet are without governor AndrewBailey, who isn’t available due to “an unavoidable international commitment”.\nThey will discuss the Bank’s decision to maintain interest rates at 4% in November, and also its latest Monetary Policy Report.\nThe Bank also poured cold water on claims that uncertainty, and the flurry of news stories, in the run-up to the budget had caused market instability. Bank staff have calculated there was less volatility than normal.\nBut policymakers did also tell MPs that there was a “detrimental impact” on consumer confidence and investment, as people waited to learn what was in the budget.\nElsewhere…\nDonaldTrump’s decision to allow Nvidia to export its H200 artificial intelligence chip to China has been criticised as a “colossal economic and national security failure” by Democrat senators…\n…although it’s been welcomed by Nvidia!\nThe EU has opened an investigation to assess whether Google is breaching European competition rules in its use of online content from publishers and YouTube creators for artificial intelligence.\nThe boss of Ford has said western carmakers are “in a fight for our lives” against Chinese competition as the US manufacturer agreed a new partnership with France’s Renault.\nThe online card service Moonpig has reported a bump in sales thanks in part to its increased use of AI to help design cards, personalise customers’ messages and answer queries.\nMPC's Dhingra:commodity price shocks are behind UK's inflation surges\nThe Treasury committee hearing wraps up with an explanation of the drivers behind the UK’s episodes of high inflation.\nBoE policymaker Swati Dhingra explains she has looked at the impact of Brexit, the first Trump trade wars, and other times when inflation pressures rose.\nAnd, she says, the “ones that really really matter when it comes to our inflation target is still commodity price shocks.”\nDhingra adds:\nIf you go back to the 1960s, the times when the UK saw high inflation episodes is precisely the times when there have been big global commodity shocks.\nBank of England deputy governor Clare Lombardelli also told MPs she is more concerned about the supply side of the labour market than demand for new workers.\nLombardelli tells the Treasury Committee there has been quite a large increase in youth unemployment, and also says the UK appears to have a unique problem with the impact of ill health on economic inactivity levels.\nAlthough Dave Ramsden tried to swerve this issue, there was clearly a jump in UK borrowing costs on 14 November – the first day of trading after news broke that Rachel Reeves was not going to raise income tax.\nThat rise in 10-year bond yields reflected City worries that the chancellor might not expand her fiscal headroom as much as hoped.\nBut on 26th November, yields fell back after Rachel Reeves revealed she had more than doubled her headroom (to achieve a balanced budget).\nMonetary Policy Committee member Swati Dhingra then tells MPs that overall, the impact of the budget on inflation is not large but it is “in the right direction”.\nMann: Budget uncertainty was detrimental to confidence and investment\nBoE policymaker Catherine Mann is more critical about the build-up to the budget.\nShe tells the Treasury committee that the range of policy uncertainty, and the long period of time it dragged on for before the budget on 26 November, damaged the economy.\nMann explains:\nI would make the point that the duration of uncertainty with regard to the budget and, I would argue, the policy prevarications and policy uncertainty, was detrimental to consumer confidence and to business investment.\nWe heard this from our agents. We can see it happening in research.\nBank of England: Budget could knock 0.5 percentage points off inflation\nThe Bank of England has estimated that Rachel Reeves’ budget last month will knock off around 0.4 to 0.5 percentage points from the annual rate of inflation, starting from around the second quarter of 2026.\nDeputy governor ClareLombardelli has told the Treasury Committee during today’s hearing that Bank staff have analysed the budget, and believe it will have a “mechanical effect” pushing inflation down.",
+          "method": "extractive"
+        }
+      ]
+    },
+    {
+      "global_rank": 17,
+      "category": "InternalAffairs",
+      "category_rank": 1,
+      "score": 63.0,
+      "title": "Powerful storms dump heavy rain and swell rivers across US Pacific north-west",
+      "article_count": 1,
+      "unified_summary": "A series of powerful storms hit the Pacific north-west, dumping heavy rain, swelling rivers and prompting high-water rescues in several states.\nAn unusually strong storm system called an atmospheric river is passing through the region, bringing heavy rainfall across western Washington and north-western Oregon and more than a foot of snow in the northern Rockies and north-western Wyoming.\nWith intense weather expected to continue for several days, flood watches are in effect along the Pacific coast and into the Cascades through midweek.\nAlready, the weather had emergency agencies on edge. In Snohomish county, north of Seattle, fire crews rescued two people who were trapped by floodwaters at a campsite, local TV stations reported. Crews used drones and water rescue crafts to reach them and get them to safety, officials said.\nA mudslide temporarily closed an interstate near North Bend, east of Seattle.",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/us-news/2025/dec/09/pacific-north-west-washington-oregon-storms",
+          "title": "Powerful storms dump heavy rain and swell rivers across US Pacific north-west",
+          "summary": "A series of powerful storms hit the Pacific north-west, dumping heavy rain, swelling rivers and prompting high-water rescues in several states.\nAn unusually strong storm system called an atmospheric river is passing through the region, bringing heavy rainfall across western Washington and north-western Oregon and more than a foot of snow in the northern Rockies and north-western Wyoming.\nWith intense weather expected to continue for several days, flood watches are in effect along the Pacific coast and into the Cascades through midweek.\nAlready, the weather had emergency agencies on edge. In Snohomish county, north of Seattle, fire crews rescued two people who were trapped by floodwaters at a campsite, local TV stations reported. Crews used drones and water rescue crafts to reach them and get them to safety, officials said.\nA mudslide temporarily closed an interstate near North Bend, east of Seattle.",
+          "method": "extractive"
+        }
+      ]
+    },
+    {
+      "global_rank": 18,
+      "category": "InternalAffairs",
+      "category_rank": 2,
+      "score": 63.0,
+      "title": "Organizers submit enough signatures to block gerrymandered Missouri map",
+      "article_count": 1,
+      "unified_summary": "Organizers challenging Missouri’s gerrymandered congressional map say they turned in enough signatures on Tuesday to block the map from going into effect and to force a referendum on the map next year.\nPeople not Politicians, the main organization behind the effort, said they submitted more than 300,000 signatures to the secretary of state’s office, nearly triple the number required to block the map from going into effect. Missouri’s Republican secretary of state now needs to review the signatures.\n“The citizens of Missouri have spoken loudly and clearly: they deserve fair maps, not partisan manipulation,” Richard von Glahn, the executive director of People Not Politicians, said in statement. “We are submitting a record number of signatures to shut down any doubt that Missouri voters want a say.”\nMissouri Republicans approved a new map in September that eliminates the Kansas City-based district of Emanuel Cleaver, a Democrat, and replaces it with a Republican one.",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/us-news/2025/dec/09/missouri-map-gerrymandering",
+          "title": "Organizers submit enough signatures to block gerrymandered Missouri map",
+          "summary": "Organizers challenging Missouri’s gerrymandered congressional map say they turned in enough signatures on Tuesday to block the map from going into effect and to force a referendum on the map next year.\nPeople not Politicians, the main organization behind the effort, said they submitted more than 300,000 signatures to the secretary of state’s office, nearly triple the number required to block the map from going into effect. Missouri’s Republican secretary of state now needs to review the signatures.\n“The citizens of Missouri have spoken loudly and clearly: they deserve fair maps, not partisan manipulation,” Richard von Glahn, the executive director of People Not Politicians, said in statement. “We are submitting a record number of signatures to shut down any doubt that Missouri voters want a say.”\nMissouri Republicans approved a new map in September that eliminates the Kansas City-based district of Emanuel Cleaver, a Democrat, and replaces it with a Republican one.",
+          "method": "extractive"
+        }
+      ]
+    },
+    {
+      "global_rank": 19,
+      "category": "InternalAffairs",
+      "category_rank": 3,
+      "score": 63.0,
+      "title": "New Trump doctrine identifies ‘weak’ Europe’s problem: not enough racism",
+      "article_count": 1,
+      "unified_summary": "During Donald Trump’s first administration, commentators sagely advised that his words, were to be “taken seriously, not literally”. Experience suggests that formula puts the cart before the horse.\nA new US National Security Strategy and a series of comments from US officials, presidential proxies and Trump himself, have culminated in what could be one of the most profound crises for Atlanticism, the security doctrine that has sustained peace and democracy in Europe since the end of the second world war.\nWhere Trump’s point of departure was once the failure of Europe to contribute sufficiently to its own security, he has now embraced a more alarming vision.\nColoured both by racism and a staggering contempt for Europe’s political institutions and leaders, he has warned of the risk of civilisational collapse on a continent he barely knows, and that he has viewed more often from the window of an armoured sedan.\nHis interview with Politico, lacking in any clear ideological coherence, is replete with something else: the confused fear of an ageing white man confronted with a changing world.\nA paranoid Maga worldview is behind the horrors of America’s own immigration, policing and other policies under Trump – and has driven an effort to erase Black experience and representation.\nNow – it is clear – those fears are Washington’s prism for understanding Europe.\nFrom this perspective, immigration from the developing world causes a dilution of European countries, making them “weak” under “stupid” leaders and setting the circumstances for their own demise. It is an unabashedly racist theory, with Trump and his circle making clear their prescription is that far-right European parties are to be supported.\nWhile the broad sweep of Trump’s race baiting in general is not a revelation, it is important to understand its meaning in the wider context of European security.\nFor Trump and his Maga acolytes, including Elon Musk – who has called in recent days for the European Union to be broken up – all politics and diplomacy are essentially transactional.",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/us-news/2025/dec/09/trump-europe-national-security-strategy",
+          "title": "New Trump doctrine identifies ‘weak’ Europe’s problem: not enough racism",
+          "summary": "During Donald Trump’s first administration, commentators sagely advised that his words, were to be “taken seriously, not literally”. Experience suggests that formula puts the cart before the horse.\nA new US National Security Strategy and a series of comments from US officials, presidential proxies and Trump himself, have culminated in what could be one of the most profound crises for Atlanticism, the security doctrine that has sustained peace and democracy in Europe since the end of the second world war.\nWhere Trump’s point of departure was once the failure of Europe to contribute sufficiently to its own security, he has now embraced a more alarming vision.\nColoured both by racism and a staggering contempt for Europe’s political institutions and leaders, he has warned of the risk of civilisational collapse on a continent he barely knows, and that he has viewed more often from the window of an armoured sedan.\nHis interview with Politico, lacking in any clear ideological coherence, is replete with something else: the confused fear of an ageing white man confronted with a changing world.\nA paranoid Maga worldview is behind the horrors of America’s own immigration, policing and other policies under Trump – and has driven an effort to erase Black experience and representation.\nNow – it is clear – those fears are Washington’s prism for understanding Europe.\nFrom this perspective, immigration from the developing world causes a dilution of European countries, making them “weak” under “stupid” leaders and setting the circumstances for their own demise. It is an unabashedly racist theory, with Trump and his circle making clear their prescription is that far-right European parties are to be supported.\nWhile the broad sweep of Trump’s race baiting in general is not a revelation, it is important to understand its meaning in the wider context of European security.\nFor Trump and his Maga acolytes, including Elon Musk – who has called in recent days for the European Union to be broken up – all politics and diplomacy are essentially transactional.",
+          "method": "extractive"
+        }
+      ]
+    },
+    {
+      "global_rank": 20,
+      "category": "InternalAffairs",
+      "category_rank": 4,
+      "score": 63.0,
+      "title": "New York archdiocese seeks $300m to settle claims by clergy abuse survivors",
+      "article_count": 1,
+      "unified_summary": "The Roman Catholic archdiocese of New York – the largest organization of its kind in the US – is raising a $300m fund as it seeks to settle with about 1,300 survivors of clergy sexual abuse who have sued the church.\nSome of the money involved comes from the New York archdiocese’s cutting costs and selling off assets after Catholic priests, deacons and lay workers worldwide sexually preyed on children for decades – with the abusers being protected by their superiors.\nThe New York archdiocese has laid off employees and reduced its operating budget by 10% in order to raise enough money to cover settlements for most, if not all, of the outstanding claims. It has also completed the more than $100m sale of its former headquarters on First Avenue in Manhattan and other real estate.\nFurthermore, the archdiocese agreed to engage retired judge Daniel J Buckley as a mediator between itself and survivors to reach a settlement. Buckley played a similar role in negotiations between the archdiocese of Los Angeles and more than 1,000 people who accused its personnel of abuse, resulting in an $880m settlement in 2024.\nWith civil litigation against the archdiocese of New York due to come to trial in 2026, the archdiocese agreed to negotiate settlements over the next two months, said attorney Jeff Anderson.",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/us-news/2025/dec/09/new-york-archdiocese-fundraising-abuse-claims",
+          "title": "New York archdiocese seeks $300m to settle claims by clergy abuse survivors",
+          "summary": "The Roman Catholic archdiocese of New York – the largest organization of its kind in the US – is raising a $300m fund as it seeks to settle with about 1,300 survivors of clergy sexual abuse who have sued the church.\nSome of the money involved comes from the New York archdiocese’s cutting costs and selling off assets after Catholic priests, deacons and lay workers worldwide sexually preyed on children for decades – with the abusers being protected by their superiors.\nThe New York archdiocese has laid off employees and reduced its operating budget by 10% in order to raise enough money to cover settlements for most, if not all, of the outstanding claims. It has also completed the more than $100m sale of its former headquarters on First Avenue in Manhattan and other real estate.\nFurthermore, the archdiocese agreed to engage retired judge Daniel J Buckley as a mediator between itself and survivors to reach a settlement. Buckley played a similar role in negotiations between the archdiocese of Los Angeles and more than 1,000 people who accused its personnel of abuse, resulting in an $880m settlement in 2024.\nWith civil litigation against the archdiocese of New York due to come to trial in 2026, the archdiocese agreed to negotiate settlements over the next two months, said attorney Jeff Anderson.",
+          "method": "extractive"
+        }
+      ]
+    },
+    {
+      "global_rank": 21,
+      "category": "InternalAffairs",
+      "category_rank": 5,
+      "score": 63.0,
+      "title": "Mini-vortices in nanopores accelerate ion transport for faster supercapacitor charging",
+      "article_count": 1,
+      "unified_summary": "Mini-vortices in nanopores accelerate ion transport for faster supercapacitor charging\nLisa Lock\nscientific editor\nRobert Egan\nassociate editor\nTiny cavities in energy storage devices form small vortices that help with charging, according to a research team led by TU Darmstadt. This previously unknown phenomenon could advance the development of faster storage devices.\nSolar and wind are the energy sources of the future, but they are subject to significant natural fluctuations. Storage solutions are therefore particularly important for a successful energy transition.",
+      "article_summaries": [
+        {
+          "source": "Mediastack",
+          "url": "https://phys.org/news/2025-12-mini-vortices-nanopores-ion-faster.html",
+          "title": "Mini-vortices in nanopores accelerate ion transport for faster supercapacitor charging",
+          "summary": "Mini-vortices in nanopores accelerate ion transport for faster supercapacitor charging\nLisa Lock\nscientific editor\nRobert Egan\nassociate editor\nTiny cavities in energy storage devices form small vortices that help with charging, according to a research team led by TU Darmstadt. This previously unknown phenomenon could advance the development of faster storage devices.\nSolar and wind are the energy sources of the future, but they are subject to significant natural fluctuations. Storage solutions are therefore particularly important for a successful energy transition.",
+          "method": "extractive"
+        }
+      ]
+    },
+    {
+      "global_rank": 22,
+      "category": "WorldNews",
+      "category_rank": 1,
+      "score": 63.0,
+      "title": "Brigitte Macron criticised after using sexist slur against feminist protesters",
+      "article_count": 1,
+      "unified_summary": "French celebrities and politicians on the left have expressed outrage after Brigitte Macron was filmed using a derogatory and sexist slur to describe feminist protesters at a theatre show in Paris.\nA video filmed on Sunday showed France’s first lady in discussion backstage at the Folies Bergère theatre in Paris with Ary Abittan, a French actor and comedian previously accused of rape, before a performance he was about to give. The previous night, feminist campaigners had disrupted his show with shouts of: “Abittan, rapist!”\nBefore Sunday’s performance, Macron asked him how he was feeling. When he said he was feeling scared, she referred to the protesters as “sales connes” (dirty or stupid bitches) and adding that if they reappeared, “we’ll toss them out”.\nHer office said in a statement that she had been trying to calm his nerves: “As the video shows, Mrs Macron’s only intention was to reassure an artist who, in his dressing room before going on stage, had just told her: ‘I’m scared’ because his show had been disrupted the previous evening.\n“In no way is she attacking a cause.",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/world/2025/dec/09/brigitte-macron-filmed-slur-feminist-protesters-paris",
+          "title": "Brigitte Macron criticised after using sexist slur against feminist protesters",
+          "summary": "French celebrities and politicians on the left have expressed outrage after Brigitte Macron was filmed using a derogatory and sexist slur to describe feminist protesters at a theatre show in Paris.\nA video filmed on Sunday showed France’s first lady in discussion backstage at the Folies Bergère theatre in Paris with Ary Abittan, a French actor and comedian previously accused of rape, before a performance he was about to give. The previous night, feminist campaigners had disrupted his show with shouts of: “Abittan, rapist!”\nBefore Sunday’s performance, Macron asked him how he was feeling. When he said he was feeling scared, she referred to the protesters as “sales connes” (dirty or stupid bitches) and adding that if they reappeared, “we’ll toss them out”.\nHer office said in a statement that she had been trying to calm his nerves: “As the video shows, Mrs Macron’s only intention was to reassure an artist who, in his dressing room before going on stage, had just told her: ‘I’m scared’ because his show had been disrupted the previous evening.\n“In no way is she attacking a cause.",
+          "method": "extractive"
+        }
+      ]
+    },
+    {
+      "global_rank": 23,
+      "category": "WorldNews",
+      "category_rank": 2,
+      "score": 63.0,
+      "title": "US puts sanctions on network said to funnel Colombian mercenaries to Sudan",
+      "article_count": 1,
+      "unified_summary": "The United States has sanctioned four people and four companies accused of enlisting Colombian mercenaries to fight for and train a Sudanese paramilitary group accused by Washington of committing genocide.\nAnnouncing the sanctions on Tuesday, the US treasury said the network was largely composed of Colombian nationals and companies.\nHundreds of former Colombian military personnel have travelled to Sudan to fight alongside the Rapid Support Forces (RSF), which has committed horrific war crimes including ethnically targeted slaughter and large-scale abductions.\nThe Colombians’ involvement first emerged last year, when an investigation by the Bogotá-based outlet La Silla Vacía found that more than 300 former soldiers had been contracted to fight – prompting an unprecedented apology by Colombia’s foreign ministry.\nColombian ex-soldiers have long been considered among the world’s most sought-after mercenaries due to their extensive battlefield experience gleaned from the country’s decades of civil war, knowledge of Nato equipment, and high-level combat training.\nIn Sudan, the Colombians have reportedly trained child soldiers, taught fighters to pilot drones, and fought directly on the frontlines. One of the mercenaries told the Guardian and La Silla Vacía in October that he had trained children in Sudan and fought in the siege of the city of El Fasher. He said training the children was “awful and crazy” but added that “unfortunately that’s how war is”.\nAmong those targeted was Álvaro Andrés Quijano Becerra, a dual Colombian-Italian national and retired Colombian military officer based in the United Arab Emirates.",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/world/2025/dec/09/colombian-mercenaries-sudan-sanctions",
+          "title": "US puts sanctions on network said to funnel Colombian mercenaries to Sudan",
+          "summary": "The United States has sanctioned four people and four companies accused of enlisting Colombian mercenaries to fight for and train a Sudanese paramilitary group accused by Washington of committing genocide.\nAnnouncing the sanctions on Tuesday, the US treasury said the network was largely composed of Colombian nationals and companies.\nHundreds of former Colombian military personnel have travelled to Sudan to fight alongside the Rapid Support Forces (RSF), which has committed horrific war crimes including ethnically targeted slaughter and large-scale abductions.\nThe Colombians’ involvement first emerged last year, when an investigation by the Bogotá-based outlet La Silla Vacía found that more than 300 former soldiers had been contracted to fight – prompting an unprecedented apology by Colombia’s foreign ministry.\nColombian ex-soldiers have long been considered among the world’s most sought-after mercenaries due to their extensive battlefield experience gleaned from the country’s decades of civil war, knowledge of Nato equipment, and high-level combat training.\nIn Sudan, the Colombians have reportedly trained child soldiers, taught fighters to pilot drones, and fought directly on the frontlines. One of the mercenaries told the Guardian and La Silla Vacía in October that he had trained children in Sudan and fought in the siege of the city of El Fasher. He said training the children was “awful and crazy” but added that “unfortunately that’s how war is”.\nAmong those targeted was Álvaro Andrés Quijano Becerra, a dual Colombian-Italian national and retired Colombian military officer based in the United Arab Emirates.",
+          "method": "extractive"
+        }
+      ]
+    },
+    {
+      "global_rank": 24,
+      "category": "WorldNews",
+      "category_rank": 3,
+      "score": 63.0,
+      "title": "Martin Collins obituary",
+      "article_count": 1,
+      "unified_summary": "My friend Martin Collins, who has died aged 75 from complications brought on by dementia, was a human rights activist and political organiser with a particular focus on Ireland.\nAround 1994 he began working in parliament for Kevin McNamara MP, organising the Agreed Ireland Forum, which sought support for the Good Friday agreement across the parties in Westminster.\nAmong his papers is a handwritten note from the Northern Ireland secretary at the time, Mo Mowlam: “I know […] that you are working to build a broader base for the friends of GFA – Good luck with that and with all you are doing to underline the importance of bipartisanship toward N Ireland at Westminster. Keep up the good work and thanks again, love Mo.”\nBorn in Bristol, Martin was the son of Robert, who worked for British Aerospace, and Margaret (nee Feasey). He went to Bristol grammar school, where he did not thrive, but after resitting his A-levels went to the University of East Anglia to study politics, sociology and philosophy.\nMartin joined the Labour party in the late 1970s, although he had already been politically active in the International Marxist Group, CND, trade unions and the Troops Out Movement while doing various factory jobs.",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/world/2025/dec/09/martin-collins-obituary",
+          "title": "Martin Collins obituary",
+          "summary": "My friend Martin Collins, who has died aged 75 from complications brought on by dementia, was a human rights activist and political organiser with a particular focus on Ireland.\nAround 1994 he began working in parliament for Kevin McNamara MP, organising the Agreed Ireland Forum, which sought support for the Good Friday agreement across the parties in Westminster.\nAmong his papers is a handwritten note from the Northern Ireland secretary at the time, Mo Mowlam: “I know […] that you are working to build a broader base for the friends of GFA – Good luck with that and with all you are doing to underline the importance of bipartisanship toward N Ireland at Westminster. Keep up the good work and thanks again, love Mo.”\nBorn in Bristol, Martin was the son of Robert, who worked for British Aerospace, and Margaret (nee Feasey). He went to Bristol grammar school, where he did not thrive, but after resitting his A-levels went to the University of East Anglia to study politics, sociology and philosophy.\nMartin joined the Labour party in the late 1970s, although he had already been politically active in the International Marxist Group, CND, trade unions and the Troops Out Movement while doing various factory jobs.",
+          "method": "extractive"
+        }
+      ]
+    },
+    {
+      "global_rank": 25,
+      "category": "WorldNews",
+      "category_rank": 4,
+      "score": 63.0,
+      "title": "More than 9,000 children in Gaza hospitalised for acute malnutrition in October, UN says",
+      "article_count": 1,
+      "unified_summary": "Malnutrition continues to take a toll among Gaza’s young despite a ceasefire declared two months ago, with more than 9,000 children hospitalised for acute malnutrition in October alone, according to the latest UN figures.\nWhile the immediate threat of famine has receded for most of the 2.2 million Palestinians in Gaza after the ceasefire announcement on 10 October, the UN and other aid agencies report continuing Israeli restrictions on their humanitarian aid shipments, which they say fall well below the needs of a population weakened and traumatised by two years of war, homelessness and living in flimsy shelters.\nTess Ingram, a spokesperson for the UN child protection agency Unicef, said: “In Gaza’s hospitals I have met several newborns who weighed less than one kilogramme, their tiny chests heaving with the effort of staying alive.”\nAccording to Unicef figures, 9,300 children were treated for severe acute malnutrition in October. That is significantly less than the peak of 14,000 children in August, but much more than the child malnutrition rate during the previous ceasefire in February and March of this year.\n“It’s still a shockingly high number,” Ingram said, briefing journalists by video from Gaza.\nIn October, about 8,300 pregnant and breastfeeding women were also hospitalised for acute malnutrition.\n“This pattern is a grave warning and it will likely result in low birthweight babies being born in the Gaza Strip for months to come,” Ingram added.\n“This is not over. Generations of families, including those being born now into this ceasefire, have been forever altered by what was inflicted upon them.”\nUnicef and other UN agencies say that aid deliveries crossing into Gaza have increased since the height of the war, but are still completely inadequate in relation to the humanitarian needs.\nAn average of 140 aid trucks a day have crossed so far in December, in convoys organised by the UN and the International Organisation for Migration.",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/world/2025/dec/09/children-gaza-hospitalised-acute-malnutrition-un-says",
+          "title": "More than 9,000 children in Gaza hospitalised for acute malnutrition in October, UN says",
+          "summary": "Malnutrition continues to take a toll among Gaza’s young despite a ceasefire declared two months ago, with more than 9,000 children hospitalised for acute malnutrition in October alone, according to the latest UN figures.\nWhile the immediate threat of famine has receded for most of the 2.2 million Palestinians in Gaza after the ceasefire announcement on 10 October, the UN and other aid agencies report continuing Israeli restrictions on their humanitarian aid shipments, which they say fall well below the needs of a population weakened and traumatised by two years of war, homelessness and living in flimsy shelters.\nTess Ingram, a spokesperson for the UN child protection agency Unicef, said: “In Gaza’s hospitals I have met several newborns who weighed less than one kilogramme, their tiny chests heaving with the effort of staying alive.”\nAccording to Unicef figures, 9,300 children were treated for severe acute malnutrition in October. That is significantly less than the peak of 14,000 children in August, but much more than the child malnutrition rate during the previous ceasefire in February and March of this year.\n“It’s still a shockingly high number,” Ingram said, briefing journalists by video from Gaza.\nIn October, about 8,300 pregnant and breastfeeding women were also hospitalised for acute malnutrition.\n“This pattern is a grave warning and it will likely result in low birthweight babies being born in the Gaza Strip for months to come,” Ingram added.\n“This is not over. Generations of families, including those being born now into this ceasefire, have been forever altered by what was inflicted upon them.”\nUnicef and other UN agencies say that aid deliveries crossing into Gaza have increased since the height of the war, but are still completely inadequate in relation to the humanitarian needs.\nAn average of 140 aid trucks a day have crossed so far in December, in convoys organised by the UN and the International Organisation for Migration.",
+          "method": "extractive"
+        }
+      ]
+    },
+    {
+      "global_rank": 26,
+      "category": "Breaking",
+      "category_rank": 1,
+      "score": 63.0,
+      "title": "Inter v Liverpool: Champions League – live",
+      "article_count": 1,
+      "unified_summary": "18 min That’s more like it. Jones dances neatly away from Mkhitaryan and drives a low shot across goal from 20 yards. Sommer plunges to his right to push it away; moments later, he falls to his right to push away a long-range wobbler from Gravenberch.",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/football/live/2025/dec/09/inter-v-liverpool-champions-league-live",
+          "title": "Inter v Liverpool: Champions League – live",
+          "summary": "18 min That’s more like it. Jones dances neatly away from Mkhitaryan and drives a low shot across goal from 20 yards. Sommer plunges to his right to push it away; moments later, he falls to his right to push away a long-range wobbler from Gravenberch.",
+          "method": "extractive"
+        }
+      ]
+    },
+    {
+      "global_rank": 27,
+      "category": "Technology",
+      "category_rank": 4,
+      "score": 62.4,
+      "title": "Boom Supersonic raises $300M to build natural gas turbines for Crusoe data centers",
+      "article_count": 1,
+      "unified_summary": "Aircraft startup Boom Supersonic said Tuesday it will start selling a version of its turbine engine as a stationary power plant, and that its first customer will be data center startup Crusoe.\nCrusoe will buy 29 of Boom’s 42-megawatt turbines for $1.25 billion to generate 1.21 gigawatts for its data centers. Boom said it will announce more details about a turbine factory next year, with first deliveries occurring in 2027.\nTo commercialize its Superpower stationary turbine, Boom raised $300 million in a round led by Darsana Capital Partners with participation from Altimeter Capital, Ark Invest, Bessemer Venture Partners, Robinhood Ventures, and Y Combinator.\nProfits from the sale of Superpower units will go toward funding continued development of the company’s Overture supersonic aircraft, Boom founder and CEO Blake Scholl told TechCrunch.\nIt’s an arrangement that Scholl likens to SpaceX’s Starlink satellite constellation. The satellite internet service is reportedly profitable, helping the company to bankroll the development of its rockets.\n“I’ve been kind of keeping my eyes open for 10 years for what could be our Starlink,” he said.",
+      "article_summaries": [
+        {
+          "source": "Mediastack",
+          "url": "https://techcrunch.com/2025/12/09/boom-supersonic-raises-300m-to-build-natural-gas-turbines-for-crusoe-data-centers/",
+          "title": "Boom Supersonic raises $300M to build natural gas turbines for Crusoe data centers",
+          "summary": "Aircraft startup Boom Supersonic said Tuesday it will start selling a version of its turbine engine as a stationary power plant, and that its first customer will be data center startup Crusoe.\nCrusoe will buy 29 of Boom’s 42-megawatt turbines for $1.25 billion to generate 1.21 gigawatts for its data centers. Boom said it will announce more details about a turbine factory next year, with first deliveries occurring in 2027.\nTo commercialize its Superpower stationary turbine, Boom raised $300 million in a round led by Darsana Capital Partners with participation from Altimeter Capital, Ark Invest, Bessemer Venture Partners, Robinhood Ventures, and Y Combinator.\nProfits from the sale of Superpower units will go toward funding continued development of the company’s Overture supersonic aircraft, Boom founder and CEO Blake Scholl told TechCrunch.\nIt’s an arrangement that Scholl likens to SpaceX’s Starlink satellite constellation. The satellite internet service is reportedly profitable, helping the company to bankroll the development of its rockets.\n“I’ve been kind of keeping my eyes open for 10 years for what could be our Starlink,” he said.",
+          "method": "extractive"
+        }
+      ]
+    },
+    {
+      "global_rank": 28,
+      "category": "WorldNews",
+      "category_rank": 5,
+      "score": 62.4,
+      "title": "Member of UK armed forces killed in ‘tragic accident’ in Ukraine, says MoD",
+      "article_count": 1,
+      "unified_summary": "A member of the UK armed forces died on Tuesday morning after an accident in Ukraine, believed to be the first time a serving member of the British military has been killed in the country since the full-scale Russian invasion.\nThe victim was not immediately named, though the Ministry of Defence said their family had been notified, after an incident that appears to have taken place during a weapons test at a site away from the frontlines.\nA spokesperson for the MoD said: “It is with deep regret that we must announce that a member of the UK armed orces died in Ukraine this morning, Tuesday 9 December.\n“He was injured in a tragic accident whilst observing Ukrainian forces test a new defensive capability, away from the frontlines.”\nBritish military personnel are present in Ukraine in small numbers in support of the country’s armed forces, and to guard the British embassy, though their presence has been acknowledged only in limited and careful disclosures.\nThere was no further detail on what had happened, other than to say that the fatal incident was not the result of hostile fire. The MoD said it would not be commenting further on Tuesday.\nThe prime minister expressed his “deepest sympathy and condolences”. Keir Starmer said on X: “My deepest sympathy and condolences to the family of the member of our armed forces who sadly lost their life today.",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/world/2025/dec/09/member-uk-armed-forces-killed-accident-ukraine-mod",
+          "title": "Member of UK armed forces killed in ‘tragic accident’ in Ukraine, says MoD",
+          "summary": "A member of the UK armed forces died on Tuesday morning after an accident in Ukraine, believed to be the first time a serving member of the British military has been killed in the country since the full-scale Russian invasion.\nThe victim was not immediately named, though the Ministry of Defence said their family had been notified, after an incident that appears to have taken place during a weapons test at a site away from the frontlines.\nA spokesperson for the MoD said: “It is with deep regret that we must announce that a member of the UK armed orces died in Ukraine this morning, Tuesday 9 December.\n“He was injured in a tragic accident whilst observing Ukrainian forces test a new defensive capability, away from the frontlines.”\nBritish military personnel are present in Ukraine in small numbers in support of the country’s armed forces, and to guard the British embassy, though their presence has been acknowledged only in limited and careful disclosures.\nThere was no further detail on what had happened, other than to say that the fatal incident was not the result of hostile fire. The MoD said it would not be commenting further on Tuesday.\nThe prime minister expressed his “deepest sympathy and condolences”. Keir Starmer said on X: “My deepest sympathy and condolences to the family of the member of our armed forces who sadly lost their life today.",
+          "method": "extractive"
+        }
+      ]
+    },
+    {
+      "global_rank": 29,
+      "category": "Breaking",
+      "category_rank": 2,
+      "score": 62.4,
+      "title": "Arsenal v FC Twente: Women’s Champions League – live",
+      "article_count": 1,
+      "unified_summary": "20 min: Oh actually it’s a throw in but Hinds has a good delivery as the Gunners look to capitalise on their extended momentnum. However, FC Twente do well to muscle the ball back to clear the danger.\n⚽ Champions League updates from the 8pm GMT kick-off\n⚽ Live scores And email Sarah\nTue 9 Dec 2025 15.20 EST\nFirst published on Tue 9 Dec 2025 13.30 ESTTue 9 Dec 2025 15.20 EST\nFirst published on Tue 9 Dec 2025 13.30 ESTLive feed\n19 min: Since scoring the goal it has been all Arsenal, the visitors are really struggling to get a grip on this fixture.",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/football/live/2025/dec/09/arsenal-v-fc-twente-womens-champions-league-live",
+          "title": "Arsenal v FC Twente: Women’s Champions League – live",
+          "summary": "20 min: Oh actually it’s a throw in but Hinds has a good delivery as the Gunners look to capitalise on their extended momentnum. However, FC Twente do well to muscle the ball back to clear the danger.\n⚽ Champions League updates from the 8pm GMT kick-off\n⚽ Live scores And email Sarah\nTue 9 Dec 2025 15.20 EST\nFirst published on Tue 9 Dec 2025 13.30 ESTTue 9 Dec 2025 15.20 EST\nFirst published on Tue 9 Dec 2025 13.30 ESTLive feed\n19 min: Since scoring the goal it has been all Arsenal, the visitors are really struggling to get a grip on this fixture.",
+          "method": "extractive"
+        }
+      ]
+    },
+    {
+      "global_rank": 30,
+      "category": "Breaking",
+      "category_rank": 3,
+      "score": 62.4,
+      "title": "Atalanta v Chelsea, Tottenham v Slavia Prague, and more: Champions League – live",
+      "article_count": 1,
+      "unified_summary": "A first opening for Atalanta, with Ademola Lookman’s shot blocked at close range. From a Slavia corner, Spurs threaten to break but Xavi Simons is penalised for handball, much to his own frustration.\nAtalanta v Chelsea, Tottenham v Slavia Prague, and more: Champions League – live\n⚽ Champions League updates from the 8pm GMT kick-offs\n⚽ Live scores Inter v Liverpool live",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/football/live/2025/dec/09/champions-league-atalanta-chelsea-tottenham-slavia-prague-and-more-live",
+          "title": "Atalanta v Chelsea, Tottenham v Slavia Prague, and more: Champions League – live",
+          "summary": "A first opening for Atalanta, with Ademola Lookman’s shot blocked at close range. From a Slavia corner, Spurs threaten to break but Xavi Simons is penalised for handball, much to his own frustration.\nAtalanta v Chelsea, Tottenham v Slavia Prague, and more: Champions League – live\n⚽ Champions League updates from the 8pm GMT kick-offs\n⚽ Live scores Inter v Liverpool live",
+          "method": "extractive"
+        }
+      ]
+    },
+    {
+      "global_rank": 31,
+      "category": "Technology",
+      "category_rank": 5,
+      "score": 61.8,
+      "title": "Amazon’s Ring rolls out controversial, AI-powered facial recognition feature to video doorbells",
+      "article_count": 1,
+      "unified_summary": "Amazon says the Ring feature is opt in and the biometric data isn't used to train AI models.",
+      "article_summaries": [
+        {
+          "source": "Mediastack",
+          "url": "https://techcrunch.com/2025/12/09/amazons-ring-rolls-out-controversial-ai-powered-facial-recognition-feature-to-video-doorbells/",
+          "title": "Amazon’s Ring rolls out controversial, AI-powered facial recognition feature to video doorbells",
+          "summary": "Amazon says the Ring feature is opt in and the biometric data isn't used to train AI models.",
+          "method": "description"
+        }
+      ]
+    },
+    {
+      "global_rank": 32,
+      "category": "Health",
+      "category_rank": 5,
+      "score": 61.2,
+      "title": "Former justice department workers sign letter decrying Trump’s ‘near destruction’ of civil rights division – live",
+      "article_count": 1,
+      "unified_summary": "Attorneys say they left because the administration ‘turned the Division’s core mission upside down, largely abandoning its duty to protect civil rights’ ",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/us-news/live/2025/dec/09/hegseth-rubio-venezuela-trump-tariffs-pennsylvania-nvidia-china-us-politics-latest-news-updates",
+          "title": "Former justice department workers sign letter decrying Trump’s ‘near destruction’ of civil rights division – live",
+          "summary": "Attorneys say they left because the administration ‘turned the Division’s core mission upside down, largely abandoning its duty to protect civil rights’ ",
+          "method": "description"
+        }
+      ]
+    },
+    {
+      "global_rank": 33,
+      "category": "Business",
+      "category_rank": 5,
+      "score": 56.75,
+      "title": "Moonpig’s use of AI to design and personalise cards drives up sales",
+      "article_count": 1,
+      "unified_summary": "About half of purchases involve shoppers using online retailer’s artificial intelligence-led features",
+      "article_summaries": [
+        {
+          "source": "Guardian",
+          "url": "https://www.theguardian.com/business/2025/dec/09/moonpig-ai-design-personalise-cards-drives-up-sales",
+          "title": "Moonpig’s use of AI to design and personalise cards drives up sales",
+          "summary": "About half of purchases involve shoppers using online retailer’s artificial intelligence-led features",
+          "method": "description"
+        }
+      ]
+    },
+    {
+      "global_rank": 34,
+      "category": "Breaking",
+      "category_rank": 4,
+      "score": 40.87,
+      "title": "Welcome to /r/sports!",
+      "article_count": 4,
+      "unified_summary": "Reddit post with 98 upvotes and 49 comments",
+      "article_summaries": [
+        {
+          "source": "Reddit",
+          "url": "https://www.reddit.com/r/sports/comments/1bfpxfw/welcome_to_rsports/",
+          "title": "Welcome to /r/sports!",
+          "summary": "Reddit post with 98 upvotes and 49 comments",
+          "method": "extractive_brief"
+        },
+        {
+          "source": "Reddit",
+          "url": "https://i.redd.it/upqbr3hfl76g1.png",
+          "title": "Season's Greetings!",
+          "summary": "Reddit post with 27666 upvotes and 517 comments",
+          "method": "extractive_brief"
+        },
+        {
+          "source": "Reddit",
+          "url": "https://i.redd.it/lb1rufzvd76g1.jpeg",
+          "title": "Controversial take",
+          "summary": "Reddit post with 31167 upvotes and 1704 comments",
+          "method": "extractive_brief"
+        },
+        {
+          "source": "Reddit",
+          "url": "https://i.redd.it/1cdv419va76g1.jpeg",
+          "title": "A novel idea",
+          "summary": "Reddit post with 12859 upvotes and 141 comments",
+          "method": "extractive_brief"
+        }
+      ]
+    }
+  ]
+}

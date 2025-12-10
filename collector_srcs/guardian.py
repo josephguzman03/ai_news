@@ -10,7 +10,7 @@ guard_api = config.settings.GUARDIAN_KEY
 base_url = config.settings.GUARDIAN_BASE_URL
 
 
-def fetch_guardian_articles(query=None, page_size=5, section=None, order_by="newest"):
+def fetch_guardian_articles(query=None, page_size=20, section=None, order_by="newest"):
     params = {
         "api-key": guard_api,
         "page-size": page_size,   # number of articles to return

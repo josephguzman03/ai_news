@@ -8,7 +8,7 @@ load_dotenv()
 media_api = config.settings.MEDIASTACK_KEY
 base_url = config.settings.MEDIASTACK_BASE_URL
 
-def fetch_articles(limit=5, countries="us", keywords=None, categories=None):
+def fetch_articles(limit=20, countries="us", keywords=None, categories=None):
     """
     Fetches latest articles from Mediastack API.
     Categories: general, business, entertainment, health, science, sports, technology

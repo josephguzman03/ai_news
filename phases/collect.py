@@ -53,9 +53,9 @@ def create_tasks(fetcher):
     tasks.append(fetcher.add_task("Reddit_WorldNews", reddit.fetch_reddit_news, subreddit="worldnews", limit=5, sort="hot"))
     
     # Breaking News
-    tasks.append(fetcher.add_task("NewsAPI_Breaking", news.fetch_breaking_news, limit=10))
-    tasks.append(fetcher.add_task("Guardian_Breaking", guardian.fetch_guardian_articles, order_by="newest", page_size=10))
-    tasks.append(fetcher.add_task("Reddit_Breaking", reddit.fetch_reddit_news, subreddit="all", limit=10, sort="hot"))
+    tasks.append(fetcher.add_task("NewsAPI_Breaking", news.fetch_breaking_news, limit=5))
+    tasks.append(fetcher.add_task("Guardian_Breaking", guardian.fetch_guardian_articles, order_by="newest", page_size=5))
+    tasks.append(fetcher.add_task("Reddit_Breaking", reddit.fetch_reddit_news, subreddit="all", limit=5, sort="hot"))
     
     return tasks
 

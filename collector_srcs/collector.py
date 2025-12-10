@@ -191,12 +191,12 @@ def create_concurrent_tasks(news_module, media_module, guardian_module, reddit_m
             "NewsAPI",
             news.fetch_all_articles,
             "",  # query
-            pages=5
+            pages=20
         ),
         fetcher.add_task(
             "Mediastack",
             media.fetch_articles,
-            limit=5,
+            limit=20,
             countries="us",
             keywords="technology"
         ),
@@ -204,20 +204,20 @@ def create_concurrent_tasks(news_module, media_module, guardian_module, reddit_m
             "Guardian",
             guardian.fetch_guardian_articles,
             query="world",
-            page_size=5
+            page_size=20
         ),
         fetcher.add_task(
             "Reddit_Hot",
             reddit.fetch_reddit_news,
             subreddit="worldnews",
-            limit=5,
+            limit=20,
             sort="hot"
         ),
         fetcher.add_task(
             "Reddit_Top",
             reddit.fetch_reddit_news,
             subreddit="worldnews",
-            limit=5,
+            limit=20,
             sort="top"
         ),
     ]
