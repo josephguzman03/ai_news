@@ -1,7 +1,5 @@
 # Summo
 
-Stop drowning in news. Get what matters, in your inbox every morning.
-
 Summo is an automated news digest service that cuts through information overload. Instead of scrolling endlessly through news sites, Summo delivers a curated Top 10 of the day's most important stories—organized by category and delivered straight to your email at 9 AM.
 
 ## How It Works
