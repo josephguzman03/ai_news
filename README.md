@@ -42,11 +42,31 @@ conda activate ainewsenv
 pip install numpy<2 sentence-transformers scikit-learn
 ```
 
-3. Configure email (see `.env.example`):
+3. Configure credentials in `.env`:
 ```bash
 cp .env.example .env
-# Add your RECIPIENT_EMAIL and Gmail credentials
 ```
+
+Then fill in your credentials:
+```
+# Email recipient
+RECIPIENT_EMAIL=your-email@gmail.com
+
+# Gmail (App Password - not your regular password)
+GMAIL_ADDRESS=your-email@gmail.com
+GMAIL_APP_PASSWORD=your-16-char-app-password
+
+# News API Keys
+NEWSAPI_KEY=your-newsapi-key
+GUARDIAN_API_KEY=your-guardian-key
+MEDIASTACK_API_KEY=your-mediastack-key
+
+# Reddit (optional, for breaking news)
+REDDIT_CLIENT_ID=your-client-id
+REDDIT_CLIENT_SECRET=your-client-secret
+```
+
+[See setup_gmail.md](./setup_gmail.md) for detailed instructions on getting each API key.
 
 ## Project Structure
 
